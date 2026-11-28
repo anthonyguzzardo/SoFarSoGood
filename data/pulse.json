@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T14:48:59.419Z",
+  "generatedAt": "2026-11-28T23:29:47.141Z",
   "topics": [
     {
       "slug": "gravitational-waves",
@@ -269,10 +269,10 @@
     {
       "slug": "black-holes",
       "label": "Black Holes",
-      "score": 7823,
-      "delta": 0,
+      "score": 7626,
+      "delta": -2,
       "direction": "steady",
-      "mentions": 45,
+      "mentions": 44,
       "sources": [
         {
           "platform": "arxiv",
@@ -535,7 +535,7 @@
       "slug": "nanotechnology",
       "label": "Nanotechnology & Metamaterials",
       "score": 7400,
-      "delta": -3,
+      "delta": 0,
       "direction": "steady",
       "mentions": 37,
       "sources": [
@@ -667,10 +667,10 @@
     {
       "slug": "condensed-matter",
       "label": "Condensed Matter",
-      "score": 6872,
+      "score": 6819,
       "delta": -1,
       "direction": "steady",
-      "mentions": 38,
+      "mentions": 37,
       "sources": [
         {
           "platform": "arxiv",
@@ -1194,7 +1194,7 @@
     {
       "slug": "exoplanets",
       "label": "Exoplanets",
-      "score": 3205,
+      "score": 3206,
       "delta": 0,
       "direction": "steady",
       "mentions": 17,
@@ -1459,10 +1459,10 @@
     {
       "slug": "astrobiology",
       "label": "Astrobiology",
-      "score": 2600,
-      "delta": 0,
+      "score": 2400,
+      "delta": -8,
       "direction": "steady",
-      "mentions": 13,
+      "mentions": 12,
       "sources": [
         {
           "platform": "arxiv",
@@ -1499,15 +1499,6 @@
           "authors": "Zach Ulibarri, Samantha E. Adamski, Amy E. Hofmann et al.",
           "arxivCategory": "physics.app-ph",
           "publishedAt": "2026-11-02T21:29:39.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Tailoring Infra-Red Filters for Global Mapping of Enceladus' Thermal Environment",
-          "url": "https://arxiv.org/abs/2610.40456",
-          "score": 200,
-          "authors": "D. G. Lyster, C. J. A. Howett, N. E. Bowles et al.",
-          "arxivCategory": "astro-ph.IM",
-          "publishedAt": "2026-10-29T17:01:35.000Z"
         },
         {
           "platform": "arxiv",
@@ -1571,6 +1562,15 @@
           "authors": "Zeyu Jia, Anlin Gong, Bingmei Wu",
           "arxivCategory": "q-bio.BM",
           "publishedAt": "2026-11-07T13:38:03.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Cometary impacts an unlikely pathway towards the origins of life on Earth",
+          "url": "https://arxiv.org/abs/2611.02924",
+          "score": 200,
+          "authors": "Richard J. Anslow, Catriona H. McDonald, Amy Bonsor et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-11-02T10:52:47.000Z"
         }
       ],
       "relatedConceptSlugs": [
@@ -1726,10 +1726,10 @@
     {
       "slug": "asteroid-mining",
       "label": "Asteroid Mining",
-      "score": 1605,
+      "score": 1600,
       "delta": 0,
       "direction": "steady",
-      "mentions": 10,
+      "mentions": 8,
       "sources": [
         {
           "platform": "arxiv",
@@ -1802,24 +1802,6 @@
           "authors": "Yixuan Wu, Kin Thong Lee, Yifei Jiao et al.",
           "arxivCategory": "astro-ph.EP",
           "publishedAt": "2026-10-31T20:02:48.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "China unveils space mining road map with a big move on the moon within 4 years",
-          "url": "https://www.scmp.com/news/china/science/article/3375323/china-unveils-space-mining-road-map-big-move-moon-within-4-years",
-          "score": 3,
-          "author": "bushwart",
-          "commentCount": 0,
-          "publishedAt": "2026-11-21T17:18:59.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "A Space Probe Returns to Asteroids Where NASA Tested Planetary Defense Systems",
-          "url": "https://www.wired.com/story/a-space-probe-returns-to-astroids-where-nasa-tested-planetary-defense-systems/",
-          "score": 2,
-          "author": "beardyw",
-          "commentCount": 0,
-          "publishedAt": "2026-11-21T18:09:21.000Z"
         }
       ],
       "relatedConceptSlugs": [
@@ -1841,8 +1823,8 @@
     {
       "slug": "starship",
       "label": "Starship & SpaceX",
-      "score": 1129,
-      "delta": 67,
+      "score": 1172,
+      "delta": 25,
       "direction": "up",
       "mentions": 40,
       "sources": [
@@ -1850,9 +1832,9 @@
           "platform": "hackernews",
           "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
           "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
-          "score": 425,
+          "score": 447,
           "author": "DeepLogin",
-          "commentCount": 297,
+          "commentCount": 345,
           "publishedAt": "2026-11-27T19:42:25.000Z"
         },
         {
@@ -1879,7 +1861,7 @@
           "url": "https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html",
           "score": 79,
           "author": "johnyzee",
-          "commentCount": 170,
+          "commentCount": 171,
           "publishedAt": "2026-11-25T18:59:43.000Z"
         },
         {
@@ -1895,9 +1877,9 @@
           "platform": "hackernews",
           "title": "FCC approves 1M SpaceX data centers in space. Astronomers are dismayed",
           "url": "https://www.washingtonpost.com/technology/2026/11/26/fcc-approves-1-million-spacex-data-centers-space-astronomers-are-dismayed/",
-          "score": 21,
+          "score": 39,
           "author": "bookofjoe",
-          "commentCount": 26,
+          "commentCount": 82,
           "publishedAt": "2026-11-28T13:21:21.000Z"
         },
         {
@@ -1906,7 +1888,7 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/musk-makes-18-billion-spacex-053902980.html",
           "score": 13,
           "author": "cybermango",
-          "commentCount": 3,
+          "commentCount": 5,
           "publishedAt": "2026-11-27T23:08:02.000Z"
         },
         {
@@ -2157,8 +2139,8 @@
     {
       "slug": "starlink",
       "label": "Starlink & Satellite Internet",
-      "score": 229,
-      "delta": 0,
+      "score": 239,
+      "delta": 5,
       "direction": "steady",
       "mentions": 7,
       "sources": [
@@ -2170,6 +2152,15 @@
           "authors": "Jun Wu, Deming Li, Zhenming Zheng et al.",
           "arxivCategory": "cs.CL",
           "publishedAt": "2026-11-16T06:03:48.000Z"
+        },
+        {
+          "platform": "hackernews",
+          "title": "Iran used Elon Musk's Starlink to help wage attacks against U.S.",
+          "url": "https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/",
+          "score": 12,
+          "author": "cwwc",
+          "commentCount": 4,
+          "publishedAt": "2026-11-28T21:32:15.000Z"
         },
         {
           "platform": "hackernews",
@@ -2215,15 +2206,6 @@
           "author": "lafaek",
           "commentCount": 0,
           "publishedAt": "2026-11-25T03:41:11.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "Starlink reintroduces SNR and signal quality measurement from LAN side gRPC",
-          "url": "https://www.reddit.com/r/StarlinkEngineering/comments/1y1jvqp/getting_starlink_snr/",
-          "score": 2,
-          "author": "walrus01",
-          "commentCount": 0,
-          "publishedAt": "2026-11-21T20:06:18.000Z"
         }
       ],
       "relatedConceptSlugs": [
