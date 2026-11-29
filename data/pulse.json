@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T14:49:33.311Z",
+  "generatedAt": "2026-11-29T23:49:14.703Z",
   "topics": [
     {
       "slug": "gravitational-waves",
@@ -270,7 +270,7 @@
       "slug": "black-holes",
       "label": "Black Holes",
       "score": 7626,
-      "delta": -3,
+      "delta": 0,
       "direction": "steady",
       "mentions": 44,
       "sources": [
@@ -402,7 +402,7 @@
     {
       "slug": "quantum-computing",
       "label": "Quantum Computing",
-      "score": 7409,
+      "score": 7407,
       "delta": 0,
       "direction": "steady",
       "mentions": 41,
@@ -668,7 +668,7 @@
       "slug": "condensed-matter",
       "label": "Condensed Matter",
       "score": 6616,
-      "delta": -4,
+      "delta": -3,
       "direction": "steady",
       "mentions": 35,
       "sources": [
@@ -1457,130 +1457,6 @@
       }
     },
     {
-      "slug": "astrobiology",
-      "label": "Astrobiology",
-      "score": 2200,
-      "delta": -15,
-      "direction": "steady",
-      "mentions": 11,
-      "sources": [
-        {
-          "platform": "arxiv",
-          "title": "Planetary biotechnospheres, biotechnosignatures and the search for extraterrestrial intelligence",
-          "url": "https://arxiv.org/abs/2611.33404",
-          "score": 200,
-          "authors": "Irina K. Romanovskaya",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-11-24T20:26:43.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Transition Zone from ExoEarth to ExoVenus: Critical Insight from Planets on the Edge",
-          "url": "https://arxiv.org/abs/2611.25255",
-          "score": 200,
-          "authors": "Lisa Kaltenegger, Abigail Bohl, Connor Novak et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-11-18T22:40:40.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Detection of CH$_2$NH on Titan",
-          "url": "https://arxiv.org/abs/2611.19063",
-          "score": 200,
-          "authors": "Alexander E. Thelen, Conor A. Nixon, Martin A. Cordiner et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-11-14T01:14:50.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Direct Analysis in Real Time Mass Spectrometry (DART-MS) Study of Amino Acids in the Vacuum Stable Liquids EMI-BF$_4$, EMI-Acetate, DEMA-OTf, DEMA-MsO, and Glycerol",
-          "url": "https://arxiv.org/abs/2611.03990",
-          "score": 200,
-          "authors": "Zach Ulibarri, Samantha E. Adamski, Amy E. Hofmann et al.",
-          "arxivCategory": "physics.app-ph",
-          "publishedAt": "2026-11-02T21:29:39.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "From Exo-Earth Detection to Atmospheric Characterization: Enabling Phase-Dependent Molecular Detection SNR in EXOSIMS",
-          "url": "https://arxiv.org/abs/2611.10342",
-          "score": 200,
-          "authors": "Searra Foote, Tyler D. Robinson, Rhonda Morgan et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-11-07T00:19:21.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Distinguishing N$_2$-Dominated from O$_2$-Dominated Atmospheres on Terrestrial Exoplanets with Reflected-Light Spectroscopy",
-          "url": "https://arxiv.org/abs/2610.42035",
-          "score": 200,
-          "authors": "Nick Burri, Mario Damiano, Renyu Hu",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-10-30T17:01:07.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Updated View on Titan's Habitability: Interior and Surface Aqueous Environments",
-          "url": "https://arxiv.org/abs/2611.28186",
-          "score": 200,
-          "authors": "Diogo Gonçalves, Lígia F. Coelho, Catarina Miranda et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-11-20T12:01:45.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "A Science Traceability Matrix for Micro-arcsecond Resolution X-ray Imaging",
-          "url": "https://arxiv.org/abs/2611.21770",
-          "score": 200,
-          "authors": "Jenna M. Cann, Kimberly A. Weaver, Ryan W. Pfeifle et al.",
-          "arxivCategory": "astro-ph.IM",
-          "publishedAt": "2026-11-16T19:03:20.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Hydrolyzed Hazes on Water-rich Exoplanets: Composition and Prebiotic Chemistry",
-          "url": "https://arxiv.org/abs/2611.14666",
-          "score": 200,
-          "authors": "Cara Pesciotta, Sarah M. Hörst, Michael J. Radke et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-11-10T19:21:51.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Symmetry-Induced Conservation Laws, Three-Channel Attribution, and Solid-Phase Recycling in Prebiotic Enantiomeric Excess Amplification",
-          "url": "https://arxiv.org/abs/2611.10725",
-          "score": 200,
-          "authors": "Zeyu Jia, Anlin Gong, Bingmei Wu",
-          "arxivCategory": "q-bio.BM",
-          "publishedAt": "2026-11-07T13:38:03.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Cometary impacts an unlikely pathway towards the origins of life on Earth",
-          "url": "https://arxiv.org/abs/2611.02924",
-          "score": 200,
-          "authors": "Richard J. Anslow, Catriona H. McDonald, Amy Bonsor et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-11-02T10:52:47.000Z"
-        }
-      ],
-      "relatedConceptSlugs": [
-        "astropharmacy",
-        "venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology"
-      ],
-      "resonance": 53,
-      "quadrant": "real-deal",
-      "resonanceSignals": {
-        "conceptDepth": 0.5113915944693856,
-        "editorial": 1,
-        "connections": 0.3333333333333333,
-        "convergence": 0.275,
-        "deepTopic": 0.8,
-        "pantheon": 0.08,
-        "graveyard": 0
-      }
-    },
-    {
       "slug": "fusion-propulsion",
       "label": "Fusion Propulsion",
       "score": 2002,
@@ -1694,7 +1570,7 @@
         "pulsed-fission-fusion"
       ],
       "resonance": 64,
-      "quadrant": "sleeping-giant",
+      "quadrant": "real-deal",
       "resonanceSignals": {
         "conceptDepth": 0.6991803252671503,
         "editorial": 0.7,
@@ -1702,6 +1578,121 @@
         "convergence": 0.975,
         "deepTopic": 1,
         "pantheon": 0.92,
+        "graveyard": 0
+      }
+    },
+    {
+      "slug": "astrobiology",
+      "label": "Astrobiology",
+      "score": 2000,
+      "delta": -17,
+      "direction": "down",
+      "mentions": 10,
+      "sources": [
+        {
+          "platform": "arxiv",
+          "title": "Planetary biotechnospheres, biotechnosignatures and the search for extraterrestrial intelligence",
+          "url": "https://arxiv.org/abs/2611.33404",
+          "score": 200,
+          "authors": "Irina K. Romanovskaya",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-11-24T20:26:43.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Transition Zone from ExoEarth to ExoVenus: Critical Insight from Planets on the Edge",
+          "url": "https://arxiv.org/abs/2611.25255",
+          "score": 200,
+          "authors": "Lisa Kaltenegger, Abigail Bohl, Connor Novak et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-11-18T22:40:40.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Detection of CH$_2$NH on Titan",
+          "url": "https://arxiv.org/abs/2611.19063",
+          "score": 200,
+          "authors": "Alexander E. Thelen, Conor A. Nixon, Martin A. Cordiner et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-11-14T01:14:50.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Direct Analysis in Real Time Mass Spectrometry (DART-MS) Study of Amino Acids in the Vacuum Stable Liquids EMI-BF$_4$, EMI-Acetate, DEMA-OTf, DEMA-MsO, and Glycerol",
+          "url": "https://arxiv.org/abs/2611.03990",
+          "score": 200,
+          "authors": "Zach Ulibarri, Samantha E. Adamski, Amy E. Hofmann et al.",
+          "arxivCategory": "physics.app-ph",
+          "publishedAt": "2026-11-02T21:29:39.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "From Exo-Earth Detection to Atmospheric Characterization: Enabling Phase-Dependent Molecular Detection SNR in EXOSIMS",
+          "url": "https://arxiv.org/abs/2611.10342",
+          "score": 200,
+          "authors": "Searra Foote, Tyler D. Robinson, Rhonda Morgan et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-11-07T00:19:21.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Updated View on Titan's Habitability: Interior and Surface Aqueous Environments",
+          "url": "https://arxiv.org/abs/2611.28186",
+          "score": 200,
+          "authors": "Diogo Gonçalves, Lígia F. Coelho, Catarina Miranda et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-11-20T12:01:45.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "A Science Traceability Matrix for Micro-arcsecond Resolution X-ray Imaging",
+          "url": "https://arxiv.org/abs/2611.21770",
+          "score": 200,
+          "authors": "Jenna M. Cann, Kimberly A. Weaver, Ryan W. Pfeifle et al.",
+          "arxivCategory": "astro-ph.IM",
+          "publishedAt": "2026-11-16T19:03:20.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Hydrolyzed Hazes on Water-rich Exoplanets: Composition and Prebiotic Chemistry",
+          "url": "https://arxiv.org/abs/2611.14666",
+          "score": 200,
+          "authors": "Cara Pesciotta, Sarah M. Hörst, Michael J. Radke et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-11-10T19:21:51.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Symmetry-Induced Conservation Laws, Three-Channel Attribution, and Solid-Phase Recycling in Prebiotic Enantiomeric Excess Amplification",
+          "url": "https://arxiv.org/abs/2611.10725",
+          "score": 200,
+          "authors": "Zeyu Jia, Anlin Gong, Bingmei Wu",
+          "arxivCategory": "q-bio.BM",
+          "publishedAt": "2026-11-07T13:38:03.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Cometary impacts an unlikely pathway towards the origins of life on Earth",
+          "url": "https://arxiv.org/abs/2611.02924",
+          "score": 200,
+          "authors": "Richard J. Anslow, Catriona H. McDonald, Amy Bonsor et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-11-02T10:52:47.000Z"
+        }
+      ],
+      "relatedConceptSlugs": [
+        "astropharmacy",
+        "venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology"
+      ],
+      "resonance": 53,
+      "quadrant": "sleeping-giant",
+      "resonanceSignals": {
+        "conceptDepth": 0.5113915944693856,
+        "editorial": 1,
+        "connections": 0.3333333333333333,
+        "convergence": 0.275,
+        "deepTopic": 0.8,
+        "pantheon": 0.08,
         "graveyard": 0
       }
     },
@@ -1805,8 +1796,8 @@
     {
       "slug": "starship",
       "label": "Starship & SpaceX",
-      "score": 1179,
-      "delta": 4,
+      "score": 1184,
+      "delta": 1,
       "direction": "steady",
       "mentions": 39,
       "sources": [
@@ -1814,9 +1805,9 @@
           "platform": "hackernews",
           "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
           "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
-          "score": 460,
+          "score": 463,
           "author": "DeepLogin",
-          "commentCount": 357,
+          "commentCount": 365,
           "publishedAt": "2026-11-27T19:42:25.000Z"
         },
         {
@@ -1861,7 +1852,7 @@
           "url": "https://www.washingtonpost.com/technology/2026/11/26/fcc-approves-1-million-spacex-data-centers-space-astronomers-are-dismayed/",
           "score": 41,
           "author": "bookofjoe",
-          "commentCount": 87,
+          "commentCount": 90,
           "publishedAt": "2026-11-28T13:21:21.000Z"
         },
         {
@@ -2121,10 +2112,10 @@
     {
       "slug": "starlink",
       "label": "Starlink & Satellite Internet",
-      "score": 259,
+      "score": 271,
       "delta": 13,
       "direction": "steady",
-      "mentions": 7,
+      "mentions": 8,
       "sources": [
         {
           "platform": "arxiv",
@@ -2139,9 +2130,9 @@
           "platform": "hackernews",
           "title": "Iran used Elon Musk's Starlink to help wage attacks against U.S.",
           "url": "https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/",
-          "score": 32,
+          "score": 38,
           "author": "cwwc",
-          "commentCount": 11,
+          "commentCount": 14,
           "publishedAt": "2026-11-28T21:32:15.000Z"
         },
         {
@@ -2161,6 +2152,15 @@
           "author": "protoduction",
           "commentCount": 0,
           "publishedAt": "2026-11-26T15:08:00.000Z"
+        },
+        {
+          "platform": "hackernews",
+          "title": "Starlink Limits Force Ukraine to Fight with the Brakes On",
+          "url": "https://www.wsj.com/world/how-starlink-limits-force-ukraine-to-fight-with-the-brakes-on-3fd1d605",
+          "score": 6,
+          "author": "rl3",
+          "commentCount": 0,
+          "publishedAt": "2026-11-29T21:24:29.000Z"
         },
         {
           "platform": "hackernews",
