@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T14:58:16.640Z",
+  "generatedAt": "2026-12-05T23:57:58.440Z",
   "topics": [
     {
       "slug": "gravitational-waves",
@@ -136,10 +136,10 @@
     {
       "slug": "quantum-computing",
       "label": "Quantum Computing",
-      "score": 8292,
+      "score": 8294,
       "delta": 0,
       "direction": "steady",
-      "mentions": 55,
+      "mentions": 56,
       "sources": [
         {
           "platform": "arxiv",
@@ -402,7 +402,7 @@
       "slug": "space-telescopes",
       "label": "Space Telescopes",
       "score": 7803,
-      "delta": -5,
+      "delta": 0,
       "direction": "steady",
       "mentions": 40,
       "sources": [
@@ -534,10 +534,10 @@
     {
       "slug": "black-holes",
       "label": "Black Holes",
-      "score": 7617,
-      "delta": 0,
+      "score": 7417,
+      "delta": -3,
       "direction": "steady",
-      "mentions": 44,
+      "mentions": 43,
       "sources": [
         {
           "platform": "arxiv",
@@ -660,138 +660,6 @@
         "connections": 1,
         "convergence": 0.2,
         "deepTopic": 1,
-        "pantheon": 0.92,
-        "graveyard": 0
-      }
-    },
-    {
-      "slug": "condensed-matter",
-      "label": "Condensed Matter",
-      "score": 6611,
-      "delta": 0,
-      "direction": "steady",
-      "mentions": 35,
-      "sources": [
-        {
-          "platform": "arxiv",
-          "title": "Spectroscopic Signatures of Polaronic Density Wave Fluctuations in Superconducting Bismuthates",
-          "url": "https://arxiv.org/abs/2611.33422",
-          "score": 200,
-          "authors": "Wojciech R. Pudełko, Muntaser Naamneh, Philip M. Dee et al.",
-          "arxivCategory": "cond-mat.supr-con",
-          "publishedAt": "2026-11-24T20:45:51.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Dimensioning of HTS Toroidal Field Coils Winding Pack for High-Field Tokamaks: Methodology and Application to the SF-Plant",
-          "url": "https://arxiv.org/abs/2612.02481",
-          "score": 200,
-          "authors": "L Pittaluga, A Torre, T Auclair et al.",
-          "arxivCategory": "physics.plasm-ph",
-          "publishedAt": "2026-11-24T08:37:11.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Attosecond Wigner time delay of photoionization in the quantum critical systems and phase transitions",
-          "url": "https://arxiv.org/abs/2611.27569",
-          "score": 200,
-          "authors": "Shuaidong Wang, Jiaji Zhang, Zhongchen Xing et al.",
-          "arxivCategory": "physics.atom-ph",
-          "publishedAt": "2026-11-20T13:05:43.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Inversion of magnetization anisotropy in low magnetic fields for textured Bi2223 superconductor due to magnetic responses from superconducting crystallites and intercrystalline boundaries",
-          "url": "https://arxiv.org/abs/2611.20560",
-          "score": 200,
-          "authors": "D. A. Balaev, S. V. Semenov, D. M. Gokhfeld et al.",
-          "arxivCategory": "cond-mat.supr-con",
-          "publishedAt": "2026-11-16T05:39:09.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Stabilization of LaH$_{10}$ with Thorium: Superconductivity in (La,Th)H$_{10}$ up to 232 K near 1 Mbar",
-          "url": "https://arxiv.org/abs/2611.20170",
-          "score": 200,
-          "authors": "Dmitrii V. Semenok, Mikhail A. Volkov, Andrey V. Sadakov et al.",
-          "arxivCategory": "cond-mat.supr-con",
-          "publishedAt": "2026-11-15T18:17:13.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Superconducting Fluctuation Driven Quantum Transport in Bi$_2$Sr$_2$CaCu$_2$O$_{8+δ}$ Thin Films",
-          "url": "https://arxiv.org/abs/2611.09510",
-          "score": 200,
-          "authors": "Sohini Guin, Naresh Shyaga, Jagadish Rajendran et al.",
-          "arxivCategory": "cond-mat.supr-con",
-          "publishedAt": "2026-11-06T14:27:03.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "BerryCPT: A perturbation-theory code for the Berry curvature and orbital angular momentum of Bloch states in first-principles calculations",
-          "url": "https://arxiv.org/abs/2612.06019",
-          "score": 200,
-          "authors": "Andres F. Gomez-Bastidas, Peter Blaha, Oleg Rubel",
-          "arxivCategory": "cond-mat.mtrl-sci",
-          "publishedAt": "2026-12-03T16:29:43.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Half-integer non-Abelian topological insulators",
-          "url": "https://arxiv.org/abs/2612.01899",
-          "score": 200,
-          "authors": "Hanchao Wu, Huisheng Xu, Luqi Yuan et al.",
-          "arxivCategory": "cond-mat.mes-hall",
-          "publishedAt": "2026-12-01T14:25:00.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Interatomic Spin-Orbit Coupling Controls Floquet Spin Splitting and Multiple Topological Transitions",
-          "url": "https://arxiv.org/abs/2612.00705",
-          "score": 200,
-          "authors": "Runhan Li, Ying Dai, Chengwang Niu et al.",
-          "arxivCategory": "cond-mat.mes-hall",
-          "publishedAt": "2026-12-01T01:48:07.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Tunable Majorana corner modes in a topological insulator superconductor heterostructure overlaid with magnetic meron textures",
-          "url": "https://arxiv.org/abs/2611.40790",
-          "score": 200,
-          "authors": "Ohidul Alam, Bhairab Mondal, Arijit Saha et al.",
-          "arxivCategory": "cond-mat.mes-hall",
-          "publishedAt": "2026-11-30T09:42:55.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Spin-Polarized Majorana Modes from Andreev Confinement in an Altermagnetic Strip",
-          "url": "https://arxiv.org/abs/2611.40484",
-          "score": 200,
-          "authors": "Yang-Yang Li, Song-Bo Zhang",
-          "arxivCategory": "cond-mat.mes-hall",
-          "publishedAt": "2026-11-30T05:33:13.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Exploring anomalous Floquet-Anderson insulators with ultracold atoms in optical lattices",
-          "url": "https://arxiv.org/abs/2611.39385",
-          "score": 200,
-          "authors": "Johannes Arceri, Moritz Hornung, Dizhou Xie et al.",
-          "arxivCategory": "cond-mat.quant-gas",
-          "publishedAt": "2026-11-29T06:20:29.000Z"
-        }
-      ],
-      "relatedConceptSlugs": [
-        "extreme-metamaterial-solar-sails"
-      ],
-      "resonance": 50,
-      "quadrant": "real-deal",
-      "resonanceSignals": {
-        "conceptDepth": 0.6131471927654584,
-        "editorial": 1,
-        "connections": 0.3333333333333333,
-        "convergence": 0.15,
-        "deepTopic": 0,
         "pantheon": 0.92,
         "graveyard": 0
       }
@@ -924,6 +792,138 @@
         "deepTopic": 0,
         "pantheon": 0.92,
         "graveyard": 0.3333333333333333
+      }
+    },
+    {
+      "slug": "condensed-matter",
+      "label": "Condensed Matter",
+      "score": 6411,
+      "delta": -3,
+      "direction": "steady",
+      "mentions": 34,
+      "sources": [
+        {
+          "platform": "arxiv",
+          "title": "Spectroscopic Signatures of Polaronic Density Wave Fluctuations in Superconducting Bismuthates",
+          "url": "https://arxiv.org/abs/2611.33422",
+          "score": 200,
+          "authors": "Wojciech R. Pudełko, Muntaser Naamneh, Philip M. Dee et al.",
+          "arxivCategory": "cond-mat.supr-con",
+          "publishedAt": "2026-11-24T20:45:51.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Dimensioning of HTS Toroidal Field Coils Winding Pack for High-Field Tokamaks: Methodology and Application to the SF-Plant",
+          "url": "https://arxiv.org/abs/2612.02481",
+          "score": 200,
+          "authors": "L Pittaluga, A Torre, T Auclair et al.",
+          "arxivCategory": "physics.plasm-ph",
+          "publishedAt": "2026-11-24T08:37:11.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Attosecond Wigner time delay of photoionization in the quantum critical systems and phase transitions",
+          "url": "https://arxiv.org/abs/2611.27569",
+          "score": 200,
+          "authors": "Shuaidong Wang, Jiaji Zhang, Zhongchen Xing et al.",
+          "arxivCategory": "physics.atom-ph",
+          "publishedAt": "2026-11-20T13:05:43.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Inversion of magnetization anisotropy in low magnetic fields for textured Bi2223 superconductor due to magnetic responses from superconducting crystallites and intercrystalline boundaries",
+          "url": "https://arxiv.org/abs/2611.20560",
+          "score": 200,
+          "authors": "D. A. Balaev, S. V. Semenov, D. M. Gokhfeld et al.",
+          "arxivCategory": "cond-mat.supr-con",
+          "publishedAt": "2026-11-16T05:39:09.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Stabilization of LaH$_{10}$ with Thorium: Superconductivity in (La,Th)H$_{10}$ up to 232 K near 1 Mbar",
+          "url": "https://arxiv.org/abs/2611.20170",
+          "score": 200,
+          "authors": "Dmitrii V. Semenok, Mikhail A. Volkov, Andrey V. Sadakov et al.",
+          "arxivCategory": "cond-mat.supr-con",
+          "publishedAt": "2026-11-15T18:17:13.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Superconducting Fluctuation Driven Quantum Transport in Bi$_2$Sr$_2$CaCu$_2$O$_{8+δ}$ Thin Films",
+          "url": "https://arxiv.org/abs/2611.09510",
+          "score": 200,
+          "authors": "Sohini Guin, Naresh Shyaga, Jagadish Rajendran et al.",
+          "arxivCategory": "cond-mat.supr-con",
+          "publishedAt": "2026-11-06T14:27:03.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "BerryCPT: A perturbation-theory code for the Berry curvature and orbital angular momentum of Bloch states in first-principles calculations",
+          "url": "https://arxiv.org/abs/2612.06019",
+          "score": 200,
+          "authors": "Andres F. Gomez-Bastidas, Peter Blaha, Oleg Rubel",
+          "arxivCategory": "cond-mat.mtrl-sci",
+          "publishedAt": "2026-12-03T16:29:43.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Half-integer non-Abelian topological insulators",
+          "url": "https://arxiv.org/abs/2612.01899",
+          "score": 200,
+          "authors": "Hanchao Wu, Huisheng Xu, Luqi Yuan et al.",
+          "arxivCategory": "cond-mat.mes-hall",
+          "publishedAt": "2026-12-01T14:25:00.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Interatomic Spin-Orbit Coupling Controls Floquet Spin Splitting and Multiple Topological Transitions",
+          "url": "https://arxiv.org/abs/2612.00705",
+          "score": 200,
+          "authors": "Runhan Li, Ying Dai, Chengwang Niu et al.",
+          "arxivCategory": "cond-mat.mes-hall",
+          "publishedAt": "2026-12-01T01:48:07.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Tunable Majorana corner modes in a topological insulator superconductor heterostructure overlaid with magnetic meron textures",
+          "url": "https://arxiv.org/abs/2611.40790",
+          "score": 200,
+          "authors": "Ohidul Alam, Bhairab Mondal, Arijit Saha et al.",
+          "arxivCategory": "cond-mat.mes-hall",
+          "publishedAt": "2026-11-30T09:42:55.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Spin-Polarized Majorana Modes from Andreev Confinement in an Altermagnetic Strip",
+          "url": "https://arxiv.org/abs/2611.40484",
+          "score": 200,
+          "authors": "Yang-Yang Li, Song-Bo Zhang",
+          "arxivCategory": "cond-mat.mes-hall",
+          "publishedAt": "2026-11-30T05:33:13.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Exploring anomalous Floquet-Anderson insulators with ultracold atoms in optical lattices",
+          "url": "https://arxiv.org/abs/2611.39385",
+          "score": 200,
+          "authors": "Johannes Arceri, Moritz Hornung, Dizhou Xie et al.",
+          "arxivCategory": "cond-mat.quant-gas",
+          "publishedAt": "2026-11-29T06:20:29.000Z"
+        }
+      ],
+      "relatedConceptSlugs": [
+        "extreme-metamaterial-solar-sails"
+      ],
+      "resonance": 50,
+      "quadrant": "real-deal",
+      "resonanceSignals": {
+        "conceptDepth": 0.6131471927654584,
+        "editorial": 1,
+        "connections": 0.3333333333333333,
+        "convergence": 0.15,
+        "deepTopic": 0,
+        "pantheon": 0.92,
+        "graveyard": 0
       }
     },
     {
@@ -1194,10 +1194,10 @@
     {
       "slug": "exoplanets",
       "label": "Exoplanets",
-      "score": 3206,
+      "score": 3208,
       "delta": 0,
       "direction": "steady",
-      "mentions": 17,
+      "mentions": 18,
       "sources": [
         {
           "platform": "arxiv",
@@ -1684,7 +1684,7 @@
         "regolith-adaptive-modification-systems"
       ],
       "resonance": 52,
-      "quadrant": "real-deal",
+      "quadrant": "sleeping-giant",
       "resonanceSignals": {
         "conceptDepth": 0.7737056144690831,
         "editorial": 1,
@@ -1699,8 +1699,8 @@
       "slug": "fusion-propulsion",
       "label": "Fusion Propulsion",
       "score": 1800,
-      "delta": -18,
-      "direction": "down",
+      "delta": -10,
+      "direction": "steady",
       "mentions": 9,
       "sources": [
         {
@@ -1791,7 +1791,7 @@
         "pulsed-fission-fusion"
       ],
       "resonance": 64,
-      "quadrant": "real-deal",
+      "quadrant": "sleeping-giant",
       "resonanceSignals": {
         "conceptDepth": 0.6991803252671503,
         "editorial": 0.7,
@@ -1971,16 +1971,16 @@
     {
       "slug": "starship",
       "label": "Starship & SpaceX",
-      "score": 1119,
-      "delta": -32,
+      "score": 918,
+      "delta": -21,
       "direction": "down",
-      "mentions": 26,
+      "mentions": 25,
       "sources": [
         {
           "platform": "hackernews",
           "title": "Nvidia partners with SpaceX to launch datacenters into space",
           "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
-          "score": 566,
+          "score": 568,
           "author": "jonbaer",
           "commentCount": 1758,
           "publishedAt": "2026-12-02T15:41:51.000Z"
@@ -1993,15 +1993,6 @@
           "authors": "Emily M. Palmer, Anil V. Rao",
           "arxivCategory": "math.OC",
           "publishedAt": "2026-11-12T14:49:33.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Overcoming Fundamental Control Limitations in Powered Descent Flight through Robust Incremental Nonlinear Dynamic Inversion",
-          "url": "https://arxiv.org/abs/2611.08121",
-          "score": 200,
-          "authors": "João T. Diz, Paulo Rosa, Pedro Simplício et al.",
-          "arxivCategory": "eess.SY",
-          "publishedAt": "2026-11-05T14:54:21.000Z"
         },
         {
           "platform": "hackernews",
@@ -2023,30 +2014,21 @@
         },
         {
           "platform": "hackernews",
+          "title": "Nationalize SpaceX",
+          "url": "https://www.profgmedia.com/p/nationalize-spacex",
+          "score": 11,
+          "author": "7777777phil",
+          "commentCount": 5,
+          "publishedAt": "2026-12-04T20:34:34.000Z"
+        },
+        {
+          "platform": "hackernews",
           "title": "The heart of Starmind: Nvidia announces new computing platform for SpaceX AI",
           "url": "https://www.space.com/space-exploration/satellites/the-heart-of-starmind-nvidia-announces-new-computing-platform-for-spacex-ai-satellites",
           "score": 10,
           "author": "gvieri",
           "commentCount": 14,
           "publishedAt": "2026-12-02T14:17:12.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "Nationalize SpaceX",
-          "url": "https://www.profgmedia.com/p/nationalize-spacex",
-          "score": 10,
-          "author": "7777777phil",
-          "commentCount": 4,
-          "publishedAt": "2026-12-04T20:34:34.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "SpaceX to launch a million satellites but their environmental impact isn't known",
-          "url": "https://theconversation.com/spacex-plans-to-launch-a-million-new-satellites-but-their-environmental-impact-has-barely-been-assessed-297767",
-          "score": 8,
-          "author": "billybuckwheat",
-          "commentCount": 0,
-          "publishedAt": "2026-11-28T18:02:11.000Z"
         },
         {
           "platform": "hackernews",
@@ -2068,6 +2050,15 @@
         },
         {
           "platform": "hackernews",
+          "title": "Tesla's Annual Meeting Proved It Needs a SpaceX Bailout",
+          "url": "https://www.barrons.com/articles/tesla-stock-price-annual-meeting-spacex-0f4028f8",
+          "score": 4,
+          "author": "gwu78",
+          "commentCount": 0,
+          "publishedAt": "2026-12-05T22:49:20.000Z"
+        },
+        {
+          "platform": "hackernews",
           "title": "Nvidia develops GPU system for space that will launch next year with SpaceX",
           "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html",
           "score": 4,
@@ -2083,6 +2074,15 @@
           "author": "cybermango",
           "commentCount": 0,
           "publishedAt": "2026-12-03T23:36:46.000Z"
+        },
+        {
+          "platform": "hackernews",
+          "title": "SpaceX's 1 TW/yr Terafab goal vs. 1.7 GW of installed nameplate compute",
+          "url": "https://theorbiteconomy.com/company/spacex",
+          "score": 3,
+          "author": "theorbiteconomy",
+          "commentCount": 0,
+          "publishedAt": "2026-12-03T18:50:59.000Z"
         }
       ],
       "relatedConceptSlugs": [
@@ -2167,10 +2167,10 @@
     {
       "slug": "starlink",
       "label": "Starlink & Satellite Internet",
-      "score": 255,
-      "delta": 0,
+      "score": 216,
+      "delta": -15,
       "direction": "steady",
-      "mentions": 6,
+      "mentions": 5,
       "sources": [
         {
           "platform": "arxiv",
@@ -2180,15 +2180,6 @@
           "authors": "Jun Wu, Deming Li, Zhenming Zheng et al.",
           "arxivCategory": "cs.CL",
           "publishedAt": "2026-11-16T06:03:48.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "Iran used Elon Musk's Starlink to help wage attacks against U.S.",
-          "url": "https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/",
-          "score": 39,
-          "author": "cwwc",
-          "commentCount": 35,
-          "publishedAt": "2026-11-28T21:32:15.000Z"
         },
         {
           "platform": "hackernews",
@@ -2346,39 +2337,6 @@
       }
     },
     {
-      "slug": "ocean-worlds",
-      "label": "Titan & Ocean Worlds",
-      "score": 200,
-      "delta": 0,
-      "direction": "steady",
-      "mentions": 1,
-      "sources": [
-        {
-          "platform": "arxiv",
-          "title": "TitanMPAS - a new global and regional Titan atmospheric circulation model. Part I: Global model results",
-          "url": "https://arxiv.org/abs/2611.08700",
-          "score": 200,
-          "authors": "Yuan Lian, Mark I. Richardson, Claire E. Newman et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-11-05T21:00:00.000Z"
-        }
-      ],
-      "relatedConceptSlugs": [
-        "titan-submarine"
-      ],
-      "resonance": 18,
-      "quadrant": "dead-zone",
-      "resonanceSignals": {
-        "conceptDepth": 0.22629438553091683,
-        "editorial": 0,
-        "connections": 0,
-        "convergence": 0.15,
-        "deepTopic": 0.8,
-        "pantheon": 0.16,
-        "graveyard": 0
-      }
-    },
-    {
       "slug": "electric-propulsion",
       "label": "Electric Propulsion",
       "score": 200,
@@ -2469,6 +2427,29 @@
         "convergence": 1,
         "deepTopic": 0.8,
         "pantheon": 0.92,
+        "graveyard": 0
+      }
+    },
+    {
+      "slug": "ocean-worlds",
+      "label": "Titan & Ocean Worlds",
+      "score": 0,
+      "delta": 0,
+      "direction": "steady",
+      "mentions": 0,
+      "sources": [],
+      "relatedConceptSlugs": [
+        "titan-submarine"
+      ],
+      "resonance": 18,
+      "quadrant": "dead-zone",
+      "resonanceSignals": {
+        "conceptDepth": 0.22629438553091683,
+        "editorial": 0,
+        "connections": 0,
+        "convergence": 0.15,
+        "deepTopic": 0.8,
+        "pantheon": 0.16,
         "graveyard": 0
       }
     },
