@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T23:57:58.440Z",
+  "generatedAt": "2026-12-06T14:57:06.251Z",
   "topics": [
     {
       "slug": "gravitational-waves",
@@ -534,10 +534,10 @@
     {
       "slug": "black-holes",
       "label": "Black Holes",
-      "score": 7417,
-      "delta": -3,
+      "score": 7217,
+      "delta": -5,
       "direction": "steady",
-      "mentions": 43,
+      "mentions": 42,
       "sources": [
         {
           "platform": "arxiv",
@@ -797,10 +797,10 @@
     {
       "slug": "condensed-matter",
       "label": "Condensed Matter",
-      "score": 6411,
-      "delta": -3,
+      "score": 6211,
+      "delta": -6,
       "direction": "steady",
-      "mentions": 34,
+      "mentions": 33,
       "sources": [
         {
           "platform": "arxiv",
@@ -846,15 +846,6 @@
           "authors": "Dmitrii V. Semenok, Mikhail A. Volkov, Andrey V. Sadakov et al.",
           "arxivCategory": "cond-mat.supr-con",
           "publishedAt": "2026-11-15T18:17:13.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Superconducting Fluctuation Driven Quantum Transport in Bi$_2$Sr$_2$CaCu$_2$O$_{8+δ}$ Thin Films",
-          "url": "https://arxiv.org/abs/2611.09510",
-          "score": 200,
-          "authors": "Sohini Guin, Naresh Shyaga, Jagadish Rajendran et al.",
-          "arxivCategory": "cond-mat.supr-con",
-          "publishedAt": "2026-11-06T14:27:03.000Z"
         },
         {
           "platform": "arxiv",
@@ -909,6 +900,15 @@
           "authors": "Johannes Arceri, Moritz Hornung, Dizhou Xie et al.",
           "arxivCategory": "cond-mat.quant-gas",
           "publishedAt": "2026-11-29T06:20:29.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Optimal Local Preparation of Two-Dimensional Topological States across the Tenfold Way",
+          "url": "https://arxiv.org/abs/2611.38459",
+          "score": 200,
+          "authors": "Xie-Hang Yu, Xun Gao",
+          "arxivCategory": "quant-ph",
+          "publishedAt": "2026-11-28T02:54:21.000Z"
         }
       ],
       "relatedConceptSlugs": [
@@ -1194,10 +1194,10 @@
     {
       "slug": "exoplanets",
       "label": "Exoplanets",
-      "score": 3208,
-      "delta": 0,
+      "score": 3008,
+      "delta": -6,
       "direction": "steady",
-      "mentions": 18,
+      "mentions": 17,
       "sources": [
         {
           "platform": "arxiv",
@@ -1593,7 +1593,7 @@
       "slug": "artemis",
       "label": "Artemis & Lunar Return",
       "score": 1800,
-      "delta": -10,
+      "delta": 0,
       "direction": "steady",
       "mentions": 9,
       "sources": [
@@ -1699,7 +1699,7 @@
       "slug": "fusion-propulsion",
       "label": "Fusion Propulsion",
       "score": 1800,
-      "delta": -10,
+      "delta": 0,
       "direction": "steady",
       "mentions": 9,
       "sources": [
@@ -1971,8 +1971,8 @@
     {
       "slug": "starship",
       "label": "Starship & SpaceX",
-      "score": 918,
-      "delta": -21,
+      "score": 923,
+      "delta": -18,
       "direction": "down",
       "mentions": 25,
       "sources": [
@@ -1982,7 +1982,7 @@
           "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
           "score": 568,
           "author": "jonbaer",
-          "commentCount": 1758,
+          "commentCount": 1761,
           "publishedAt": "2026-12-02T15:41:51.000Z"
         },
         {
@@ -2018,7 +2018,7 @@
           "url": "https://www.profgmedia.com/p/nationalize-spacex",
           "score": 11,
           "author": "7777777phil",
-          "commentCount": 5,
+          "commentCount": 6,
           "publishedAt": "2026-12-04T20:34:34.000Z"
         },
         {
@@ -2029,6 +2029,15 @@
           "author": "gvieri",
           "commentCount": 14,
           "publishedAt": "2026-12-02T14:17:12.000Z"
+        },
+        {
+          "platform": "hackernews",
+          "title": "Tesla's Annual Meeting Proved It Needs a SpaceX Bailout",
+          "url": "https://www.barrons.com/articles/tesla-stock-price-annual-meeting-spacex-0f4028f8",
+          "score": 9,
+          "author": "gwu78",
+          "commentCount": 0,
+          "publishedAt": "2026-12-05T22:49:20.000Z"
         },
         {
           "platform": "hackernews",
@@ -2047,15 +2056,6 @@
           "author": "daniel_iversen",
           "commentCount": 0,
           "publishedAt": "2026-12-03T02:37:01.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "Tesla's Annual Meeting Proved It Needs a SpaceX Bailout",
-          "url": "https://www.barrons.com/articles/tesla-stock-price-annual-meeting-spacex-0f4028f8",
-          "score": 4,
-          "author": "gwu78",
-          "commentCount": 0,
-          "publishedAt": "2026-12-05T22:49:20.000Z"
         },
         {
           "platform": "hackernews",
