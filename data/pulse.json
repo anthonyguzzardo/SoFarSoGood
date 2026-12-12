@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-12T09:16:37.688Z",
+  "generatedAt": "2026-12-12T21:19:28.704Z",
   "topics": [
     {
       "slug": "nanotechnology",
       "label": "Nanotechnology & Metamaterials",
       "score": 8400,
-      "delta": -2,
+      "delta": 0,
       "direction": "steady",
       "mentions": 42,
       "sources": [
@@ -269,8 +269,8 @@
     {
       "slug": "space-telescopes",
       "label": "Space Telescopes",
-      "score": 7516,
-      "delta": -2,
+      "score": 7519,
+      "delta": 0,
       "direction": "steady",
       "mentions": 53,
       "sources": [
@@ -402,10 +402,10 @@
     {
       "slug": "quantum-computing",
       "label": "Quantum Computing",
-      "score": 7437,
-      "delta": 1,
+      "score": 7439,
+      "delta": 0,
       "direction": "steady",
-      "mentions": 51,
+      "mentions": 53,
       "sources": [
         {
           "platform": "arxiv",
@@ -667,10 +667,10 @@
     {
       "slug": "condensed-matter",
       "label": "Condensed Matter",
-      "score": 7014,
+      "score": 6814,
       "delta": -3,
       "direction": "steady",
-      "mentions": 39,
+      "mentions": 38,
       "sources": [
         {
           "platform": "arxiv",
@@ -800,7 +800,7 @@
       "slug": "particle-physics",
       "label": "Particle Physics",
       "score": 6400,
-      "delta": -3,
+      "delta": 0,
       "direction": "steady",
       "mentions": 32,
       "sources": [
@@ -1062,10 +1062,10 @@
     {
       "slug": "cosmology",
       "label": "Cosmology",
-      "score": 5400,
-      "delta": -7,
+      "score": 5200,
+      "delta": -4,
       "direction": "steady",
-      "mentions": 27,
+      "mentions": 26,
       "sources": [
         {
           "platform": "arxiv",
@@ -1326,10 +1326,10 @@
     {
       "slug": "exoplanets",
       "label": "Exoplanets",
-      "score": 2602,
+      "score": 2600,
       "delta": 0,
       "direction": "steady",
-      "mentions": 14,
+      "mentions": 13,
       "sources": [
         {
           "platform": "arxiv",
@@ -1685,7 +1685,7 @@
         "pulsed-fission-fusion"
       ],
       "resonance": 64,
-      "quadrant": "sleeping-giant",
+      "quadrant": "real-deal",
       "resonanceSignals": {
         "conceptDepth": 0.6991803252671503,
         "editorial": 0.7,
@@ -1875,7 +1875,7 @@
       "slug": "asteroid-mining",
       "label": "Asteroid Mining",
       "score": 1200,
-      "delta": -14,
+      "delta": 0,
       "direction": "steady",
       "mentions": 6,
       "sources": [
@@ -1951,11 +1951,83 @@
       }
     },
     {
+      "slug": "mars",
+      "label": "Mars Exploration",
+      "score": 1000,
+      "delta": 0,
+      "direction": "steady",
+      "mentions": 5,
+      "sources": [
+        {
+          "platform": "arxiv",
+          "title": "Intermittency in Solar Wind Turbulence Upstream of Mars: A Statistical Study based on MAVEN Observations",
+          "url": "https://arxiv.org/abs/2612.03616",
+          "score": 200,
+          "authors": "Inés Llorca, Norberto Romanelli, Nahuel Andrés",
+          "arxivCategory": "physics.plasm-ph",
+          "publishedAt": "2026-12-02T11:02:47.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "MAIC-2 v2.3: A Fortran program for simulating the surface temperature, atmospheric water transport and surface glaciation of the planet Mars",
+          "url": "https://arxiv.org/abs/2611.23643",
+          "score": 200,
+          "authors": "Ralf Greve, Björn Grieger, Oliver J. Stenzel",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-11-18T00:07:49.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Sloshing Aware Tube MPC with Partial Tightening for Spacecraft Proximity Operations",
+          "url": "https://arxiv.org/abs/2611.37303",
+          "score": 200,
+          "authors": "Omer Burak Iskender, Keck-Voon Ling, José Luis Redondo Gutiérrez",
+          "arxivCategory": "eess.SY",
+          "publishedAt": "2026-11-27T11:34:12.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Mars Sample Recovery Helicopter Aerial Mode Commander Design Using Executable Models",
+          "url": "https://arxiv.org/abs/2611.35189",
+          "score": 200,
+          "authors": "Laura Jones-Wilson, Fatma Karagoz, Maximilian Vierlboeck et al.",
+          "arxivCategory": "cs.SE",
+          "publishedAt": "2026-11-25T20:23:12.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Atmospheric hydrogen and carbon monoxide sinks as potential biosignatures on Mars",
+          "url": "https://arxiv.org/abs/2612.13446",
+          "score": 200,
+          "authors": "Jan Spacek",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-12-08T16:13:15.000Z"
+        }
+      ],
+      "relatedConceptSlugs": [
+        "mycotecture",
+        "breathing-mars-air",
+        "evacuated-airship-for-mars-missions",
+        "marsbee"
+      ],
+      "resonance": 60,
+      "quadrant": "sleeping-giant",
+      "resonanceSignals": {
+        "conceptDepth": 1,
+        "editorial": 1,
+        "connections": 0,
+        "convergence": 0.075,
+        "deepTopic": 0.8,
+        "pantheon": 0.08,
+        "graveyard": 0
+      }
+    },
+    {
       "slug": "starship",
       "label": "Starship & SpaceX",
-      "score": 1081,
-      "delta": -1,
-      "direction": "steady",
+      "score": 882,
+      "delta": -18,
+      "direction": "down",
       "mentions": 28,
       "sources": [
         {
@@ -1975,15 +2047,6 @@
           "authors": "WenBo Li, Dai Shen, JiChao Tian et al.",
           "arxivCategory": "math.OC",
           "publishedAt": "2026-12-07T10:03:25.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Margin-Inducing Optimal Guidance and Control for Atmospheric Entry",
-          "url": "https://arxiv.org/abs/2611.16891",
-          "score": 200,
-          "authors": "Emily M. Palmer, Anil V. Rao",
-          "arxivCategory": "math.OC",
-          "publishedAt": "2026-11-12T14:49:33.000Z"
         },
         {
           "platform": "hackernews",
@@ -2065,6 +2128,15 @@
           "author": "sebastian_z",
           "commentCount": 1,
           "publishedAt": "2026-12-07T12:48:29.000Z"
+        },
+        {
+          "platform": "hackernews",
+          "title": "SpaceX and Tesla terminate merger talks",
+          "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+          "score": 6,
+          "author": "aghuang",
+          "commentCount": 1,
+          "publishedAt": "2026-12-07T12:00:41.000Z"
         }
       ],
       "relatedConceptSlugs": [
@@ -2084,92 +2156,20 @@
       }
     },
     {
-      "slug": "mars",
-      "label": "Mars Exploration",
-      "score": 1000,
-      "delta": 0,
-      "direction": "steady",
-      "mentions": 5,
-      "sources": [
-        {
-          "platform": "arxiv",
-          "title": "Intermittency in Solar Wind Turbulence Upstream of Mars: A Statistical Study based on MAVEN Observations",
-          "url": "https://arxiv.org/abs/2612.03616",
-          "score": 200,
-          "authors": "Inés Llorca, Norberto Romanelli, Nahuel Andrés",
-          "arxivCategory": "physics.plasm-ph",
-          "publishedAt": "2026-12-02T11:02:47.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "MAIC-2 v2.3: A Fortran program for simulating the surface temperature, atmospheric water transport and surface glaciation of the planet Mars",
-          "url": "https://arxiv.org/abs/2611.23643",
-          "score": 200,
-          "authors": "Ralf Greve, Björn Grieger, Oliver J. Stenzel",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-11-18T00:07:49.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Sloshing Aware Tube MPC with Partial Tightening for Spacecraft Proximity Operations",
-          "url": "https://arxiv.org/abs/2611.37303",
-          "score": 200,
-          "authors": "Omer Burak Iskender, Keck-Voon Ling, José Luis Redondo Gutiérrez",
-          "arxivCategory": "eess.SY",
-          "publishedAt": "2026-11-27T11:34:12.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Mars Sample Recovery Helicopter Aerial Mode Commander Design Using Executable Models",
-          "url": "https://arxiv.org/abs/2611.35189",
-          "score": 200,
-          "authors": "Laura Jones-Wilson, Fatma Karagoz, Maximilian Vierlboeck et al.",
-          "arxivCategory": "cs.SE",
-          "publishedAt": "2026-11-25T20:23:12.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Atmospheric hydrogen and carbon monoxide sinks as potential biosignatures on Mars",
-          "url": "https://arxiv.org/abs/2612.13446",
-          "score": 200,
-          "authors": "Jan Spacek",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-08T16:13:15.000Z"
-        }
-      ],
-      "relatedConceptSlugs": [
-        "mycotecture",
-        "breathing-mars-air",
-        "evacuated-airship-for-mars-missions",
-        "marsbee"
-      ],
-      "resonance": 60,
-      "quadrant": "sleeping-giant",
-      "resonanceSignals": {
-        "conceptDepth": 1,
-        "editorial": 1,
-        "connections": 0,
-        "convergence": 0.075,
-        "deepTopic": 0.8,
-        "pantheon": 0.08,
-        "graveyard": 0
-      }
-    },
-    {
       "slug": "starlink",
       "label": "Starlink & Satellite Internet",
-      "score": 860,
-      "delta": 40,
-      "direction": "up",
+      "score": 862,
+      "delta": 2,
+      "direction": "steady",
       "mentions": 9,
       "sources": [
         {
           "platform": "hackernews",
           "title": "France24 Proves Iran Is Using Starlink to Target U.S. Troops",
           "url": "https://www.techdirt.com/2026/12/11/france24-proves-iran-is-using-starlink-to-target-u-s-troops/",
-          "score": 240,
+          "score": 242,
           "author": "speckx",
-          "commentCount": 105,
+          "commentCount": 114,
           "publishedAt": "2026-12-11T15:58:02.000Z"
         },
         {
@@ -2431,6 +2431,41 @@
       }
     },
     {
+      "slug": "interstellar-travel",
+      "label": "Interstellar Travel",
+      "score": 1,
+      "delta": 200,
+      "direction": "up",
+      "mentions": 1,
+      "sources": [
+        {
+          "platform": "hackernews",
+          "title": "Can't wait for teleportation and interstellar travel",
+          "url": "https://news.ycombinator.com/item?id=50868997",
+          "score": 1,
+          "author": "horsh1",
+          "commentCount": 2,
+          "publishedAt": "2026-12-12T20:02:29.000Z"
+        }
+      ],
+      "relatedConceptSlugs": [
+        "procsima",
+        "dynamic-orbital-slingshot",
+        "solar-system-escape-architecture"
+      ],
+      "resonance": 53,
+      "quadrant": "sleeping-giant",
+      "resonanceSignals": {
+        "conceptDepth": 0.6131471927654584,
+        "editorial": 1,
+        "connections": 0,
+        "convergence": 0.125,
+        "deepTopic": 0.8,
+        "pantheon": 0.92,
+        "graveyard": 0
+      }
+    },
+    {
       "slug": "nuclear-thermal",
       "label": "Nuclear Propulsion",
       "score": 0,
@@ -2450,31 +2485,6 @@
         "editorial": 1,
         "connections": 0.3333333333333333,
         "convergence": 1,
-        "deepTopic": 0.8,
-        "pantheon": 0.92,
-        "graveyard": 0
-      }
-    },
-    {
-      "slug": "interstellar-travel",
-      "label": "Interstellar Travel",
-      "score": 0,
-      "delta": 0,
-      "direction": "steady",
-      "mentions": 0,
-      "sources": [],
-      "relatedConceptSlugs": [
-        "procsima",
-        "dynamic-orbital-slingshot",
-        "solar-system-escape-architecture"
-      ],
-      "resonance": 53,
-      "quadrant": "sleeping-giant",
-      "resonanceSignals": {
-        "conceptDepth": 0.6131471927654584,
-        "editorial": 1,
-        "connections": 0,
-        "convergence": 0.125,
         "deepTopic": 0.8,
         "pantheon": 0.92,
         "graveyard": 0
