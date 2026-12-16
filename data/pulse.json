@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-16T08:28:32.751Z",
+  "generatedAt": "2026-12-16T16:34:12.460Z",
   "topics": [
     {
       "slug": "black-holes",
       "label": "Black Holes",
-      "score": 8815,
+      "score": 8813,
       "delta": 16,
       "direction": "up",
-      "mentions": 48,
+      "mentions": 47,
       "sources": [
         {
           "platform": "arxiv",
@@ -135,12 +135,144 @@
       }
     },
     {
+      "slug": "quantum-computing",
+      "label": "Quantum Computing",
+      "score": 8448,
+      "delta": 2,
+      "direction": "steady",
+      "mentions": 59,
+      "sources": [
+        {
+          "platform": "arxiv",
+          "title": "Infinite Holographic Codes and Charge Reconstruction",
+          "url": "https://arxiv.org/abs/2612.25019",
+          "score": 200,
+          "authors": "Daniel Murphy",
+          "arxivCategory": "hep-th",
+          "publishedAt": "2026-12-15T18:12:25.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Hierarchical learning of device noise from syndrome data",
+          "url": "https://arxiv.org/abs/2612.24639",
+          "score": 200,
+          "authors": "Manav Seksaria, Anil Prabhakar",
+          "arxivCategory": "quant-ph",
+          "publishedAt": "2026-12-15T15:10:02.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Single-ion logical qubit with strongly biased errors",
+          "url": "https://arxiv.org/abs/2612.23715",
+          "score": 200,
+          "authors": "Jameson O'Reilly, Vikas Buchemmavari, Oliver Miller et al.",
+          "arxivCategory": "quant-ph",
+          "publishedAt": "2026-12-15T04:36:14.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "PACS: Pairwise Architecture-Aware Synthesis of Clifford Circuits from Tableaus",
+          "url": "https://arxiv.org/abs/2612.23349",
+          "score": 200,
+          "authors": "Lauri Vuorenkoski",
+          "arxivCategory": "quant-ph",
+          "publishedAt": "2026-12-14T21:40:04.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Low dimensional constructions to superadditivity of classical communication over quantum channels",
+          "url": "https://arxiv.org/abs/2612.22733",
+          "score": 200,
+          "authors": "Hao-Chung Cheng, Benjamin Lovitz, Peixue Wu",
+          "arxivCategory": "quant-ph",
+          "publishedAt": "2026-12-14T17:23:09.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Fault-tolerant single-shot quantum error correction under general local circuit noise",
+          "url": "https://arxiv.org/abs/2612.22323",
+          "score": 200,
+          "authors": "Yuanchen Zhao, Zhengyi Han, Zi-Wen Liu",
+          "arxivCategory": "quant-ph",
+          "publishedAt": "2026-12-14T14:16:48.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Binary Self-Dual Cyclic Codes with Improved Minimum Distances Beyond the Square-Root Bound",
+          "url": "https://arxiv.org/abs/2612.22015",
+          "score": 200,
+          "authors": "Ziling Heng, Qin Du",
+          "arxivCategory": "cs.IT",
+          "publishedAt": "2026-12-14T11:21:18.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "The minimum distance of double circulant cubic residue codes",
+          "url": "https://arxiv.org/abs/2612.19877",
+          "score": 200,
+          "authors": "Wanchu Ma, Cuiping Zhang, Xiaoni Du",
+          "arxivCategory": "cs.IT",
+          "publishedAt": "2026-12-12T11:36:56.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "A Continuously Reloaded Alkali--Alkaline-Earth Atom Array",
+          "url": "https://arxiv.org/abs/2612.19591",
+          "score": 200,
+          "authors": "Yi J. Zhu, Haley M. Nguyen, Bob Bao et al.",
+          "arxivCategory": "quant-ph",
+          "publishedAt": "2026-12-12T03:05:00.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Optimal bounds on permutation-invariant quantum error-correcting codes",
+          "url": "https://arxiv.org/abs/2612.19024",
+          "score": 200,
+          "authors": "Thomas van Meer, Vladyslav Visnevskyi, Liam J. Bond et al.",
+          "arxivCategory": "quant-ph",
+          "publishedAt": "2026-12-11T18:57:56.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+          "url": "https://arxiv.org/abs/2612.18501",
+          "score": 200,
+          "authors": "Yixiong Chen, Yue Ma, Shujia Liang et al.",
+          "arxivCategory": "cs.AI",
+          "publishedAt": "2026-12-11T13:36:29.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "PanDEMonium: Parallel Perturbed Detector Error Models for Fast and Accurate Decoding in Quantum Error Correction",
+          "url": "https://arxiv.org/abs/2612.17800",
+          "score": 200,
+          "authors": "Nicholas S. DiBrita, Ben Lindenbaum, Jason Ludmir et al.",
+          "arxivCategory": "quant-ph",
+          "publishedAt": "2026-12-11T00:24:59.000Z"
+        }
+      ],
+      "relatedConceptSlugs": [
+        "magneto-inductive-communications-for-ocean-worlds"
+      ],
+      "resonance": 30,
+      "quadrant": "hype-cycle",
+      "resonanceSignals": {
+        "conceptDepth": 0.22629438553091683,
+        "editorial": 0.4,
+        "connections": 0,
+        "convergence": 0.025,
+        "deepTopic": 1,
+        "pantheon": 1,
+        "graveyard": 0
+      }
+    },
+    {
       "slug": "nanotechnology",
       "label": "Nanotechnology & Metamaterials",
-      "score": 8600,
+      "score": 8400,
       "delta": 0,
       "direction": "steady",
-      "mentions": 43,
+      "mentions": 42,
       "sources": [
         {
           "platform": "arxiv",
@@ -264,138 +396,6 @@
         "convergence": 0.15,
         "deepTopic": 0.8,
         "pantheon": 0.92,
-        "graveyard": 0
-      }
-    },
-    {
-      "slug": "quantum-computing",
-      "label": "Quantum Computing",
-      "score": 8458,
-      "delta": 2,
-      "direction": "steady",
-      "mentions": 62,
-      "sources": [
-        {
-          "platform": "arxiv",
-          "title": "Infinite Holographic Codes and Charge Reconstruction",
-          "url": "https://arxiv.org/abs/2612.25019",
-          "score": 200,
-          "authors": "Daniel Murphy",
-          "arxivCategory": "hep-th",
-          "publishedAt": "2026-12-15T18:12:25.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Hierarchical learning of device noise from syndrome data",
-          "url": "https://arxiv.org/abs/2612.24639",
-          "score": 200,
-          "authors": "Manav Seksaria, Anil Prabhakar",
-          "arxivCategory": "quant-ph",
-          "publishedAt": "2026-12-15T15:10:02.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Single-ion logical qubit with strongly biased errors",
-          "url": "https://arxiv.org/abs/2612.23715",
-          "score": 200,
-          "authors": "Jameson O'Reilly, Vikas Buchemmavari, Oliver Miller et al.",
-          "arxivCategory": "quant-ph",
-          "publishedAt": "2026-12-15T04:36:14.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "PACS: Pairwise Architecture-Aware Synthesis of Clifford Circuits from Tableaus",
-          "url": "https://arxiv.org/abs/2612.23349",
-          "score": 200,
-          "authors": "Lauri Vuorenkoski",
-          "arxivCategory": "quant-ph",
-          "publishedAt": "2026-12-14T21:40:04.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Low dimensional constructions to superadditivity of classical communication over quantum channels",
-          "url": "https://arxiv.org/abs/2612.22733",
-          "score": 200,
-          "authors": "Hao-Chung Cheng, Benjamin Lovitz, Peixue Wu",
-          "arxivCategory": "quant-ph",
-          "publishedAt": "2026-12-14T17:23:09.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Fault-tolerant single-shot quantum error correction under general local circuit noise",
-          "url": "https://arxiv.org/abs/2612.22323",
-          "score": 200,
-          "authors": "Yuanchen Zhao, Zhengyi Han, Zi-Wen Liu",
-          "arxivCategory": "quant-ph",
-          "publishedAt": "2026-12-14T14:16:48.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Binary Self-Dual Cyclic Codes with Improved Minimum Distances Beyond the Square-Root Bound",
-          "url": "https://arxiv.org/abs/2612.22015",
-          "score": 200,
-          "authors": "Ziling Heng, Qin Du",
-          "arxivCategory": "cs.IT",
-          "publishedAt": "2026-12-14T11:21:18.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "The minimum distance of double circulant cubic residue codes",
-          "url": "https://arxiv.org/abs/2612.19877",
-          "score": 200,
-          "authors": "Wanchu Ma, Cuiping Zhang, Xiaoni Du",
-          "arxivCategory": "cs.IT",
-          "publishedAt": "2026-12-12T11:36:56.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "A Continuously Reloaded Alkali--Alkaline-Earth Atom Array",
-          "url": "https://arxiv.org/abs/2612.19591",
-          "score": 200,
-          "authors": "Yi J. Zhu, Haley M. Nguyen, Bob Bao et al.",
-          "arxivCategory": "quant-ph",
-          "publishedAt": "2026-12-12T03:05:00.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Optimal bounds on permutation-invariant quantum error-correcting codes",
-          "url": "https://arxiv.org/abs/2612.19024",
-          "score": 200,
-          "authors": "Thomas van Meer, Vladyslav Visnevskyi, Liam J. Bond et al.",
-          "arxivCategory": "quant-ph",
-          "publishedAt": "2026-12-11T18:57:56.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
-          "url": "https://arxiv.org/abs/2612.18501",
-          "score": 200,
-          "authors": "Yixiong Chen, Yue Ma, Shujia Liang et al.",
-          "arxivCategory": "cs.AI",
-          "publishedAt": "2026-12-11T13:36:29.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "PanDEMonium: Parallel Perturbed Detector Error Models for Fast and Accurate Decoding in Quantum Error Correction",
-          "url": "https://arxiv.org/abs/2612.17800",
-          "score": 200,
-          "authors": "Nicholas S. DiBrita, Ben Lindenbaum, Jason Ludmir et al.",
-          "arxivCategory": "quant-ph",
-          "publishedAt": "2026-12-11T00:24:59.000Z"
-        }
-      ],
-      "relatedConceptSlugs": [
-        "magneto-inductive-communications-for-ocean-worlds"
-      ],
-      "resonance": 30,
-      "quadrant": "hype-cycle",
-      "resonanceSignals": {
-        "conceptDepth": 0.22629438553091683,
-        "editorial": 0.4,
-        "connections": 0,
-        "convergence": 0.025,
-        "deepTopic": 1,
-        "pantheon": 1,
         "graveyard": 0
       }
     },
@@ -534,10 +534,10 @@
     {
       "slug": "space-telescopes",
       "label": "Space Telescopes",
-      "score": 7437,
+      "score": 7436,
       "delta": 9,
       "direction": "steady",
-      "mentions": 46,
+      "mentions": 45,
       "sources": [
         {
           "platform": "arxiv",
@@ -668,7 +668,7 @@
       "slug": "condensed-matter",
       "label": "Condensed Matter",
       "score": 6561,
-      "delta": -6,
+      "delta": -3,
       "direction": "steady",
       "mentions": 36,
       "sources": [
@@ -1572,122 +1572,6 @@
       }
     },
     {
-      "slug": "fusion-propulsion",
-      "label": "Fusion Propulsion",
-      "score": 2000,
-      "delta": -9,
-      "direction": "steady",
-      "mentions": 10,
-      "sources": [
-        {
-          "platform": "arxiv",
-          "title": "Agentic AI Optimization of a Verifiable $1/\\sqrt{x}$ Quantum Circuit",
-          "url": "https://arxiv.org/abs/2612.20052",
-          "score": 200,
-          "authors": "Gianluca Longoni",
-          "arxivCategory": "cs.AI",
-          "publishedAt": "2026-12-12T15:36:47.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "High-yield design options for a next-generation indirect-drive inertial confinement fusion facility",
-          "url": "https://arxiv.org/abs/2612.00400",
-          "score": 200,
-          "authors": "C. R. Weber, D. S. Clark, S. Davidovits et al.",
-          "arxivCategory": "physics.plasm-ph",
-          "publishedAt": "2026-11-30T21:32:37.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Hot-Layer Ignition in High-Gain Inertial Confinement Fusion",
-          "url": "https://arxiv.org/abs/2611.27760",
-          "score": 200,
-          "authors": "M. Lourmande, B. Canaud",
-          "arxivCategory": "physics.plasm-ph",
-          "publishedAt": "2026-11-20T15:47:14.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "The role of externally-driven density fluctuations in the enhancement of beam spray",
-          "url": "https://arxiv.org/abs/2611.24914",
-          "score": 200,
-          "authors": "Kyle R. McMillen, Ian D. Min-Roberts, Russell K. Follett et al.",
-          "arxivCategory": "physics.plasm-ph",
-          "publishedAt": "2026-11-18T18:47:57.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Laser Processing for Energy Applications",
-          "url": "https://arxiv.org/abs/2611.21024",
-          "score": 200,
-          "authors": "Marcos Soldera, Robert Baumann, Bogdan Voisiat et al.",
-          "arxivCategory": "physics.optics",
-          "publishedAt": "2026-11-16T12:41:35.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Finding self-consistent solutions by physics-informed neural network",
-          "url": "https://arxiv.org/abs/2612.19933",
-          "score": 200,
-          "authors": "Takahiro BANDO, Kotaro OTOMURA, Genta YOSHIMURA et al.",
-          "arxivCategory": "physics.plasm-ph",
-          "publishedAt": "2026-12-12T12:54:41.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "PKURF: A Kinetic Full Wave Solver with FDFD Method",
-          "url": "https://arxiv.org/abs/2612.18133",
-          "score": 200,
-          "authors": "Yiting Yin, Ziyu Wang, Pizhao Qin et al.",
-          "arxivCategory": "physics.plasm-ph",
-          "publishedAt": "2026-12-11T08:14:44.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "GyroSplat: Direct and Differentiable Linear Representations of Plasma Turbulence",
-          "url": "https://arxiv.org/abs/2612.01444",
-          "score": 200,
-          "authors": "Gerald Gutenbrunner, Andreas Radler, Gianluca Galletti et al.",
-          "arxivCategory": "physics.plasm-ph",
-          "publishedAt": "2026-12-01T10:02:37.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Quantum theory and limits of adiabatic guiding-center control",
-          "url": "https://arxiv.org/abs/2611.41911",
-          "score": 200,
-          "authors": "Wonyong Chung",
-          "arxivCategory": "quant-ph",
-          "publishedAt": "2026-11-30T18:59:53.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Angular momentum eigenmodes of a cold magnetized plasma",
-          "url": "https://arxiv.org/abs/2611.37127",
-          "score": 200,
-          "authors": "Jean-Marcel Rax, Julien Langlois, Renaud Gueroult",
-          "arxivCategory": "physics.plasm-ph",
-          "publishedAt": "2026-11-27T09:14:47.000Z"
-        }
-      ],
-      "relatedConceptSlugs": [
-        "gradient-field-imploding-liner-fusion-propulsion",
-        "fusion-enabled-pluto-orbiter",
-        "pulsed-fission-fusion"
-      ],
-      "resonance": 64,
-      "quadrant": "real-deal",
-      "resonanceSignals": {
-        "conceptDepth": 0.6991803252671503,
-        "editorial": 0.7,
-        "connections": 0,
-        "convergence": 0.975,
-        "deepTopic": 1,
-        "pantheon": 0.92,
-        "graveyard": 0
-      }
-    },
-    {
       "slug": "artemis",
       "label": "Artemis & Lunar Return",
       "score": 1800,
@@ -1790,6 +1674,113 @@
         "convergence": 0.025,
         "deepTopic": 0.8,
         "pantheon": 0.08,
+        "graveyard": 0
+      }
+    },
+    {
+      "slug": "fusion-propulsion",
+      "label": "Fusion Propulsion",
+      "score": 1800,
+      "delta": -10,
+      "direction": "steady",
+      "mentions": 9,
+      "sources": [
+        {
+          "platform": "arxiv",
+          "title": "Agentic AI Optimization of a Verifiable $1/\\sqrt{x}$ Quantum Circuit",
+          "url": "https://arxiv.org/abs/2612.20052",
+          "score": 200,
+          "authors": "Gianluca Longoni",
+          "arxivCategory": "cs.AI",
+          "publishedAt": "2026-12-12T15:36:47.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "High-yield design options for a next-generation indirect-drive inertial confinement fusion facility",
+          "url": "https://arxiv.org/abs/2612.00400",
+          "score": 200,
+          "authors": "C. R. Weber, D. S. Clark, S. Davidovits et al.",
+          "arxivCategory": "physics.plasm-ph",
+          "publishedAt": "2026-11-30T21:32:37.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Hot-Layer Ignition in High-Gain Inertial Confinement Fusion",
+          "url": "https://arxiv.org/abs/2611.27760",
+          "score": 200,
+          "authors": "M. Lourmande, B. Canaud",
+          "arxivCategory": "physics.plasm-ph",
+          "publishedAt": "2026-11-20T15:47:14.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "The role of externally-driven density fluctuations in the enhancement of beam spray",
+          "url": "https://arxiv.org/abs/2611.24914",
+          "score": 200,
+          "authors": "Kyle R. McMillen, Ian D. Min-Roberts, Russell K. Follett et al.",
+          "arxivCategory": "physics.plasm-ph",
+          "publishedAt": "2026-11-18T18:47:57.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Finding self-consistent solutions by physics-informed neural network",
+          "url": "https://arxiv.org/abs/2612.19933",
+          "score": 200,
+          "authors": "Takahiro BANDO, Kotaro OTOMURA, Genta YOSHIMURA et al.",
+          "arxivCategory": "physics.plasm-ph",
+          "publishedAt": "2026-12-12T12:54:41.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "PKURF: A Kinetic Full Wave Solver with FDFD Method",
+          "url": "https://arxiv.org/abs/2612.18133",
+          "score": 200,
+          "authors": "Yiting Yin, Ziyu Wang, Pizhao Qin et al.",
+          "arxivCategory": "physics.plasm-ph",
+          "publishedAt": "2026-12-11T08:14:44.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "GyroSplat: Direct and Differentiable Linear Representations of Plasma Turbulence",
+          "url": "https://arxiv.org/abs/2612.01444",
+          "score": 200,
+          "authors": "Gerald Gutenbrunner, Andreas Radler, Gianluca Galletti et al.",
+          "arxivCategory": "physics.plasm-ph",
+          "publishedAt": "2026-12-01T10:02:37.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Quantum theory and limits of adiabatic guiding-center control",
+          "url": "https://arxiv.org/abs/2611.41911",
+          "score": 200,
+          "authors": "Wonyong Chung",
+          "arxivCategory": "quant-ph",
+          "publishedAt": "2026-11-30T18:59:53.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Angular momentum eigenmodes of a cold magnetized plasma",
+          "url": "https://arxiv.org/abs/2611.37127",
+          "score": 200,
+          "authors": "Jean-Marcel Rax, Julien Langlois, Renaud Gueroult",
+          "arxivCategory": "physics.plasm-ph",
+          "publishedAt": "2026-11-27T09:14:47.000Z"
+        }
+      ],
+      "relatedConceptSlugs": [
+        "gradient-field-imploding-liner-fusion-propulsion",
+        "fusion-enabled-pluto-orbiter",
+        "pulsed-fission-fusion"
+      ],
+      "resonance": 64,
+      "quadrant": "real-deal",
+      "resonanceSignals": {
+        "conceptDepth": 0.6991803252671503,
+        "editorial": 0.7,
+        "connections": 0,
+        "convergence": 0.975,
+        "deepTopic": 1,
+        "pantheon": 0.92,
         "graveyard": 0
       }
     },
@@ -2025,10 +2016,10 @@
     {
       "slug": "starlink",
       "label": "Starlink & Satellite Internet",
-      "score": 670,
-      "delta": -22,
+      "score": 672,
+      "delta": -23,
       "direction": "down",
-      "mentions": 9,
+      "mentions": 10,
       "sources": [
         {
           "platform": "hackernews",
@@ -2083,6 +2074,15 @@
           "author": "davelondon",
           "commentCount": 1,
           "publishedAt": "2026-12-11T12:28:34.000Z"
+        },
+        {
+          "platform": "hackernews",
+          "title": "Charter CEO: Starlink Is Slowing Spectrum's Rural Subscriber Growth",
+          "url": "https://www.pcmag.com/news/charter-ceo-starlink-is-slowing-spectrums-rural-subscriber-growth",
+          "score": 2,
+          "author": "TMWNN",
+          "commentCount": 0,
+          "publishedAt": "2026-12-16T12:26:15.000Z"
         },
         {
           "platform": "hackernews",
@@ -2173,10 +2173,10 @@
     {
       "slug": "starship",
       "label": "Starship & SpaceX",
-      "score": 254,
-      "delta": -2,
+      "score": 259,
+      "delta": 8,
       "direction": "steady",
-      "mentions": 16,
+      "mentions": 17,
       "sources": [
         {
           "platform": "arxiv",
@@ -2191,9 +2191,9 @@
           "platform": "hackernews",
           "title": "SpaceX wins vote for controversial $50B, 6GW Colossus 3 AZ datacenter",
           "url": "https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife",
-          "score": 17,
+          "score": 20,
           "author": "gmays",
-          "commentCount": 12,
+          "commentCount": 14,
           "publishedAt": "2026-12-16T01:25:01.000Z"
         },
         {
@@ -2270,21 +2270,21 @@
         },
         {
           "platform": "hackernews",
+          "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
+          "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
+          "score": 2,
+          "author": "rbanffy",
+          "commentCount": 0,
+          "publishedAt": "2026-12-16T16:01:14.000Z"
+        },
+        {
+          "platform": "hackernews",
           "title": "Why the SpaceX-Tesla merger fell apart",
           "url": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
           "score": 2,
           "author": "aghuang",
           "commentCount": 1,
           "publishedAt": "2026-12-13T13:38:06.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
-          "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
-          "score": 1,
-          "author": "PaulHoule",
-          "commentCount": 0,
-          "publishedAt": "2026-12-15T14:33:52.000Z"
         }
       ],
       "relatedConceptSlugs": [
