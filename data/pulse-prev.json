@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-16T16:34:12.460Z",
+  "generatedAt": "2026-12-16T23:52:25.870Z",
   "topics": [
     {
       "slug": "black-holes",
       "label": "Black Holes",
       "score": 8813,
-      "delta": 16,
-      "direction": "up",
+      "delta": 0,
+      "direction": "steady",
       "mentions": 47,
       "sources": [
         {
@@ -135,142 +135,10 @@
       }
     },
     {
-      "slug": "quantum-computing",
-      "label": "Quantum Computing",
-      "score": 8448,
-      "delta": 2,
-      "direction": "steady",
-      "mentions": 59,
-      "sources": [
-        {
-          "platform": "arxiv",
-          "title": "Infinite Holographic Codes and Charge Reconstruction",
-          "url": "https://arxiv.org/abs/2612.25019",
-          "score": 200,
-          "authors": "Daniel Murphy",
-          "arxivCategory": "hep-th",
-          "publishedAt": "2026-12-15T18:12:25.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Hierarchical learning of device noise from syndrome data",
-          "url": "https://arxiv.org/abs/2612.24639",
-          "score": 200,
-          "authors": "Manav Seksaria, Anil Prabhakar",
-          "arxivCategory": "quant-ph",
-          "publishedAt": "2026-12-15T15:10:02.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Single-ion logical qubit with strongly biased errors",
-          "url": "https://arxiv.org/abs/2612.23715",
-          "score": 200,
-          "authors": "Jameson O'Reilly, Vikas Buchemmavari, Oliver Miller et al.",
-          "arxivCategory": "quant-ph",
-          "publishedAt": "2026-12-15T04:36:14.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "PACS: Pairwise Architecture-Aware Synthesis of Clifford Circuits from Tableaus",
-          "url": "https://arxiv.org/abs/2612.23349",
-          "score": 200,
-          "authors": "Lauri Vuorenkoski",
-          "arxivCategory": "quant-ph",
-          "publishedAt": "2026-12-14T21:40:04.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Low dimensional constructions to superadditivity of classical communication over quantum channels",
-          "url": "https://arxiv.org/abs/2612.22733",
-          "score": 200,
-          "authors": "Hao-Chung Cheng, Benjamin Lovitz, Peixue Wu",
-          "arxivCategory": "quant-ph",
-          "publishedAt": "2026-12-14T17:23:09.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Fault-tolerant single-shot quantum error correction under general local circuit noise",
-          "url": "https://arxiv.org/abs/2612.22323",
-          "score": 200,
-          "authors": "Yuanchen Zhao, Zhengyi Han, Zi-Wen Liu",
-          "arxivCategory": "quant-ph",
-          "publishedAt": "2026-12-14T14:16:48.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Binary Self-Dual Cyclic Codes with Improved Minimum Distances Beyond the Square-Root Bound",
-          "url": "https://arxiv.org/abs/2612.22015",
-          "score": 200,
-          "authors": "Ziling Heng, Qin Du",
-          "arxivCategory": "cs.IT",
-          "publishedAt": "2026-12-14T11:21:18.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "The minimum distance of double circulant cubic residue codes",
-          "url": "https://arxiv.org/abs/2612.19877",
-          "score": 200,
-          "authors": "Wanchu Ma, Cuiping Zhang, Xiaoni Du",
-          "arxivCategory": "cs.IT",
-          "publishedAt": "2026-12-12T11:36:56.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "A Continuously Reloaded Alkali--Alkaline-Earth Atom Array",
-          "url": "https://arxiv.org/abs/2612.19591",
-          "score": 200,
-          "authors": "Yi J. Zhu, Haley M. Nguyen, Bob Bao et al.",
-          "arxivCategory": "quant-ph",
-          "publishedAt": "2026-12-12T03:05:00.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Optimal bounds on permutation-invariant quantum error-correcting codes",
-          "url": "https://arxiv.org/abs/2612.19024",
-          "score": 200,
-          "authors": "Thomas van Meer, Vladyslav Visnevskyi, Liam J. Bond et al.",
-          "arxivCategory": "quant-ph",
-          "publishedAt": "2026-12-11T18:57:56.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
-          "url": "https://arxiv.org/abs/2612.18501",
-          "score": 200,
-          "authors": "Yixiong Chen, Yue Ma, Shujia Liang et al.",
-          "arxivCategory": "cs.AI",
-          "publishedAt": "2026-12-11T13:36:29.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "PanDEMonium: Parallel Perturbed Detector Error Models for Fast and Accurate Decoding in Quantum Error Correction",
-          "url": "https://arxiv.org/abs/2612.17800",
-          "score": 200,
-          "authors": "Nicholas S. DiBrita, Ben Lindenbaum, Jason Ludmir et al.",
-          "arxivCategory": "quant-ph",
-          "publishedAt": "2026-12-11T00:24:59.000Z"
-        }
-      ],
-      "relatedConceptSlugs": [
-        "magneto-inductive-communications-for-ocean-worlds"
-      ],
-      "resonance": 30,
-      "quadrant": "hype-cycle",
-      "resonanceSignals": {
-        "conceptDepth": 0.22629438553091683,
-        "editorial": 0.4,
-        "connections": 0,
-        "convergence": 0.025,
-        "deepTopic": 1,
-        "pantheon": 1,
-        "graveyard": 0
-      }
-    },
-    {
       "slug": "nanotechnology",
       "label": "Nanotechnology & Metamaterials",
       "score": 8400,
-      "delta": 0,
+      "delta": -2,
       "direction": "steady",
       "mentions": 42,
       "sources": [
@@ -400,10 +268,142 @@
       }
     },
     {
+      "slug": "quantum-computing",
+      "label": "Quantum Computing",
+      "score": 8363,
+      "delta": -1,
+      "direction": "steady",
+      "mentions": 59,
+      "sources": [
+        {
+          "platform": "arxiv",
+          "title": "Infinite Holographic Codes and Charge Reconstruction",
+          "url": "https://arxiv.org/abs/2612.25019",
+          "score": 200,
+          "authors": "Daniel Murphy",
+          "arxivCategory": "hep-th",
+          "publishedAt": "2026-12-15T18:12:25.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Hierarchical learning of device noise from syndrome data",
+          "url": "https://arxiv.org/abs/2612.24639",
+          "score": 200,
+          "authors": "Manav Seksaria, Anil Prabhakar",
+          "arxivCategory": "quant-ph",
+          "publishedAt": "2026-12-15T15:10:02.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Single-ion logical qubit with strongly biased errors",
+          "url": "https://arxiv.org/abs/2612.23715",
+          "score": 200,
+          "authors": "Jameson O'Reilly, Vikas Buchemmavari, Oliver Miller et al.",
+          "arxivCategory": "quant-ph",
+          "publishedAt": "2026-12-15T04:36:14.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "PACS: Pairwise Architecture-Aware Synthesis of Clifford Circuits from Tableaus",
+          "url": "https://arxiv.org/abs/2612.23349",
+          "score": 200,
+          "authors": "Lauri Vuorenkoski",
+          "arxivCategory": "quant-ph",
+          "publishedAt": "2026-12-14T21:40:04.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Low dimensional constructions to superadditivity of classical communication over quantum channels",
+          "url": "https://arxiv.org/abs/2612.22733",
+          "score": 200,
+          "authors": "Hao-Chung Cheng, Benjamin Lovitz, Peixue Wu",
+          "arxivCategory": "quant-ph",
+          "publishedAt": "2026-12-14T17:23:09.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Fault-tolerant single-shot quantum error correction under general local circuit noise",
+          "url": "https://arxiv.org/abs/2612.22323",
+          "score": 200,
+          "authors": "Yuanchen Zhao, Zhengyi Han, Zi-Wen Liu",
+          "arxivCategory": "quant-ph",
+          "publishedAt": "2026-12-14T14:16:48.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Binary Self-Dual Cyclic Codes with Improved Minimum Distances Beyond the Square-Root Bound",
+          "url": "https://arxiv.org/abs/2612.22015",
+          "score": 200,
+          "authors": "Ziling Heng, Qin Du",
+          "arxivCategory": "cs.IT",
+          "publishedAt": "2026-12-14T11:21:18.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "The minimum distance of double circulant cubic residue codes",
+          "url": "https://arxiv.org/abs/2612.19877",
+          "score": 200,
+          "authors": "Wanchu Ma, Cuiping Zhang, Xiaoni Du",
+          "arxivCategory": "cs.IT",
+          "publishedAt": "2026-12-12T11:36:56.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "A Continuously Reloaded Alkali--Alkaline-Earth Atom Array",
+          "url": "https://arxiv.org/abs/2612.19591",
+          "score": 200,
+          "authors": "Yi J. Zhu, Haley M. Nguyen, Bob Bao et al.",
+          "arxivCategory": "quant-ph",
+          "publishedAt": "2026-12-12T03:05:00.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Optimal bounds on permutation-invariant quantum error-correcting codes",
+          "url": "https://arxiv.org/abs/2612.19024",
+          "score": 200,
+          "authors": "Thomas van Meer, Vladyslav Visnevskyi, Liam J. Bond et al.",
+          "arxivCategory": "quant-ph",
+          "publishedAt": "2026-12-11T18:57:56.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+          "url": "https://arxiv.org/abs/2612.18501",
+          "score": 200,
+          "authors": "Yixiong Chen, Yue Ma, Shujia Liang et al.",
+          "arxivCategory": "cs.AI",
+          "publishedAt": "2026-12-11T13:36:29.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "PanDEMonium: Parallel Perturbed Detector Error Models for Fast and Accurate Decoding in Quantum Error Correction",
+          "url": "https://arxiv.org/abs/2612.17800",
+          "score": 200,
+          "authors": "Nicholas S. DiBrita, Ben Lindenbaum, Jason Ludmir et al.",
+          "arxivCategory": "quant-ph",
+          "publishedAt": "2026-12-11T00:24:59.000Z"
+        }
+      ],
+      "relatedConceptSlugs": [
+        "magneto-inductive-communications-for-ocean-worlds"
+      ],
+      "resonance": 30,
+      "quadrant": "hype-cycle",
+      "resonanceSignals": {
+        "conceptDepth": 0.22629438553091683,
+        "editorial": 0.4,
+        "connections": 0,
+        "convergence": 0.025,
+        "deepTopic": 1,
+        "pantheon": 1,
+        "graveyard": 0
+      }
+    },
+    {
       "slug": "gravitational-waves",
       "label": "Gravitational Waves",
       "score": 7802,
-      "delta": -9,
+      "delta": 0,
       "direction": "steady",
       "mentions": 40,
       "sources": [
@@ -535,7 +535,7 @@
       "slug": "space-telescopes",
       "label": "Space Telescopes",
       "score": 7436,
-      "delta": 9,
+      "delta": 0,
       "direction": "steady",
       "mentions": 45,
       "sources": [
@@ -667,10 +667,10 @@
     {
       "slug": "condensed-matter",
       "label": "Condensed Matter",
-      "score": 6561,
-      "delta": -3,
+      "score": 6556,
+      "delta": 0,
       "direction": "steady",
-      "mentions": 36,
+      "mentions": 35,
       "sources": [
         {
           "platform": "arxiv",
@@ -1063,7 +1063,7 @@
       "slug": "cosmology",
       "label": "Cosmology",
       "score": 5200,
-      "delta": 4,
+      "delta": 0,
       "direction": "steady",
       "mentions": 26,
       "sources": [
@@ -1194,10 +1194,10 @@
     {
       "slug": "exoplanets",
       "label": "Exoplanets",
-      "score": 3400,
-      "delta": 21,
-      "direction": "up",
-      "mentions": 17,
+      "score": 3200,
+      "delta": -6,
+      "direction": "steady",
+      "mentions": 16,
       "sources": [
         {
           "platform": "arxiv",
@@ -1216,15 +1216,6 @@
           "authors": "Avraham Binnenfeld, Shay Zucker, Tsevi Mazeh et al.",
           "arxivCategory": "astro-ph.EP",
           "publishedAt": "2026-12-02T08:21:51.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "The JWST Sub-Jupiters Survey: Observed Sensitivities to the Wide-Separation, Cold, Sub-Jupiter Exoplanet Population",
-          "url": "https://arxiv.org/abs/2611.21468",
-          "score": 200,
-          "authors": "Giovanni M. Strampelli, Aarynn L. Carter, Beth Biller et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-11-16T17:47:55.000Z"
         },
         {
           "platform": "arxiv",
@@ -1306,6 +1297,15 @@
           "authors": "Fatemeh Rahimi, Ahmad Farhani Asl",
           "arxivCategory": "astro-ph.EP",
           "publishedAt": "2026-11-22T22:46:54.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Reassessment of Planetary Parameters and Statistical Validation of 187 Kepler Habitable-Zone and Near Habitable Confirmed and Candidate Planets",
+          "url": "https://arxiv.org/abs/2611.28818",
+          "score": 200,
+          "authors": "Md Abdullah Al Zaman, Ian J. M. Crossfield, Ekrem Murat Esmer et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-11-21T14:07:40.000Z"
         }
       ],
       "relatedConceptSlugs": [
@@ -1457,121 +1457,6 @@
       }
     },
     {
-      "slug": "astrobiology",
-      "label": "Astrobiology",
-      "score": 2000,
-      "delta": 0,
-      "direction": "steady",
-      "mentions": 10,
-      "sources": [
-        {
-          "platform": "arxiv",
-          "title": "A Discussion on the Chemical Origins of Life as We Don't Know It",
-          "url": "https://arxiv.org/abs/2611.35030",
-          "score": 200,
-          "authors": "Martin Rahm, Carol Cleland, Valentina Erastova et al.",
-          "arxivCategory": "astro-ph.IM",
-          "publishedAt": "2026-11-24T21:26:53.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Planetary biotechnospheres, biotechnosignatures and the search for extraterrestrial intelligence",
-          "url": "https://arxiv.org/abs/2611.33404",
-          "score": 200,
-          "authors": "Irina K. Romanovskaya",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-11-24T20:26:43.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Transition Zone from ExoEarth to ExoVenus: Critical Insight from Planets on the Edge",
-          "url": "https://arxiv.org/abs/2611.25255",
-          "score": 200,
-          "authors": "Lisa Kaltenegger, Abigail Bohl, Connor Novak et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-11-18T22:40:40.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Atmospheric hydrogen and carbon monoxide sinks as potential biosignatures on Mars",
-          "url": "https://arxiv.org/abs/2612.13446",
-          "score": 200,
-          "authors": "Jan Spacek",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-08T16:13:15.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Extraterrestrial Silence within 100 Light Years Despite Earth's Detectable Biosphere",
-          "url": "https://arxiv.org/abs/2612.12114",
-          "score": 200,
-          "authors": "Geoffrey W. Marcy",
-          "arxivCategory": "physics.pop-ph",
-          "publishedAt": "2026-12-07T21:31:17.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Beyond Nested Sampling: Amortized Bayesian Model Comparison for Exoplanet Atmospheres",
-          "url": "https://arxiv.org/abs/2611.38159",
-          "score": 200,
-          "authors": "Nicolas Waehner, Carolina Cuesta-Lazaro, Daniel Muthukrishna et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-11-27T19:00:05.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "The Circumbinary Disk of HD 34700A: III. Methanol and formaldehyde line detections",
-          "url": "https://arxiv.org/abs/2612.17295",
-          "score": 200,
-          "authors": "J. Stadler, C. Hernández-Vera, M. Benisty et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-10T18:51:00.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "From Little Red Dots to Living Worlds: Following the First Prebiotic Molecules Through Cosmic Time",
-          "url": "https://arxiv.org/abs/2611.41482",
-          "score": 200,
-          "authors": "Yu Wang, Remo Ruffini, Giorgio Sonnino",
-          "arxivCategory": "astro-ph.GA",
-          "publishedAt": "2026-11-30T15:59:50.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Updated View on Titan's Habitability: Interior and Surface Aqueous Environments",
-          "url": "https://arxiv.org/abs/2611.28186",
-          "score": 200,
-          "authors": "Diogo Gonçalves, Lígia F. Coelho, Catarina Miranda et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-11-20T12:01:45.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "A Science Traceability Matrix for Micro-arcsecond Resolution X-ray Imaging",
-          "url": "https://arxiv.org/abs/2611.21770",
-          "score": 200,
-          "authors": "Jenna M. Cann, Kimberly A. Weaver, Ryan W. Pfeifle et al.",
-          "arxivCategory": "astro-ph.IM",
-          "publishedAt": "2026-11-16T19:03:20.000Z"
-        }
-      ],
-      "relatedConceptSlugs": [
-        "astropharmacy",
-        "venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology"
-      ],
-      "resonance": 53,
-      "quadrant": "real-deal",
-      "resonanceSignals": {
-        "conceptDepth": 0.5113915944693856,
-        "editorial": 1,
-        "connections": 0.3333333333333333,
-        "convergence": 0.275,
-        "deepTopic": 0.8,
-        "pantheon": 0.08,
-        "graveyard": 0
-      }
-    },
-    {
       "slug": "artemis",
       "label": "Artemis & Lunar Return",
       "score": 1800,
@@ -1672,6 +1557,112 @@
         "editorial": 1,
         "connections": 0,
         "convergence": 0.025,
+        "deepTopic": 0.8,
+        "pantheon": 0.08,
+        "graveyard": 0
+      }
+    },
+    {
+      "slug": "astrobiology",
+      "label": "Astrobiology",
+      "score": 1800,
+      "delta": -10,
+      "direction": "steady",
+      "mentions": 9,
+      "sources": [
+        {
+          "platform": "arxiv",
+          "title": "A Discussion on the Chemical Origins of Life as We Don't Know It",
+          "url": "https://arxiv.org/abs/2611.35030",
+          "score": 200,
+          "authors": "Martin Rahm, Carol Cleland, Valentina Erastova et al.",
+          "arxivCategory": "astro-ph.IM",
+          "publishedAt": "2026-11-24T21:26:53.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Planetary biotechnospheres, biotechnosignatures and the search for extraterrestrial intelligence",
+          "url": "https://arxiv.org/abs/2611.33404",
+          "score": 200,
+          "authors": "Irina K. Romanovskaya",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-11-24T20:26:43.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Transition Zone from ExoEarth to ExoVenus: Critical Insight from Planets on the Edge",
+          "url": "https://arxiv.org/abs/2611.25255",
+          "score": 200,
+          "authors": "Lisa Kaltenegger, Abigail Bohl, Connor Novak et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-11-18T22:40:40.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Atmospheric hydrogen and carbon monoxide sinks as potential biosignatures on Mars",
+          "url": "https://arxiv.org/abs/2612.13446",
+          "score": 200,
+          "authors": "Jan Spacek",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-12-08T16:13:15.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Extraterrestrial Silence within 100 Light Years Despite Earth's Detectable Biosphere",
+          "url": "https://arxiv.org/abs/2612.12114",
+          "score": 200,
+          "authors": "Geoffrey W. Marcy",
+          "arxivCategory": "physics.pop-ph",
+          "publishedAt": "2026-12-07T21:31:17.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Beyond Nested Sampling: Amortized Bayesian Model Comparison for Exoplanet Atmospheres",
+          "url": "https://arxiv.org/abs/2611.38159",
+          "score": 200,
+          "authors": "Nicolas Waehner, Carolina Cuesta-Lazaro, Daniel Muthukrishna et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-11-27T19:00:05.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "The Circumbinary Disk of HD 34700A: III. Methanol and formaldehyde line detections",
+          "url": "https://arxiv.org/abs/2612.17295",
+          "score": 200,
+          "authors": "J. Stadler, C. Hernández-Vera, M. Benisty et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-12-10T18:51:00.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "From Little Red Dots to Living Worlds: Following the First Prebiotic Molecules Through Cosmic Time",
+          "url": "https://arxiv.org/abs/2611.41482",
+          "score": 200,
+          "authors": "Yu Wang, Remo Ruffini, Giorgio Sonnino",
+          "arxivCategory": "astro-ph.GA",
+          "publishedAt": "2026-11-30T15:59:50.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Updated View on Titan's Habitability: Interior and Surface Aqueous Environments",
+          "url": "https://arxiv.org/abs/2611.28186",
+          "score": 200,
+          "authors": "Diogo Gonçalves, Lígia F. Coelho, Catarina Miranda et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-11-20T12:01:45.000Z"
+        }
+      ],
+      "relatedConceptSlugs": [
+        "astropharmacy",
+        "venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology"
+      ],
+      "resonance": 53,
+      "quadrant": "real-deal",
+      "resonanceSignals": {
+        "conceptDepth": 0.5113915944693856,
+        "editorial": 1,
+        "connections": 0.3333333333333333,
+        "convergence": 0.275,
         "deepTopic": 0.8,
         "pantheon": 0.08,
         "graveyard": 0
@@ -1788,8 +1779,8 @@
       "slug": "asteroid-mining",
       "label": "Asteroid Mining",
       "score": 1400,
-      "delta": 17,
-      "direction": "up",
+      "delta": 0,
+      "direction": "steady",
       "mentions": 7,
       "sources": [
         {
@@ -2016,9 +2007,9 @@
     {
       "slug": "starlink",
       "label": "Starlink & Satellite Internet",
-      "score": 672,
-      "delta": -23,
-      "direction": "down",
+      "score": 669,
+      "delta": 0,
+      "direction": "steady",
       "mentions": 10,
       "sources": [
         {
@@ -2050,21 +2041,21 @@
         },
         {
           "platform": "hackernews",
-          "title": "Musk and Starlink Lobbied South Africa to Change Its Black Empowerment Laws",
-          "url": "https://www.404media.co/how-elon-musk-and-starlink-hired-lobbyists-to-pressure-south-africa-to-change-its-black-economic-empowerment-laws/",
-          "score": 7,
-          "author": "cdrnsf",
-          "commentCount": 0,
-          "publishedAt": "2026-12-09T18:43:57.000Z"
-        },
-        {
-          "platform": "hackernews",
           "title": "The New Space Race Is Over Who Can Switch Off Satellite Internet",
           "url": "https://www.lawfaremedia.org/article/the-new-space-race-is-over-who-can-switch-off-satellite-internet",
           "score": 7,
           "author": "hn_acker",
           "commentCount": 0,
           "publishedAt": "2026-12-14T17:36:32.000Z"
+        },
+        {
+          "platform": "hackernews",
+          "title": "Starlink wins in small countries – but struggles elsewhere",
+          "url": "https://www.zdnet.com/home-and-office/starlink-2026-cloudflare-report/",
+          "score": 4,
+          "author": "CrankyBear",
+          "commentCount": 0,
+          "publishedAt": "2026-12-16T20:48:17.000Z"
         },
         {
           "platform": "hackernews",
@@ -2173,8 +2164,8 @@
     {
       "slug": "starship",
       "label": "Starship & SpaceX",
-      "score": 259,
-      "delta": 8,
+      "score": 263,
+      "delta": 4,
       "direction": "steady",
       "mentions": 17,
       "sources": [
@@ -2191,9 +2182,9 @@
           "platform": "hackernews",
           "title": "SpaceX wins vote for controversial $50B, 6GW Colossus 3 AZ datacenter",
           "url": "https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife",
-          "score": 20,
+          "score": 23,
           "author": "gmays",
-          "commentCount": 14,
+          "commentCount": 16,
           "publishedAt": "2026-12-16T01:25:01.000Z"
         },
         {
@@ -2222,6 +2213,15 @@
           "author": "gmays",
           "commentCount": 0,
           "publishedAt": "2026-12-15T04:38:22.000Z"
+        },
+        {
+          "platform": "hackernews",
+          "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
+          "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
+          "score": 3,
+          "author": "rbanffy",
+          "commentCount": 0,
+          "publishedAt": "2026-12-16T16:01:14.000Z"
         },
         {
           "platform": "hackernews",
@@ -2267,15 +2267,6 @@
           "author": "andsoitis",
           "commentCount": 0,
           "publishedAt": "2026-12-12T01:39:35.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
-          "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
-          "score": 2,
-          "author": "rbanffy",
-          "commentCount": 0,
-          "publishedAt": "2026-12-16T16:01:14.000Z"
         },
         {
           "platform": "hackernews",
@@ -2374,8 +2365,8 @@
       "slug": "warp-drives",
       "label": "Warp Drives & Exotic Physics",
       "score": 200,
-      "delta": -100,
-      "direction": "down",
+      "delta": 0,
+      "direction": "steady",
       "mentions": 1,
       "sources": [
         {
