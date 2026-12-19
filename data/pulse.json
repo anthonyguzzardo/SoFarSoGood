@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T11:18:41.668Z",
+  "generatedAt": "2026-12-19T21:00:16.441Z",
   "topics": [
     {
       "slug": "black-holes",
@@ -270,10 +270,10 @@
     {
       "slug": "gravitational-waves",
       "label": "Gravitational Waves",
-      "score": 8602,
+      "score": 8604,
       "delta": 0,
       "direction": "steady",
-      "mentions": 44,
+      "mentions": 45,
       "sources": [
         {
           "platform": "arxiv",
@@ -402,8 +402,8 @@
     {
       "slug": "quantum-computing",
       "label": "Quantum Computing",
-      "score": 8028,
-      "delta": -1,
+      "score": 8030,
+      "delta": 0,
       "direction": "steady",
       "mentions": 54,
       "sources": [
@@ -667,10 +667,10 @@
     {
       "slug": "condensed-matter",
       "label": "Condensed Matter",
-      "score": 6970,
+      "score": 6772,
       "delta": -3,
       "direction": "steady",
-      "mentions": 39,
+      "mentions": 38,
       "sources": [
         {
           "platform": "arxiv",
@@ -1194,10 +1194,10 @@
     {
       "slug": "exoplanets",
       "label": "Exoplanets",
-      "score": 3600,
-      "delta": -5,
+      "score": 3400,
+      "delta": -11,
       "direction": "steady",
-      "mentions": 18,
+      "mentions": 17,
       "sources": [
         {
           "platform": "arxiv",
@@ -1460,7 +1460,7 @@
       "slug": "fusion-propulsion",
       "label": "Fusion Propulsion",
       "score": 2000,
-      "delta": -9,
+      "delta": 0,
       "direction": "steady",
       "mentions": 10,
       "sources": [
@@ -2016,9 +2016,9 @@
     {
       "slug": "starlink",
       "label": "Starlink & Satellite Internet",
-      "score": 423,
-      "delta": -37,
-      "direction": "down",
+      "score": 424,
+      "delta": 0,
+      "direction": "steady",
       "mentions": 9,
       "sources": [
         {
@@ -2068,6 +2068,15 @@
         },
         {
           "platform": "hackernews",
+          "title": "Starlink's dynamic pricing raised costs for 35.6M locations, cut them for 3.6M",
+          "url": "https://arxiv.org/abs/2611.34050",
+          "score": 2,
+          "author": "sshah03",
+          "commentCount": 1,
+          "publishedAt": "2026-12-18T14:07:37.000Z"
+        },
+        {
+          "platform": "hackernews",
           "title": "Charter CEO: Starlink Is Slowing Spectrum's Rural Subscriber Growth",
           "url": "https://www.pcmag.com/news/charter-ceo-starlink-is-slowing-spectrums-rural-subscriber-growth",
           "score": 2,
@@ -2092,15 +2101,6 @@
           "author": "TMWNN",
           "commentCount": 0,
           "publishedAt": "2026-12-15T13:46:01.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "Starlink's dynamic pricing raised costs for 35.6M locations, cut them for 3.6M",
-          "url": "https://arxiv.org/abs/2611.34050",
-          "score": 1,
-          "author": "sshah03",
-          "commentCount": 1,
-          "publishedAt": "2026-12-18T14:07:37.000Z"
         }
       ],
       "relatedConceptSlugs": [
@@ -2164,10 +2164,10 @@
     {
       "slug": "starship",
       "label": "Starship & SpaceX",
-      "score": 278,
-      "delta": 3,
+      "score": 283,
+      "delta": 4,
       "direction": "steady",
-      "mentions": 19,
+      "mentions": 20,
       "sources": [
         {
           "platform": "arxiv",
@@ -2189,9 +2189,9 @@
         },
         {
           "platform": "hackernews",
-          "title": "New Bill Will Hold [SpaceX] Accountable for Throttling Ukraine's Defenses",
+          "title": "New Bill Will Hold SpaceX Accountable for Throttling Ukraine's Defenses",
           "url": "https://liccardo.house.gov/media/press-releases/new-bill-will-hold-government-contractors-accountable-throttling-ukraines",
-          "score": 7,
+          "score": 10,
           "author": "pbreit",
           "commentCount": 8,
           "publishedAt": "2026-12-18T22:35:38.000Z"
@@ -2532,41 +2532,6 @@
       }
     },
     {
-      "slug": "interstellar-travel",
-      "label": "Interstellar Travel",
-      "score": 4,
-      "delta": 0,
-      "direction": "steady",
-      "mentions": 1,
-      "sources": [
-        {
-          "platform": "hackernews",
-          "title": "Can't wait for teleportation and interstellar travel",
-          "url": "https://news.ycombinator.com/item?id=50868997",
-          "score": 4,
-          "author": "horsh1",
-          "commentCount": 2,
-          "publishedAt": "2026-12-12T20:02:29.000Z"
-        }
-      ],
-      "relatedConceptSlugs": [
-        "procsima",
-        "dynamic-orbital-slingshot",
-        "solar-system-escape-architecture"
-      ],
-      "resonance": 53,
-      "quadrant": "sleeping-giant",
-      "resonanceSignals": {
-        "conceptDepth": 0.6131471927654584,
-        "editorial": 1,
-        "connections": 0,
-        "convergence": 0.125,
-        "deepTopic": 0.8,
-        "pantheon": 0.92,
-        "graveyard": 0
-      }
-    },
-    {
       "slug": "nuclear-thermal",
       "label": "Nuclear Propulsion",
       "score": 0,
@@ -2586,6 +2551,31 @@
         "editorial": 1,
         "connections": 0.3333333333333333,
         "convergence": 1,
+        "deepTopic": 0.8,
+        "pantheon": 0.92,
+        "graveyard": 0
+      }
+    },
+    {
+      "slug": "interstellar-travel",
+      "label": "Interstellar Travel",
+      "score": 0,
+      "delta": 0,
+      "direction": "steady",
+      "mentions": 0,
+      "sources": [],
+      "relatedConceptSlugs": [
+        "procsima",
+        "dynamic-orbital-slingshot",
+        "solar-system-escape-architecture"
+      ],
+      "resonance": 53,
+      "quadrant": "sleeping-giant",
+      "resonanceSignals": {
+        "conceptDepth": 0.6131471927654584,
+        "editorial": 1,
+        "connections": 0,
+        "convergence": 0.125,
         "deepTopic": 0.8,
         "pantheon": 0.92,
         "graveyard": 0

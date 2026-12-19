@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-18T21:43:59.491Z",
+  "generatedAt": "2026-12-19T11:18:41.668Z",
   "topics": [
     {
       "slug": "black-holes",
       "label": "Black Holes",
-      "score": 8802,
+      "score": 8804,
       "delta": 0,
       "direction": "steady",
-      "mentions": 45,
+      "mentions": 46,
       "sources": [
         {
           "platform": "arxiv",
@@ -138,7 +138,7 @@
       "slug": "nanotechnology",
       "label": "Nanotechnology & Metamaterials",
       "score": 8800,
-      "delta": 5,
+      "delta": 0,
       "direction": "steady",
       "mentions": 44,
       "sources": [
@@ -271,7 +271,7 @@
       "slug": "gravitational-waves",
       "label": "Gravitational Waves",
       "score": 8602,
-      "delta": 2,
+      "delta": 0,
       "direction": "steady",
       "mentions": 44,
       "sources": [
@@ -402,10 +402,10 @@
     {
       "slug": "quantum-computing",
       "label": "Quantum Computing",
-      "score": 8037,
-      "delta": -3,
+      "score": 8028,
+      "delta": -1,
       "direction": "steady",
-      "mentions": 55,
+      "mentions": 54,
       "sources": [
         {
           "platform": "arxiv",
@@ -534,10 +534,10 @@
     {
       "slug": "space-telescopes",
       "label": "Space Telescopes",
-      "score": 7206,
-      "delta": 0,
+      "score": 7003,
+      "delta": -3,
       "direction": "steady",
-      "mentions": 38,
+      "mentions": 36,
       "sources": [
         {
           "platform": "arxiv",
@@ -667,10 +667,10 @@
     {
       "slug": "condensed-matter",
       "label": "Condensed Matter",
-      "score": 6962,
-      "delta": 3,
+      "score": 6970,
+      "delta": -3,
       "direction": "steady",
-      "mentions": 37,
+      "mentions": 39,
       "sources": [
         {
           "platform": "arxiv",
@@ -1063,7 +1063,7 @@
       "slug": "cosmology",
       "label": "Cosmology",
       "score": 5400,
-      "delta": 4,
+      "delta": 0,
       "direction": "steady",
       "mentions": 27,
       "sources": [
@@ -1194,10 +1194,10 @@
     {
       "slug": "exoplanets",
       "label": "Exoplanets",
-      "score": 3800,
-      "delta": 12,
+      "score": 3600,
+      "delta": -5,
       "direction": "steady",
-      "mentions": 19,
+      "mentions": 18,
       "sources": [
         {
           "platform": "arxiv",
@@ -1457,240 +1457,10 @@
       }
     },
     {
-      "slug": "artemis",
-      "label": "Artemis & Lunar Return",
-      "score": 2000,
-      "delta": 0,
-      "direction": "steady",
-      "mentions": 10,
-      "sources": [
-        {
-          "platform": "arxiv",
-          "title": "Apollo 17 radio measurements test lunar subsurface models for Dark Ages 21-cm experiments",
-          "url": "https://arxiv.org/abs/2611.40687",
-          "score": 200,
-          "authors": "Paramita Dasgupta",
-          "arxivCategory": "astro-ph.IM",
-          "publishedAt": "2026-11-30T08:37:47.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Lunar regolith effects on low-frequency antennas for Dark Ages 21-cm measurements: a self-consistent layered-medium model tested against Apollo 17 data",
-          "url": "https://arxiv.org/abs/2611.38758",
-          "score": 200,
-          "authors": "Paramita Dasgupta",
-          "arxivCategory": "astro-ph.IM",
-          "publishedAt": "2026-11-28T11:42:47.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "A dedicated survey of fast-rotating near-Earth asteroids with the Two-meter Twin Telescope. II. Tumblers",
-          "url": "https://arxiv.org/abs/2611.31871",
-          "score": 200,
-          "authors": "M. R. Alarcon, D. J. Scheeres, J. Licandro et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-11-24T03:22:16.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Analytical Modeling of Thermal Shield-Induced Tilt Noise in Lunar Regolith: Constraints on Future Lunar Seismometers and Gravitational waves Detectors",
-          "url": "https://arxiv.org/abs/2611.26658",
-          "score": 200,
-          "authors": "Sreejaya Kizhaekke Pakkathillam, Aneesha Ann Joseph, Philippe Lognonné",
-          "arxivCategory": "astro-ph.IM",
-          "publishedAt": "2026-11-18T22:36:11.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "A Generative Framework for Angles-only Cislunar Orbit Determination",
-          "url": "https://arxiv.org/abs/2612.27035",
-          "score": 200,
-          "authors": "Walther Litteri, Massimiliano Vasile",
-          "arxivCategory": "cs.LG",
-          "publishedAt": "2026-12-16T17:40:35.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Reachability Informed Solar Sailing in the Earth-Moon System",
-          "url": "https://arxiv.org/abs/2612.20359",
-          "score": 200,
-          "authors": "Zachary K. Funke, Marcus J. Holzinger",
-          "arxivCategory": "math.OC",
-          "publishedAt": "2026-12-13T02:00:52.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Frame dependence of transient eigenvalue excursions of periodic orbits and the Conley-Zehnder index",
-          "url": "https://arxiv.org/abs/2612.03274",
-          "score": 200,
-          "authors": "Fu-Yuen Hsiao",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-02T06:50:45.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "End-of-life Disposal Dynamics Assessment for Lunar Distant Retrograde Orbits",
-          "url": "https://arxiv.org/abs/2611.38797",
-          "score": 200,
-          "authors": "Yongjie Chen, Yue Wang, Haichao Gui",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-11-28T12:54:25.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Detectability of RSOs in the Near-Moon Environment: Optical and Short-wave Infrared",
-          "url": "https://arxiv.org/abs/2611.35919",
-          "score": 200,
-          "authors": "Benjamin F. Cooke, Don Pollacco, James A. Blake et al.",
-          "arxivCategory": "astro-ph.IM",
-          "publishedAt": "2026-11-26T11:13:17.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Neural Costate Guidance for Autonomous Cislunar Low-Thrust Trajectory Generation",
-          "url": "https://arxiv.org/abs/2611.29100",
-          "score": 200,
-          "authors": "Jannik Graebner, Ryne Beeson",
-          "arxivCategory": "eess.SY",
-          "publishedAt": "2026-11-21T23:45:28.000Z"
-        }
-      ],
-      "relatedConceptSlugs": [
-        "mycotecture",
-        "regolith-adaptive-modification-systems"
-      ],
-      "resonance": 52,
-      "quadrant": "real-deal",
-      "resonanceSignals": {
-        "conceptDepth": 0.7737056144690831,
-        "editorial": 1,
-        "connections": 0,
-        "convergence": 0.025,
-        "deepTopic": 0.8,
-        "pantheon": 0.08,
-        "graveyard": 0
-      }
-    },
-    {
-      "slug": "astrobiology",
-      "label": "Astrobiology",
-      "score": 2000,
-      "delta": 11,
-      "direction": "steady",
-      "mentions": 10,
-      "sources": [
-        {
-          "platform": "arxiv",
-          "title": "A unified theory of vitality and intelligence across contexts and scales",
-          "url": "https://arxiv.org/abs/2612.27666",
-          "score": 200,
-          "authors": "Nevio Dubbini",
-          "arxivCategory": "q-bio.PE",
-          "publishedAt": "2026-12-17T00:01:58.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "A Discussion on the Chemical Origins of Life as We Don't Know It",
-          "url": "https://arxiv.org/abs/2611.35030",
-          "score": 200,
-          "authors": "Martin Rahm, Carol Cleland, Valentina Erastova et al.",
-          "arxivCategory": "astro-ph.IM",
-          "publishedAt": "2026-11-24T21:26:53.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Planetary biotechnospheres, biotechnosignatures and the search for extraterrestrial intelligence",
-          "url": "https://arxiv.org/abs/2611.33404",
-          "score": 200,
-          "authors": "Irina K. Romanovskaya",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-11-24T20:26:43.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Transition Zone from ExoEarth to ExoVenus: Critical Insight from Planets on the Edge",
-          "url": "https://arxiv.org/abs/2611.25255",
-          "score": 200,
-          "authors": "Lisa Kaltenegger, Abigail Bohl, Connor Novak et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-11-18T22:40:40.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Atmospheric hydrogen and carbon monoxide sinks as potential biosignatures on Mars",
-          "url": "https://arxiv.org/abs/2612.13446",
-          "score": 200,
-          "authors": "Jan Spacek",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-08T16:13:15.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Extraterrestrial Silence within 100 Light Years Despite Earth's Detectable Biosphere",
-          "url": "https://arxiv.org/abs/2612.12114",
-          "score": 200,
-          "authors": "Geoffrey W. Marcy",
-          "arxivCategory": "physics.pop-ph",
-          "publishedAt": "2026-12-07T21:31:17.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Beyond Nested Sampling: Amortized Bayesian Model Comparison for Exoplanet Atmospheres",
-          "url": "https://arxiv.org/abs/2611.38159",
-          "score": 200,
-          "authors": "Nicolas Waehner, Carolina Cuesta-Lazaro, Daniel Muthukrishna et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-11-27T19:00:05.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "The Circumbinary Disk of HD 34700A: III. Methanol and formaldehyde line detections",
-          "url": "https://arxiv.org/abs/2612.17295",
-          "score": 200,
-          "authors": "J. Stadler, C. Hernández-Vera, M. Benisty et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-10T18:51:00.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "From Little Red Dots to Living Worlds: Following the First Prebiotic Molecules Through Cosmic Time",
-          "url": "https://arxiv.org/abs/2611.41482",
-          "score": 200,
-          "authors": "Yu Wang, Remo Ruffini, Giorgio Sonnino",
-          "arxivCategory": "astro-ph.GA",
-          "publishedAt": "2026-11-30T15:59:50.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Updated View on Titan's Habitability: Interior and Surface Aqueous Environments",
-          "url": "https://arxiv.org/abs/2611.28186",
-          "score": 200,
-          "authors": "Diogo Gonçalves, Lígia F. Coelho, Catarina Miranda et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-11-20T12:01:45.000Z"
-        }
-      ],
-      "relatedConceptSlugs": [
-        "astropharmacy",
-        "venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology"
-      ],
-      "resonance": 53,
-      "quadrant": "real-deal",
-      "resonanceSignals": {
-        "conceptDepth": 0.5113915944693856,
-        "editorial": 1,
-        "connections": 0.3333333333333333,
-        "convergence": 0.275,
-        "deepTopic": 0.8,
-        "pantheon": 0.08,
-        "graveyard": 0
-      }
-    },
-    {
       "slug": "fusion-propulsion",
       "label": "Fusion Propulsion",
       "score": 2000,
-      "delta": 0,
+      "delta": -9,
       "direction": "steady",
       "mentions": 10,
       "sources": [
@@ -1799,6 +1569,218 @@
         "convergence": 0.975,
         "deepTopic": 1,
         "pantheon": 0.92,
+        "graveyard": 0
+      }
+    },
+    {
+      "slug": "artemis",
+      "label": "Artemis & Lunar Return",
+      "score": 1800,
+      "delta": -10,
+      "direction": "steady",
+      "mentions": 9,
+      "sources": [
+        {
+          "platform": "arxiv",
+          "title": "Apollo 17 radio measurements test lunar subsurface models for Dark Ages 21-cm experiments",
+          "url": "https://arxiv.org/abs/2611.40687",
+          "score": 200,
+          "authors": "Paramita Dasgupta",
+          "arxivCategory": "astro-ph.IM",
+          "publishedAt": "2026-11-30T08:37:47.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Lunar regolith effects on low-frequency antennas for Dark Ages 21-cm measurements: a self-consistent layered-medium model tested against Apollo 17 data",
+          "url": "https://arxiv.org/abs/2611.38758",
+          "score": 200,
+          "authors": "Paramita Dasgupta",
+          "arxivCategory": "astro-ph.IM",
+          "publishedAt": "2026-11-28T11:42:47.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "A dedicated survey of fast-rotating near-Earth asteroids with the Two-meter Twin Telescope. II. Tumblers",
+          "url": "https://arxiv.org/abs/2611.31871",
+          "score": 200,
+          "authors": "M. R. Alarcon, D. J. Scheeres, J. Licandro et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-11-24T03:22:16.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "A Generative Framework for Angles-only Cislunar Orbit Determination",
+          "url": "https://arxiv.org/abs/2612.27035",
+          "score": 200,
+          "authors": "Walther Litteri, Massimiliano Vasile",
+          "arxivCategory": "cs.LG",
+          "publishedAt": "2026-12-16T17:40:35.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Reachability Informed Solar Sailing in the Earth-Moon System",
+          "url": "https://arxiv.org/abs/2612.20359",
+          "score": 200,
+          "authors": "Zachary K. Funke, Marcus J. Holzinger",
+          "arxivCategory": "math.OC",
+          "publishedAt": "2026-12-13T02:00:52.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Frame dependence of transient eigenvalue excursions of periodic orbits and the Conley-Zehnder index",
+          "url": "https://arxiv.org/abs/2612.03274",
+          "score": 200,
+          "authors": "Fu-Yuen Hsiao",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-12-02T06:50:45.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "End-of-life Disposal Dynamics Assessment for Lunar Distant Retrograde Orbits",
+          "url": "https://arxiv.org/abs/2611.38797",
+          "score": 200,
+          "authors": "Yongjie Chen, Yue Wang, Haichao Gui",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-11-28T12:54:25.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Detectability of RSOs in the Near-Moon Environment: Optical and Short-wave Infrared",
+          "url": "https://arxiv.org/abs/2611.35919",
+          "score": 200,
+          "authors": "Benjamin F. Cooke, Don Pollacco, James A. Blake et al.",
+          "arxivCategory": "astro-ph.IM",
+          "publishedAt": "2026-11-26T11:13:17.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Neural Costate Guidance for Autonomous Cislunar Low-Thrust Trajectory Generation",
+          "url": "https://arxiv.org/abs/2611.29100",
+          "score": 200,
+          "authors": "Jannik Graebner, Ryne Beeson",
+          "arxivCategory": "eess.SY",
+          "publishedAt": "2026-11-21T23:45:28.000Z"
+        }
+      ],
+      "relatedConceptSlugs": [
+        "mycotecture",
+        "regolith-adaptive-modification-systems"
+      ],
+      "resonance": 52,
+      "quadrant": "real-deal",
+      "resonanceSignals": {
+        "conceptDepth": 0.7737056144690831,
+        "editorial": 1,
+        "connections": 0,
+        "convergence": 0.025,
+        "deepTopic": 0.8,
+        "pantheon": 0.08,
+        "graveyard": 0
+      }
+    },
+    {
+      "slug": "astrobiology",
+      "label": "Astrobiology",
+      "score": 1800,
+      "delta": -10,
+      "direction": "steady",
+      "mentions": 9,
+      "sources": [
+        {
+          "platform": "arxiv",
+          "title": "A unified theory of vitality and intelligence across contexts and scales",
+          "url": "https://arxiv.org/abs/2612.27666",
+          "score": 200,
+          "authors": "Nevio Dubbini",
+          "arxivCategory": "q-bio.PE",
+          "publishedAt": "2026-12-17T00:01:58.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "A Discussion on the Chemical Origins of Life as We Don't Know It",
+          "url": "https://arxiv.org/abs/2611.35030",
+          "score": 200,
+          "authors": "Martin Rahm, Carol Cleland, Valentina Erastova et al.",
+          "arxivCategory": "astro-ph.IM",
+          "publishedAt": "2026-11-24T21:26:53.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Planetary biotechnospheres, biotechnosignatures and the search for extraterrestrial intelligence",
+          "url": "https://arxiv.org/abs/2611.33404",
+          "score": 200,
+          "authors": "Irina K. Romanovskaya",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-11-24T20:26:43.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Atmospheric hydrogen and carbon monoxide sinks as potential biosignatures on Mars",
+          "url": "https://arxiv.org/abs/2612.13446",
+          "score": 200,
+          "authors": "Jan Spacek",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-12-08T16:13:15.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Extraterrestrial Silence within 100 Light Years Despite Earth's Detectable Biosphere",
+          "url": "https://arxiv.org/abs/2612.12114",
+          "score": 200,
+          "authors": "Geoffrey W. Marcy",
+          "arxivCategory": "physics.pop-ph",
+          "publishedAt": "2026-12-07T21:31:17.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Beyond Nested Sampling: Amortized Bayesian Model Comparison for Exoplanet Atmospheres",
+          "url": "https://arxiv.org/abs/2611.38159",
+          "score": 200,
+          "authors": "Nicolas Waehner, Carolina Cuesta-Lazaro, Daniel Muthukrishna et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-11-27T19:00:05.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "The Circumbinary Disk of HD 34700A: III. Methanol and formaldehyde line detections",
+          "url": "https://arxiv.org/abs/2612.17295",
+          "score": 200,
+          "authors": "J. Stadler, C. Hernández-Vera, M. Benisty et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-12-10T18:51:00.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "From Little Red Dots to Living Worlds: Following the First Prebiotic Molecules Through Cosmic Time",
+          "url": "https://arxiv.org/abs/2611.41482",
+          "score": 200,
+          "authors": "Yu Wang, Remo Ruffini, Giorgio Sonnino",
+          "arxivCategory": "astro-ph.GA",
+          "publishedAt": "2026-11-30T15:59:50.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Updated View on Titan's Habitability: Interior and Surface Aqueous Environments",
+          "url": "https://arxiv.org/abs/2611.28186",
+          "score": 200,
+          "authors": "Diogo Gonçalves, Lígia F. Coelho, Catarina Miranda et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-11-20T12:01:45.000Z"
+        }
+      ],
+      "relatedConceptSlugs": [
+        "astropharmacy",
+        "venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology"
+      ],
+      "resonance": 53,
+      "quadrant": "real-deal",
+      "resonanceSignals": {
+        "conceptDepth": 0.5113915944693856,
+        "editorial": 1,
+        "connections": 0.3333333333333333,
+        "convergence": 0.275,
+        "deepTopic": 0.8,
+        "pantheon": 0.08,
         "graveyard": 0
       }
     },
@@ -1963,8 +1945,8 @@
       "slug": "mars",
       "label": "Mars Exploration",
       "score": 801,
-      "delta": -20,
-      "direction": "down",
+      "delta": 0,
+      "direction": "steady",
       "mentions": 5,
       "sources": [
         {
@@ -2034,10 +2016,10 @@
     {
       "slug": "starlink",
       "label": "Starlink & Satellite Internet",
-      "score": 424,
+      "score": 423,
       "delta": -37,
       "direction": "down",
-      "mentions": 10,
+      "mentions": 9,
       "sources": [
         {
           "platform": "arxiv",
@@ -2119,15 +2101,6 @@
           "author": "sshah03",
           "commentCount": 1,
           "publishedAt": "2026-12-18T14:07:37.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "Starlink Crash Viewer",
-          "url": "https://spaceweather.com/starlink/?bg=dark",
-          "score": 1,
-          "author": "colinprince",
-          "commentCount": 0,
-          "publishedAt": "2026-12-12T03:15:52.000Z"
         }
       ],
       "relatedConceptSlugs": [
@@ -2191,8 +2164,8 @@
     {
       "slug": "starship",
       "label": "Starship & SpaceX",
-      "score": 272,
-      "delta": 2,
+      "score": 278,
+      "delta": 3,
       "direction": "steady",
       "mentions": 19,
       "sources": [
@@ -2213,6 +2186,15 @@
           "author": "gmays",
           "commentCount": 22,
           "publishedAt": "2026-12-16T01:25:01.000Z"
+        },
+        {
+          "platform": "hackernews",
+          "title": "New Bill Will Hold [SpaceX] Accountable for Throttling Ukraine's Defenses",
+          "url": "https://liccardo.house.gov/media/press-releases/new-bill-will-hold-government-contractors-accountable-throttling-ukraines",
+          "score": 7,
+          "author": "pbreit",
+          "commentCount": 8,
+          "publishedAt": "2026-12-18T22:35:38.000Z"
         },
         {
           "platform": "hackernews",
@@ -2252,6 +2234,15 @@
         },
         {
           "platform": "hackernews",
+          "title": "Starship Flight 16",
+          "url": "https://www.spacex.com/launches/starship-flight-16",
+          "score": 3,
+          "author": "pantalaimon",
+          "commentCount": 0,
+          "publishedAt": "2026-12-19T04:52:40.000Z"
+        },
+        {
+          "platform": "hackernews",
           "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
           "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
           "score": 3,
@@ -2285,24 +2276,6 @@
           "author": "picment73",
           "commentCount": 0,
           "publishedAt": "2026-12-17T01:24:12.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "After SpaceX-Tesla Merger Talks Fail, Musk's Biggest Fans Are Feeling Betrayed",
-          "url": "https://www.wsj.com/business/autos/tesla-spacex-merger-elon-musk-investors-3e7b8f0a",
-          "score": 3,
-          "author": "1vuio0pswjnm7",
-          "commentCount": 0,
-          "publishedAt": "2026-12-15T00:44:05.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-          "score": 3,
-          "author": "andsoitis",
-          "commentCount": 0,
-          "publishedAt": "2026-12-12T01:39:35.000Z"
         }
       ],
       "relatedConceptSlugs": [
