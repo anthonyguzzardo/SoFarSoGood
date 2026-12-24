@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T13:02:28.263Z",
+  "generatedAt": "2026-12-24T22:37:51.040Z",
   "topics": [
     {
       "slug": "nanotechnology",
@@ -137,10 +137,10 @@
     {
       "slug": "gravitational-waves",
       "label": "Gravitational Waves",
-      "score": 8636,
-      "delta": -2,
+      "score": 8607,
+      "delta": -3,
       "direction": "steady",
-      "mentions": 46,
+      "mentions": 45,
       "sources": [
         {
           "platform": "arxiv",
@@ -269,10 +269,10 @@
     {
       "slug": "black-holes",
       "label": "Black Holes",
-      "score": 8404,
-      "delta": -5,
+      "score": 8204,
+      "delta": -7,
       "direction": "steady",
-      "mentions": 44,
+      "mentions": 43,
       "sources": [
         {
           "platform": "arxiv",
@@ -402,7 +402,7 @@
     {
       "slug": "quantum-computing",
       "label": "Quantum Computing",
-      "score": 7825,
+      "score": 7824,
       "delta": 5,
       "direction": "steady",
       "mentions": 47,
@@ -535,7 +535,7 @@
       "slug": "space-telescopes",
       "label": "Space Telescopes",
       "score": 7000,
-      "delta": -3,
+      "delta": 0,
       "direction": "steady",
       "mentions": 35,
       "sources": [
@@ -797,10 +797,10 @@
     {
       "slug": "condensed-matter",
       "label": "Condensed Matter",
-      "score": 6217,
+      "score": 6012,
       "delta": -6,
       "direction": "steady",
-      "mentions": 34,
+      "mentions": 32,
       "sources": [
         {
           "platform": "arxiv",
@@ -846,15 +846,6 @@
           "authors": "Jingya Guo, Yongqing Cai, Yunlong Liu et al.",
           "arxivCategory": "cond-mat.supr-con",
           "publishedAt": "2026-12-04T06:33:34.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Spectroscopic Signatures of Polaronic Density Wave Fluctuations in Superconducting Bismuthates",
-          "url": "https://arxiv.org/abs/2611.33422",
-          "score": 200,
-          "authors": "Wojciech R. Pudełko, Muntaser Naamneh, Philip M. Dee et al.",
-          "arxivCategory": "cond-mat.supr-con",
-          "publishedAt": "2026-11-24T20:45:51.000Z"
         },
         {
           "platform": "arxiv",
@@ -909,6 +900,15 @@
           "authors": "Benedikt Frohn, Rubén Seoane Souto, Mingchi Xu et al.",
           "arxivCategory": "cond-mat.mes-hall",
           "publishedAt": "2026-12-16T18:08:25.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Inverse scattering theory for fully confined interface Hamiltonians",
+          "url": "https://arxiv.org/abs/2612.24236",
+          "score": 200,
+          "authors": "Guillaume Bal, Xixian Wang, Zhongjian Wang",
+          "arxivCategory": "math-ph",
+          "publishedAt": "2026-12-15T11:07:36.000Z"
         }
       ],
       "relatedConceptSlugs": [
@@ -927,144 +927,12 @@
       }
     },
     {
-      "slug": "cosmology",
-      "label": "Cosmology",
-      "score": 6200,
-      "delta": 7,
-      "direction": "steady",
-      "mentions": 31,
-      "sources": [
-        {
-          "platform": "arxiv",
-          "title": "Bounds on 3+1 active-sterile neutrino oscillations in very low reheating scenarios",
-          "url": "https://arxiv.org/abs/2612.37631",
-          "score": 200,
-          "authors": "Nicola Barbieri, Thejs Brinckmann, Mario Fernández Navarro et al.",
-          "arxivCategory": "astro-ph.CO",
-          "publishedAt": "2026-12-22T18:13:02.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Paleo-detector sensitivities to electromagnetic form factors of dark matter",
-          "url": "https://arxiv.org/abs/2612.36083",
-          "score": 200,
-          "authors": "Kento Asai, Shohei Okawa, Riasat Sheikh",
-          "arxivCategory": "hep-ph",
-          "publishedAt": "2026-12-22T01:14:11.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Cosmological Implications of the Interacting Metastability in Emergent Dark Energy",
-          "url": "https://arxiv.org/abs/2612.35744",
-          "score": 200,
-          "authors": "Himanshu Chaudhary, Salvatore Capozziello, Dhruba Jyoti Gogoi et al.",
-          "arxivCategory": "gr-qc",
-          "publishedAt": "2026-12-21T19:49:42.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Identifying extremely high-redshift black holes with LISA",
-          "url": "https://arxiv.org/abs/2612.35602",
-          "score": 200,
-          "authors": "Sophia Yi, Valerio De Luca, Loris Del Grosso et al.",
-          "arxivCategory": "astro-ph.CO",
-          "publishedAt": "2026-12-21T19:00:01.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Ultra-Large-Scale Primordial Non-Gaussianity from Gaia DR4 Galaxies, Quasars, and CMB Lensing",
-          "url": "https://arxiv.org/abs/2612.35515",
-          "score": 200,
-          "authors": "Ananya Mukherjee, Sayantan Bhattacharya",
-          "arxivCategory": "astro-ph.CO",
-          "publishedAt": "2026-12-21T18:59:17.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Cosmic isotropy and the dipole in the distribution of Quaia quasars",
-          "url": "https://arxiv.org/abs/2612.35505",
-          "score": 200,
-          "authors": "Abby E. Williams, Kate Storey-Fisher, David W. Hogg",
-          "arxivCategory": "astro-ph.CO",
-          "publishedAt": "2026-12-21T18:57:51.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Probing Axions, Dark Photons and Gravitational Waves with the Tenerife Microwave Spectrometer",
-          "url": "https://arxiv.org/abs/2612.35438",
-          "score": 200,
-          "authors": "Jorge Terol Calvo, Mateo Fernández Torreiro, Jorge Martín Camalich et al.",
-          "arxivCategory": "astro-ph.CO",
-          "publishedAt": "2026-12-21T18:35:47.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Disentangling Active and Sterile Neutrinos in Cosmology",
-          "url": "https://arxiv.org/abs/2612.35388",
-          "score": 200,
-          "authors": "Hanyu Cheng, Pietro Ghedini, Olga Mena et al.",
-          "arxivCategory": "astro-ph.CO",
-          "publishedAt": "2026-12-21T18:14:17.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "A reanalysis of DESI Data Release 1 power spectra",
-          "url": "https://arxiv.org/abs/2612.35347",
-          "score": 200,
-          "authors": "Francesco Verdiani, Pierre Zhang, Emanuele Castorina",
-          "arxivCategory": "astro-ph.CO",
-          "publishedAt": "2026-12-21T17:55:12.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Dark Matter Constraints from Cosmological Matter Power Reconstruction",
-          "url": "https://arxiv.org/abs/2612.32967",
-          "score": 200,
-          "authors": "Roger de Belsunce, James M. Sullivan, Mikhail M. Ivanov et al.",
-          "arxivCategory": "astro-ph.CO",
-          "publishedAt": "2026-12-20T07:32:14.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Bayesian inference of multifrequency dust polarisation maps with scattering transform statistics",
-          "url": "https://arxiv.org/abs/2612.31707",
-          "score": 200,
-          "authors": "Sébastien Pierre, Erwan Allys, Léo Vacher et al.",
-          "arxivCategory": "astro-ph.CO",
-          "publishedAt": "2026-12-18T22:14:07.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "The Atacama Cosmology Telescope: Multi-year Light Curves of Millimetre-Bright Variable Sources with Sub-Week Cadences",
-          "url": "https://arxiv.org/abs/2612.31655",
-          "score": 200,
-          "authors": "Xiaoyi Ma, Adam D. Hincks, Erika Hornecker et al.",
-          "arxivCategory": "astro-ph.GA",
-          "publishedAt": "2026-12-18T21:12:49.000Z"
-        }
-      ],
-      "relatedConceptSlugs": [
-        "gravity-observation-and-dark-energy-detection-explorer"
-      ],
-      "resonance": 48,
-      "quadrant": "hype-cycle",
-      "resonanceSignals": {
-        "conceptDepth": 0.6131471927654584,
-        "editorial": 1,
-        "connections": 0.3333333333333333,
-        "convergence": 0.1,
-        "deepTopic": 0,
-        "pantheon": 0.92,
-        "graveyard": 0.19999999999999998
-      }
-    },
-    {
       "slug": "dark-matter",
       "label": "Dark Matter & Dark Energy",
-      "score": 6004,
+      "score": 6006,
       "delta": 0,
       "direction": "steady",
-      "mentions": 32,
+      "mentions": 33,
       "sources": [
         {
           "platform": "arxiv",
@@ -1189,6 +1057,138 @@
         "deepTopic": 1,
         "pantheon": 0.92,
         "graveyard": 0
+      }
+    },
+    {
+      "slug": "cosmology",
+      "label": "Cosmology",
+      "score": 6000,
+      "delta": 3,
+      "direction": "steady",
+      "mentions": 30,
+      "sources": [
+        {
+          "platform": "arxiv",
+          "title": "Bounds on 3+1 active-sterile neutrino oscillations in very low reheating scenarios",
+          "url": "https://arxiv.org/abs/2612.37631",
+          "score": 200,
+          "authors": "Nicola Barbieri, Thejs Brinckmann, Mario Fernández Navarro et al.",
+          "arxivCategory": "astro-ph.CO",
+          "publishedAt": "2026-12-22T18:13:02.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Paleo-detector sensitivities to electromagnetic form factors of dark matter",
+          "url": "https://arxiv.org/abs/2612.36083",
+          "score": 200,
+          "authors": "Kento Asai, Shohei Okawa, Riasat Sheikh",
+          "arxivCategory": "hep-ph",
+          "publishedAt": "2026-12-22T01:14:11.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Cosmological Implications of the Interacting Metastability in Emergent Dark Energy",
+          "url": "https://arxiv.org/abs/2612.35744",
+          "score": 200,
+          "authors": "Himanshu Chaudhary, Salvatore Capozziello, Dhruba Jyoti Gogoi et al.",
+          "arxivCategory": "gr-qc",
+          "publishedAt": "2026-12-21T19:49:42.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Identifying extremely high-redshift black holes with LISA",
+          "url": "https://arxiv.org/abs/2612.35602",
+          "score": 200,
+          "authors": "Sophia Yi, Valerio De Luca, Loris Del Grosso et al.",
+          "arxivCategory": "astro-ph.CO",
+          "publishedAt": "2026-12-21T19:00:01.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Ultra-Large-Scale Primordial Non-Gaussianity from Gaia DR4 Galaxies, Quasars, and CMB Lensing",
+          "url": "https://arxiv.org/abs/2612.35515",
+          "score": 200,
+          "authors": "Ananya Mukherjee, Sayantan Bhattacharya",
+          "arxivCategory": "astro-ph.CO",
+          "publishedAt": "2026-12-21T18:59:17.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Cosmic isotropy and the dipole in the distribution of Quaia quasars",
+          "url": "https://arxiv.org/abs/2612.35505",
+          "score": 200,
+          "authors": "Abby E. Williams, Kate Storey-Fisher, David W. Hogg",
+          "arxivCategory": "astro-ph.CO",
+          "publishedAt": "2026-12-21T18:57:51.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Probing Axions, Dark Photons and Gravitational Waves with the Tenerife Microwave Spectrometer",
+          "url": "https://arxiv.org/abs/2612.35438",
+          "score": 200,
+          "authors": "Jorge Terol Calvo, Mateo Fernández Torreiro, Jorge Martín Camalich et al.",
+          "arxivCategory": "astro-ph.CO",
+          "publishedAt": "2026-12-21T18:35:47.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Disentangling Active and Sterile Neutrinos in Cosmology",
+          "url": "https://arxiv.org/abs/2612.35388",
+          "score": 200,
+          "authors": "Hanyu Cheng, Pietro Ghedini, Olga Mena et al.",
+          "arxivCategory": "astro-ph.CO",
+          "publishedAt": "2026-12-21T18:14:17.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "A reanalysis of DESI Data Release 1 power spectra",
+          "url": "https://arxiv.org/abs/2612.35347",
+          "score": 200,
+          "authors": "Francesco Verdiani, Pierre Zhang, Emanuele Castorina",
+          "arxivCategory": "astro-ph.CO",
+          "publishedAt": "2026-12-21T17:55:12.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Dark Matter Constraints from Cosmological Matter Power Reconstruction",
+          "url": "https://arxiv.org/abs/2612.32967",
+          "score": 200,
+          "authors": "Roger de Belsunce, James M. Sullivan, Mikhail M. Ivanov et al.",
+          "arxivCategory": "astro-ph.CO",
+          "publishedAt": "2026-12-20T07:32:14.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Bayesian inference of multifrequency dust polarisation maps with scattering transform statistics",
+          "url": "https://arxiv.org/abs/2612.31707",
+          "score": 200,
+          "authors": "Sébastien Pierre, Erwan Allys, Léo Vacher et al.",
+          "arxivCategory": "astro-ph.CO",
+          "publishedAt": "2026-12-18T22:14:07.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "The Atacama Cosmology Telescope: Multi-year Light Curves of Millimetre-Bright Variable Sources with Sub-Week Cadences",
+          "url": "https://arxiv.org/abs/2612.31655",
+          "score": 200,
+          "authors": "Xiaoyi Ma, Adam D. Hincks, Erika Hornecker et al.",
+          "arxivCategory": "astro-ph.GA",
+          "publishedAt": "2026-12-18T21:12:49.000Z"
+        }
+      ],
+      "relatedConceptSlugs": [
+        "gravity-observation-and-dark-energy-detection-explorer"
+      ],
+      "resonance": 48,
+      "quadrant": "hype-cycle",
+      "resonanceSignals": {
+        "conceptDepth": 0.6131471927654584,
+        "editorial": 1,
+        "connections": 0.3333333333333333,
+        "convergence": 0.1,
+        "deepTopic": 0,
+        "pantheon": 0.92,
+        "graveyard": 0.19999999999999998
       }
     },
     {
@@ -1458,12 +1458,144 @@
       }
     },
     {
+      "slug": "starship",
+      "label": "Starship & SpaceX",
+      "score": 2672,
+      "delta": 7,
+      "direction": "steady",
+      "mentions": 32,
+      "sources": [
+        {
+          "platform": "hackernews",
+          "title": "Starship Caught",
+          "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+          "score": 1696,
+          "author": "iamronaldo",
+          "commentCount": 1058,
+          "publishedAt": "2026-12-22T19:46:26.000Z"
+        },
+        {
+          "platform": "hackernews",
+          "title": "Starship Flight 16",
+          "url": "https://www.spacex.com/launches/starship-flight-16",
+          "score": 277,
+          "author": "runningmike",
+          "commentCount": 156,
+          "publishedAt": "2026-12-21T21:10:34.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Semi-analytical powered-landing guidance with two-level thrust switching and attitude smoothness",
+          "url": "https://arxiv.org/abs/2612.10743",
+          "score": 200,
+          "authors": "WenBo Li, Dai Shen, JiChao Tian et al.",
+          "arxivCategory": "math.OC",
+          "publishedAt": "2026-12-07T10:03:25.000Z"
+        },
+        {
+          "platform": "hackernews",
+          "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+          "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+          "score": 188,
+          "author": "antimora",
+          "commentCount": 139,
+          "publishedAt": "2026-12-21T19:10:16.000Z"
+        },
+        {
+          "platform": "hackernews",
+          "title": "SpaceX employee died after pressured to work 80 hrs/wk, denied medical leave",
+          "url": "https://www.nbcnews.com/news/us-news/spacex-employee-died-pressured-work-80-hours-week-denied-medical-leave-rcna616169",
+          "score": 68,
+          "author": "randycupertino",
+          "commentCount": 17,
+          "publishedAt": "2026-12-24T16:31:38.000Z"
+        },
+        {
+          "platform": "hackernews",
+          "title": "Chopstick-RL: open RL environment for Starship booster recovery",
+          "url": "https://github.com/darshi1337/chopstick-rl",
+          "score": 28,
+          "author": "1337darshi",
+          "commentCount": 1,
+          "publishedAt": "2026-12-23T12:37:27.000Z"
+        },
+        {
+          "platform": "hackernews",
+          "title": "SpaceX Acknowledges Throttling Ukraine Drone Forces",
+          "url": "https://www.wsj.com/world/spacex-acknowledges-throttling-ukraine-drone-forces-1816b5be",
+          "score": 23,
+          "author": "clcaev",
+          "commentCount": 2,
+          "publishedAt": "2026-12-23T19:28:36.000Z"
+        },
+        {
+          "platform": "hackernews",
+          "title": "SpaceX employee dies by suicide after 80-hour work weeks: lawsuit",
+          "url": "https://nypost.com/2026/12/23/us-news/spacex-employee-dies-by-suicide-after-80-hour-work-weeks-forced-him-to-miss-doctors-appointments-lawsuit/",
+          "score": 19,
+          "author": "SilverElfin",
+          "commentCount": 3,
+          "publishedAt": "2026-12-24T04:07:44.000Z"
+        },
+        {
+          "platform": "hackernews",
+          "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+          "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
+          "score": 19,
+          "author": "uxhacker",
+          "commentCount": 2,
+          "publishedAt": "2026-12-23T19:44:54.000Z"
+        },
+        {
+          "platform": "hackernews",
+          "title": "Musks SpaceX: Ukraine Starlink use Restricted over attack drones against Russia",
+          "url": "https://www.cnn.com/2026/12/23/politics/spacex-says-restricted-ukraine-starlink-drones-russia",
+          "score": 18,
+          "author": "jacquesm",
+          "commentCount": 1,
+          "publishedAt": "2026-12-23T21:21:03.000Z"
+        },
+        {
+          "platform": "hackernews",
+          "title": "The night sky will change dramatically if SpaceX launches 1M AI data centers",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
+          "score": 13,
+          "author": "blinding-streak",
+          "commentCount": 2,
+          "publishedAt": "2026-12-24T14:50:21.000Z"
+        },
+        {
+          "platform": "youtube",
+          "title": "Starship Flight 16 catch [video]",
+          "url": "https://www.youtube.com/watch?v=Atc9VPrTp7Q",
+          "score": 11,
+          "thumbnail": "https://img.youtube.com/vi/Atc9VPrTp7Q/mqdefault.jpg",
+          "publishedAt": "2026-12-22T19:38:56.000Z"
+        }
+      ],
+      "relatedConceptSlugs": [
+        "extraterrestrial-regolith-derived-atmospheric-entry-heat-shields",
+        "phase-i-final-report-nasa-institute-for-advanced-concepts-combined-heat-shield-a"
+      ],
+      "resonance": 43,
+      "quadrant": "hype-cycle",
+      "resonanceSignals": {
+        "conceptDepth": 0.5113915944693856,
+        "editorial": 0.4,
+        "connections": 0,
+        "convergence": 0.35,
+        "deepTopic": 1,
+        "pantheon": 0.92,
+        "graveyard": 0
+      }
+    },
+    {
       "slug": "exoplanets",
       "label": "Exoplanets",
-      "score": 2600,
-      "delta": -24,
-      "direction": "down",
-      "mentions": 13,
+      "score": 2602,
+      "delta": -7,
+      "direction": "steady",
+      "mentions": 14,
       "sources": [
         {
           "platform": "arxiv",
@@ -1591,253 +1723,6 @@
       }
     },
     {
-      "slug": "starship",
-      "label": "Starship & SpaceX",
-      "score": 2571,
-      "delta": 11,
-      "direction": "steady",
-      "mentions": 31,
-      "sources": [
-        {
-          "platform": "hackernews",
-          "title": "Starship Caught",
-          "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-          "score": 1688,
-          "author": "iamronaldo",
-          "commentCount": 1039,
-          "publishedAt": "2026-12-22T19:46:26.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "Starship Flight 16",
-          "url": "https://www.spacex.com/launches/starship-flight-16",
-          "score": 277,
-          "author": "runningmike",
-          "commentCount": 156,
-          "publishedAt": "2026-12-21T21:10:34.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Semi-analytical powered-landing guidance with two-level thrust switching and attitude smoothness",
-          "url": "https://arxiv.org/abs/2612.10743",
-          "score": 200,
-          "authors": "WenBo Li, Dai Shen, JiChao Tian et al.",
-          "arxivCategory": "math.OC",
-          "publishedAt": "2026-12-07T10:03:25.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
-          "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
-          "score": 188,
-          "author": "antimora",
-          "commentCount": 138,
-          "publishedAt": "2026-12-21T19:10:16.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "Chopstick-RL: open RL environment for Starship booster recovery",
-          "url": "https://github.com/darshi1337/chopstick-rl",
-          "score": 28,
-          "author": "1337darshi",
-          "commentCount": 1,
-          "publishedAt": "2026-12-23T12:37:27.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "SpaceX Acknowledges Throttling Ukraine Drone Forces",
-          "url": "https://www.wsj.com/world/spacex-acknowledges-throttling-ukraine-drone-forces-1816b5be",
-          "score": 23,
-          "author": "clcaev",
-          "commentCount": 2,
-          "publishedAt": "2026-12-23T19:28:36.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-          "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
-          "score": 19,
-          "author": "uxhacker",
-          "commentCount": 2,
-          "publishedAt": "2026-12-23T19:44:54.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "Musks SpaceX: Ukraine Starlink use Restricted over attack drones against Russia",
-          "url": "https://www.cnn.com/2026/12/23/politics/spacex-says-restricted-ukraine-starlink-drones-russia",
-          "score": 18,
-          "author": "jacquesm",
-          "commentCount": 1,
-          "publishedAt": "2026-12-23T21:21:03.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "SpaceX employee dies by suicide after 80-hour work weeks: lawsuit",
-          "url": "https://nypost.com/2026/12/23/us-news/spacex-employee-dies-by-suicide-after-80-hour-work-weeks-forced-him-to-miss-doctors-appointments-lawsuit/",
-          "score": 15,
-          "author": "SilverElfin",
-          "commentCount": 3,
-          "publishedAt": "2026-12-24T04:07:44.000Z"
-        },
-        {
-          "platform": "youtube",
-          "title": "Starship Flight 16 catch [video]",
-          "url": "https://www.youtube.com/watch?v=Atc9VPrTp7Q",
-          "score": 11,
-          "thumbnail": "https://img.youtube.com/vi/Atc9VPrTp7Q/mqdefault.jpg",
-          "publishedAt": "2026-12-22T19:38:56.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "Starship Flight 16 catch [video]",
-          "url": "https://www.youtube.com/watch?v=Atc9VPrTp7Q",
-          "score": 11,
-          "author": "Brianwiz",
-          "commentCount": 0,
-          "publishedAt": "2026-12-22T19:38:56.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "SpaceXSI Admits to 'Ongoing' Air Pollution Violations at Colossus 2 Data Center",
-          "url": "https://gizmodo.com/spacexsi-admits-to-ongoing-air-pollution-violations-at-its-colossus-2-data-center-2000853275",
-          "score": 11,
-          "author": "dataflow",
-          "commentCount": 0,
-          "publishedAt": "2026-12-23T05:40:16.000Z"
-        }
-      ],
-      "relatedConceptSlugs": [
-        "extraterrestrial-regolith-derived-atmospheric-entry-heat-shields",
-        "phase-i-final-report-nasa-institute-for-advanced-concepts-combined-heat-shield-a"
-      ],
-      "resonance": 43,
-      "quadrant": "hype-cycle",
-      "resonanceSignals": {
-        "conceptDepth": 0.5113915944693856,
-        "editorial": 0.4,
-        "connections": 0,
-        "convergence": 0.35,
-        "deepTopic": 1,
-        "pantheon": 0.92,
-        "graveyard": 0
-      }
-    },
-    {
-      "slug": "astrobiology",
-      "label": "Astrobiology",
-      "score": 2000,
-      "delta": 0,
-      "direction": "steady",
-      "mentions": 10,
-      "sources": [
-        {
-          "platform": "arxiv",
-          "title": "A unified theory of vitality and intelligence across contexts and scales",
-          "url": "https://arxiv.org/abs/2612.27666",
-          "score": 200,
-          "authors": "Nevio Dubbini",
-          "arxivCategory": "q-bio.PE",
-          "publishedAt": "2026-12-17T00:01:58.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "A Discussion on the Chemical Origins of Life as We Don't Know It",
-          "url": "https://arxiv.org/abs/2611.35030",
-          "score": 200,
-          "authors": "Martin Rahm, Carol Cleland, Valentina Erastova et al.",
-          "arxivCategory": "astro-ph.IM",
-          "publishedAt": "2026-11-24T21:26:53.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Planetary biotechnospheres, biotechnosignatures and the search for extraterrestrial intelligence",
-          "url": "https://arxiv.org/abs/2611.33404",
-          "score": 200,
-          "authors": "Irina K. Romanovskaya",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-11-24T20:26:43.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Comparing the Standards of Evidence for Recent Life Detection Claims",
-          "url": "https://arxiv.org/abs/2612.31440",
-          "score": 200,
-          "authors": "Jacob Haqq-Misra",
-          "arxivCategory": "astro-ph.IM",
-          "publishedAt": "2026-12-18T14:00:02.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Orbit Recovery and Demographics from a Simulated Exo-Earth Survey with the Habitable Worlds Observatory",
-          "url": "https://arxiv.org/abs/2612.29930",
-          "score": 200,
-          "authors": "Asif Abbas, Eric L Nielsen, Bruce Macintosh et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-18T02:56:27.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Atmospheric hydrogen and carbon monoxide sinks as potential biosignatures on Mars",
-          "url": "https://arxiv.org/abs/2612.13446",
-          "score": 200,
-          "authors": "Jan Spacek",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-08T16:13:15.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Extraterrestrial Silence within 100 Light Years Despite Earth's Detectable Biosphere",
-          "url": "https://arxiv.org/abs/2612.12114",
-          "score": 200,
-          "authors": "Geoffrey W. Marcy",
-          "arxivCategory": "physics.pop-ph",
-          "publishedAt": "2026-12-07T21:31:17.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Beyond Nested Sampling: Amortized Bayesian Model Comparison for Exoplanet Atmospheres",
-          "url": "https://arxiv.org/abs/2611.38159",
-          "score": 200,
-          "authors": "Nicolas Waehner, Carolina Cuesta-Lazaro, Daniel Muthukrishna et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-11-27T19:00:05.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "The Circumbinary Disk of HD 34700A: III. Methanol and formaldehyde line detections",
-          "url": "https://arxiv.org/abs/2612.17295",
-          "score": 200,
-          "authors": "J. Stadler, C. Hernández-Vera, M. Benisty et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-10T18:51:00.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "From Little Red Dots to Living Worlds: Following the First Prebiotic Molecules Through Cosmic Time",
-          "url": "https://arxiv.org/abs/2611.41482",
-          "score": 200,
-          "authors": "Yu Wang, Remo Ruffini, Giorgio Sonnino",
-          "arxivCategory": "astro-ph.GA",
-          "publishedAt": "2026-11-30T15:59:50.000Z"
-        }
-      ],
-      "relatedConceptSlugs": [
-        "astropharmacy",
-        "venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology"
-      ],
-      "resonance": 53,
-      "quadrant": "sleeping-giant",
-      "resonanceSignals": {
-        "conceptDepth": 0.5113915944693856,
-        "editorial": 1,
-        "connections": 0.3333333333333333,
-        "convergence": 0.275,
-        "deepTopic": 0.8,
-        "pantheon": 0.08,
-        "graveyard": 0
-      }
-    },
-    {
       "slug": "artemis",
       "label": "Artemis & Lunar Return",
       "score": 1600,
@@ -1935,79 +1820,107 @@
       }
     },
     {
-      "slug": "space-debris",
-      "label": "Space Debris",
-      "score": 1000,
-      "delta": 0,
-      "direction": "steady",
-      "mentions": 5,
+      "slug": "astrobiology",
+      "label": "Astrobiology",
+      "score": 1600,
+      "delta": -20,
+      "direction": "down",
+      "mentions": 8,
       "sources": [
         {
           "platform": "arxiv",
-          "title": "Space materials spectral BRDF database for RSO photometric analysis",
-          "url": "https://arxiv.org/abs/2612.15801",
+          "title": "A unified theory of vitality and intelligence across contexts and scales",
+          "url": "https://arxiv.org/abs/2612.27666",
           "score": 200,
-          "authors": "Luís Filipe Pino Gonçalves, Lorenzo Olivieri, Tommaso Troise et al.",
+          "authors": "Nevio Dubbini",
+          "arxivCategory": "q-bio.PE",
+          "publishedAt": "2026-12-17T00:01:58.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Comparing the Standards of Evidence for Recent Life Detection Claims",
+          "url": "https://arxiv.org/abs/2612.31440",
+          "score": 200,
+          "authors": "Jacob Haqq-Misra",
           "arxivCategory": "astro-ph.IM",
-          "publishedAt": "2026-12-09T21:21:25.000Z"
+          "publishedAt": "2026-12-18T14:00:02.000Z"
         },
         {
           "platform": "arxiv",
-          "title": "A Two-Station Search for Extragalactic Sub-Minute Optical Bursts",
-          "url": "https://arxiv.org/abs/2612.04041",
+          "title": "Orbit Recovery and Demographics from a Simulated Exo-Earth Survey with the Habitable Worlds Observatory",
+          "url": "https://arxiv.org/abs/2612.29930",
           "score": 200,
-          "authors": "G. Megias Homar, W. J. Marshall, H. Corbett et al.",
-          "arxivCategory": "astro-ph.HE",
-          "publishedAt": "2026-12-02T15:46:58.000Z"
+          "authors": "Asif Abbas, Eric L Nielsen, Bruce Macintosh et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-12-18T02:56:27.000Z"
         },
         {
           "platform": "arxiv",
-          "title": "A Semantic Agent Architecture for Sensor Fusion in Multi-Sensor Space Debris Tracking",
-          "url": "https://arxiv.org/abs/2611.35964",
+          "title": "Atmospheric hydrogen and carbon monoxide sinks as potential biosignatures on Mars",
+          "url": "https://arxiv.org/abs/2612.13446",
           "score": 200,
-          "authors": "Sergio Ramírez-Gallego",
-          "arxivCategory": "cs.AI",
-          "publishedAt": "2026-11-26T11:50:02.000Z"
+          "authors": "Jan Spacek",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-12-08T16:13:15.000Z"
         },
         {
           "platform": "arxiv",
-          "title": "New Avenues of Space Sustainability: Insurance, Liability, and Market Mechanisms for Orbital Debris Remediation",
-          "url": "https://arxiv.org/abs/2611.40674",
+          "title": "Extraterrestrial Silence within 100 Light Years Despite Earth's Detectable Biosphere",
+          "url": "https://arxiv.org/abs/2612.12114",
           "score": 200,
-          "authors": "Junhao Chen, Partha Sarathi Pal, Meng Su et al.",
-          "arxivCategory": "astro-ph.IM",
-          "publishedAt": "2026-11-30T08:31:23.000Z"
+          "authors": "Geoffrey W. Marcy",
+          "arxivCategory": "physics.pop-ph",
+          "publishedAt": "2026-12-07T21:31:17.000Z"
         },
         {
           "platform": "arxiv",
-          "title": "Aerodynamic Collision Avoidance Manoeuvres in Very Low Earth Orbit: Exploiting Lift for Short Warning Times and Reduced Orbital Decay",
-          "url": "https://arxiv.org/abs/2611.32556",
+          "title": "Beyond Nested Sampling: Amortized Bayesian Model Comparison for Exoplanet Atmospheres",
+          "url": "https://arxiv.org/abs/2611.38159",
           "score": 200,
-          "authors": "Paul J. Haufe, Fabrizio Turco, Friedrich Tuttas et al.",
-          "arxivCategory": "math.OC",
-          "publishedAt": "2026-11-24T13:08:12.000Z"
+          "authors": "Nicolas Waehner, Carolina Cuesta-Lazaro, Daniel Muthukrishna et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-11-27T19:00:05.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "The Circumbinary Disk of HD 34700A: III. Methanol and formaldehyde line detections",
+          "url": "https://arxiv.org/abs/2612.17295",
+          "score": 200,
+          "authors": "J. Stadler, C. Hernández-Vera, M. Benisty et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-12-10T18:51:00.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "From Little Red Dots to Living Worlds: Following the First Prebiotic Molecules Through Cosmic Time",
+          "url": "https://arxiv.org/abs/2611.41482",
+          "score": 200,
+          "authors": "Yu Wang, Remo Ruffini, Giorgio Sonnino",
+          "arxivCategory": "astro-ph.GA",
+          "publishedAt": "2026-11-30T15:59:50.000Z"
         }
       ],
       "relatedConceptSlugs": [
-        "niac-phase-i-final-report-on-orbit-collision"
+        "astropharmacy",
+        "venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology"
       ],
-      "resonance": 20,
-      "quadrant": "dead-zone",
+      "resonance": 53,
+      "quadrant": "sleeping-giant",
       "resonanceSignals": {
-        "conceptDepth": 0.3868528072345416,
-        "editorial": 0.4,
-        "connections": 0,
-        "convergence": 0,
-        "deepTopic": 0,
-        "pantheon": 0,
+        "conceptDepth": 0.5113915944693856,
+        "editorial": 1,
+        "connections": 0.3333333333333333,
+        "convergence": 0.275,
+        "deepTopic": 0.8,
+        "pantheon": 0.08,
         "graveyard": 0
       }
     },
     {
       "slug": "starlink",
       "label": "Starlink & Satellite Internet",
-      "score": 865,
-      "delta": 5,
+      "score": 866,
+      "delta": 2,
       "direction": "steady",
       "mentions": 9,
       "sources": [
@@ -2051,7 +1964,7 @@
           "platform": "hackernews",
           "title": "Starshield and Starlink in Ukraine",
           "url": "https://www.spacex.com/updates",
-          "score": 48,
+          "score": 49,
           "author": "defly",
           "commentCount": 11,
           "publishedAt": "2026-12-23T20:11:41.000Z"
@@ -2198,10 +2111,70 @@
       }
     },
     {
+      "slug": "space-debris",
+      "label": "Space Debris",
+      "score": 800,
+      "delta": -20,
+      "direction": "down",
+      "mentions": 4,
+      "sources": [
+        {
+          "platform": "arxiv",
+          "title": "Space materials spectral BRDF database for RSO photometric analysis",
+          "url": "https://arxiv.org/abs/2612.15801",
+          "score": 200,
+          "authors": "Luís Filipe Pino Gonçalves, Lorenzo Olivieri, Tommaso Troise et al.",
+          "arxivCategory": "astro-ph.IM",
+          "publishedAt": "2026-12-09T21:21:25.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "A Two-Station Search for Extragalactic Sub-Minute Optical Bursts",
+          "url": "https://arxiv.org/abs/2612.04041",
+          "score": 200,
+          "authors": "G. Megias Homar, W. J. Marshall, H. Corbett et al.",
+          "arxivCategory": "astro-ph.HE",
+          "publishedAt": "2026-12-02T15:46:58.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "A Semantic Agent Architecture for Sensor Fusion in Multi-Sensor Space Debris Tracking",
+          "url": "https://arxiv.org/abs/2611.35964",
+          "score": 200,
+          "authors": "Sergio Ramírez-Gallego",
+          "arxivCategory": "cs.AI",
+          "publishedAt": "2026-11-26T11:50:02.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "New Avenues of Space Sustainability: Insurance, Liability, and Market Mechanisms for Orbital Debris Remediation",
+          "url": "https://arxiv.org/abs/2611.40674",
+          "score": 200,
+          "authors": "Junhao Chen, Partha Sarathi Pal, Meng Su et al.",
+          "arxivCategory": "astro-ph.IM",
+          "publishedAt": "2026-11-30T08:31:23.000Z"
+        }
+      ],
+      "relatedConceptSlugs": [
+        "niac-phase-i-final-report-on-orbit-collision"
+      ],
+      "resonance": 20,
+      "quadrant": "dead-zone",
+      "resonanceSignals": {
+        "conceptDepth": 0.3868528072345416,
+        "editorial": 0.4,
+        "connections": 0,
+        "convergence": 0,
+        "deepTopic": 0,
+        "pantheon": 0,
+        "graveyard": 0
+      }
+    },
+    {
       "slug": "asteroid-mining",
       "label": "Asteroid Mining",
       "score": 800,
-      "delta": -33,
+      "delta": -20,
       "direction": "down",
       "mentions": 4,
       "sources": [
