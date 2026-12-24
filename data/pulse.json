@@ -1,14 +1,32 @@
 {
-  "generatedAt": "2026-12-23T22:42:12.021Z",
+  "generatedAt": "2026-12-24T13:02:28.263Z",
   "topics": [
     {
       "slug": "nanotechnology",
       "label": "Nanotechnology & Metamaterials",
       "score": 9000,
-      "delta": 2,
+      "delta": 0,
       "direction": "steady",
       "mentions": 45,
       "sources": [
+        {
+          "platform": "arxiv",
+          "title": "A connectivity-aware multiscale framework for thermal design of TPMS lattice structures",
+          "url": "https://arxiv.org/abs/2612.39349",
+          "score": 200,
+          "authors": "Thoi V. Duong, Kim Q. Tran, Nandika Anne Dsouza et al.",
+          "arxivCategory": "cond-mat.mtrl-sci",
+          "publishedAt": "2026-12-23T15:29:48.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "A unified homogenization framework for cubic-symmetric bio-inspired triply periodic minimal surface (TPMS) metamaterials",
+          "url": "https://arxiv.org/abs/2612.39340",
+          "score": 200,
+          "authors": "Kim Q. Tran, Kalyan Nandigama, Thoi V. Duong et al.",
+          "arxivCategory": "cond-mat.mtrl-sci",
+          "publishedAt": "2026-12-23T15:23:32.000Z"
+        },
         {
           "platform": "arxiv",
           "title": "Mechanical metamaterials enable analog reprogrammable robotic navigation",
@@ -98,24 +116,6 @@
           "authors": "Jun Wei Tan, Russell Yang, Ching Hua Lee",
           "arxivCategory": "cond-mat.stat-mech",
           "publishedAt": "2026-12-14T18:59:00.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Explainable ML-Driven Co-Optimization of Fractional Viscoelastic Properties and Metamaterial Geometry for Broadband Underwater Sound Absorption",
-          "url": "https://arxiv.org/abs/2612.31263",
-          "score": 200,
-          "authors": "Pengyuan Ding, Hansani Weeratunge, Elnaz Hajizadeh",
-          "arxivCategory": "cond-mat.soft",
-          "publishedAt": "2026-12-12T06:57:35.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Electrostatically Stabilized Cavity-Induced Ferroelectricity",
-          "url": "https://arxiv.org/abs/2612.19695",
-          "score": 200,
-          "authors": "Abhishek Halder, Mohit Tanwani, Kartick Biswas et al.",
-          "arxivCategory": "cond-mat.mtrl-sci",
-          "publishedAt": "2026-12-12T06:26:03.000Z"
         }
       ],
       "relatedConceptSlugs": [
@@ -137,11 +137,83 @@
     {
       "slug": "gravitational-waves",
       "label": "Gravitational Waves",
-      "score": 8836,
-      "delta": 0,
+      "score": 8636,
+      "delta": -2,
       "direction": "steady",
-      "mentions": 47,
+      "mentions": 46,
       "sources": [
+        {
+          "platform": "arxiv",
+          "title": "Supermassive Black Hole--Fuzzy Dark Matter Soliton Binary System",
+          "url": "https://arxiv.org/abs/2612.39677",
+          "score": 200,
+          "authors": "Ke Wang",
+          "arxivCategory": "astro-ph.CO",
+          "publishedAt": "2026-12-23T18:26:52.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Cored or dissolved: the fate of unstable strings in $SU(2)$ gauge theories",
+          "url": "https://arxiv.org/abs/2612.39439",
+          "score": 200,
+          "authors": "Simone Blasi, Maxime Grandjean, Yu Hamada et al.",
+          "arxivCategory": "hep-ph",
+          "publishedAt": "2026-12-23T16:17:06.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Gravitational-Wave Echoes of a Hubble Drop during Inflation",
+          "url": "https://arxiv.org/abs/2612.39412",
+          "score": 200,
+          "authors": "Huilong Tian, Anna Tokareva",
+          "arxivCategory": "hep-th",
+          "publishedAt": "2026-12-23T16:05:55.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Binary neutron star formation channels: connecting stellar evolution to gravitational-wave observations",
+          "url": "https://arxiv.org/abs/2612.38913",
+          "score": 200,
+          "authors": "Mathieu Venet, Irina Dvorkin",
+          "arxivCategory": "astro-ph.HE",
+          "publishedAt": "2026-12-23T11:47:47.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "GFMPFE: inferring supermassive black hole binary parameters from simulated space-based detector data with gaps",
+          "url": "https://arxiv.org/abs/2612.38481",
+          "score": 200,
+          "authors": "Kai Kuang, Bo Liang, Minghui Du et al.",
+          "arxivCategory": "astro-ph.IM",
+          "publishedAt": "2026-12-23T07:22:47.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "TriPre-GW for data simulation and preprocessing in space-based gravitational-wave detectors",
+          "url": "https://arxiv.org/abs/2612.38213",
+          "score": 200,
+          "authors": "Pan-Pan Wang, Cheng-Gang Shao",
+          "arxivCategory": "gr-qc",
+          "publishedAt": "2026-12-23T02:59:45.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "3D MHD Simulations of Rotating and Magnetized Core-Collapse Supernovae with the GPU-Accelerated GAMER Code",
+          "url": "https://arxiv.org/abs/2612.38160",
+          "score": 200,
+          "authors": "He-Feng Hsieh, Inhyeok Song, Hsi-Yu Schive et al.",
+          "arxivCategory": "astro-ph.HE",
+          "publishedAt": "2026-12-23T02:01:14.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Parameterized field regularization for black hole quasinormal modes",
+          "url": "https://arxiv.org/abs/2612.37839",
+          "score": 200,
+          "authors": "Lionel London, Marica Minucci, Melize Ferrus et al.",
+          "arxivCategory": "gr-qc",
+          "publishedAt": "2026-12-22T19:19:04.000Z"
+        },
         {
           "platform": "arxiv",
           "title": "On the naturalness of gravitational waves from strong first-order phase transitions",
@@ -177,78 +249,6 @@
           "authors": "Fabian Gittins, Valerio De Luca, Loris Del Grosso et al.",
           "arxivCategory": "gr-qc",
           "publishedAt": "2026-12-22T18:11:28.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Fast Machine Learning for Science: A Roadmap",
-          "url": "https://arxiv.org/abs/2612.37467",
-          "score": 200,
-          "authors": "Javier Duarte, Ryan Kastner, Thea Aarrestad et al.",
-          "arxivCategory": "physics.ins-det",
-          "publishedAt": "2026-12-22T16:52:31.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Sampling the Universe One Observation at a Time",
-          "url": "https://arxiv.org/abs/2612.37431",
-          "score": 200,
-          "authors": "Arnab Dhani, Jonathan Gair",
-          "arxivCategory": "gr-qc",
-          "publishedAt": "2026-12-22T16:33:59.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Double Thermal Inflation with a PeV-Scale Flaton: Moduli Dilution and Gravitational Wave Signatures",
-          "url": "https://arxiv.org/abs/2612.37349",
-          "score": 200,
-          "authors": "Hyukjung Kim, Heeseung Zoe",
-          "arxivCategory": "astro-ph.CO",
-          "publishedAt": "2026-12-22T15:55:34.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Self-gravity in superradiant clouds of ultralight vectors: From ground-state protection to catalytic depletion",
-          "url": "https://arxiv.org/abs/2612.37309",
-          "score": 200,
-          "authors": "Zhen-Hong Lyu, Rong-Gen Cai, Shao-Jiang Wang",
-          "arxivCategory": "gr-qc",
-          "publishedAt": "2026-12-22T15:35:12.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Periodic orbits and gravitational waveforms around rapidly rotating Ellis--Bronnikov wormholes: throat signatures beyond the Kerr bound",
-          "url": "https://arxiv.org/abs/2612.37279",
-          "score": 200,
-          "authors": "Takol Tangphati, Phongpichit Channuie, Ayan Banerjee et al.",
-          "arxivCategory": "gr-qc",
-          "publishedAt": "2026-12-22T15:22:39.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Theory-Improved Simulation-Based Inference: Calculate What You Can, Learn the Rest",
-          "url": "https://arxiv.org/abs/2612.37245",
-          "score": 200,
-          "authors": "Vishal Ngairangbam, Michael Spannowsky",
-          "arxivCategory": "hep-ph",
-          "publishedAt": "2026-12-22T15:10:34.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Impact of Dark-Matter Subhalos on Relaxation and Extreme-Mass-Ratio Inspiral Formation",
-          "url": "https://arxiv.org/abs/2612.37135",
-          "score": 200,
-          "authors": "Chen Feng, Mu-Chun Chen",
-          "arxivCategory": "astro-ph.GA",
-          "publishedAt": "2026-12-22T14:15:08.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Probing Short-Wavelength Primordial Gravitational Waves through Scalar CMB Anisotropies",
-          "url": "https://arxiv.org/abs/2612.37128",
-          "score": 200,
-          "authors": "Anastasios Avgoustidis, Edmund J. Copeland, Adam Moss et al.",
-          "arxivCategory": "astro-ph.CO",
-          "publishedAt": "2026-12-22T14:11:33.000Z"
         }
       ],
       "relatedConceptSlugs": [
@@ -269,118 +269,118 @@
     {
       "slug": "black-holes",
       "label": "Black Holes",
-      "score": 8804,
-      "delta": -2,
+      "score": 8404,
+      "delta": -5,
       "direction": "steady",
-      "mentions": 46,
+      "mentions": 44,
       "sources": [
         {
           "platform": "arxiv",
-          "title": "Grey-Body Factors, Absorption Cross Sections, and Hawking Radiation of the Bardeen Black Hole",
-          "url": "https://arxiv.org/abs/2612.37720",
+          "title": "Gravitational Collapse at the Boundary",
+          "url": "https://arxiv.org/abs/2612.39745",
           "score": 200,
-          "authors": "Can Ertugay",
-          "arxivCategory": "gr-qc",
-          "publishedAt": "2026-12-22T18:54:55.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "An ultramassive black hole 7.1 Gyr ago in the first Einstein spiral gravitational lens",
-          "url": "https://arxiv.org/abs/2612.37694",
-          "score": 200,
-          "authors": "Anowar J. Shajib, Keerthi Vasan G. C., Glenn G. Kacprzak et al.",
-          "arxivCategory": "astro-ph.GA",
-          "publishedAt": "2026-12-22T18:43:34.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Long-period Galactic Wolf-Rayet binaries are truly missing: Constraints from Gaia DR4 astrometry and binary population synthesis",
-          "url": "https://arxiv.org/abs/2612.37682",
-          "score": 200,
-          "authors": "K. Deshmukh, H. Sana, T. Shenar et al.",
-          "arxivCategory": "astro-ph.SR",
-          "publishedAt": "2026-12-22T18:38:52.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "How fast does an orbiting companion erode a dark matter spike? Depletion timescales and dynamical friction from $N$-body simulations",
-          "url": "https://arxiv.org/abs/2612.37658",
-          "score": 200,
-          "authors": "Francesca Scarcella, Bradley J. Kavanagh",
-          "arxivCategory": "gr-qc",
-          "publishedAt": "2026-12-22T18:25:23.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Null Cone Quantization and the Counting of States in Three-Dimensional Gravity",
-          "url": "https://arxiv.org/abs/2612.37643",
-          "score": 200,
-          "authors": "Dmitry S. Ageev",
+          "authors": "David Mateos, Alexandre Serantes, Pau Solé-Vilaró",
           "arxivCategory": "hep-th",
-          "publishedAt": "2026-12-22T18:18:55.000Z"
+          "publishedAt": "2026-12-23T18:54:16.000Z"
         },
         {
           "platform": "arxiv",
-          "title": "Separation of Gravitational Perturbations of Myers--Perry--(A)dS Black Holes in Arbitrary Dimensions via a Single Scalar Potential",
-          "url": "https://arxiv.org/abs/2612.37609",
+          "title": "Canonical Analysis of a Two-Oscillator Representation of the Reissner-Nordström Black Hole T-Region",
+          "url": "https://arxiv.org/abs/2612.39694",
           "score": 200,
-          "authors": "Hong-Da Lyu, Jun-Kun Zhao",
+          "authors": "Darko Radovančević, Ljubiša Nešić",
           "arxivCategory": "gr-qc",
-          "publishedAt": "2026-12-22T18:04:19.000Z"
+          "publishedAt": "2026-12-23T18:32:22.000Z"
         },
         {
           "platform": "arxiv",
-          "title": "Holographic derivation of black hole emission spectra below the BF bound",
-          "url": "https://arxiv.org/abs/2612.37595",
+          "title": "Supermassive Black Hole--Fuzzy Dark Matter Soliton Binary System",
+          "url": "https://arxiv.org/abs/2612.39677",
           "score": 200,
-          "authors": "Ilija Rakic",
-          "arxivCategory": "hep-th",
-          "publishedAt": "2026-12-22T17:54:43.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Eikonal Resonances of Black Hole Binaries",
-          "url": "https://arxiv.org/abs/2612.37551",
-          "score": 200,
-          "authors": "Matteo Nanni, Marta Orselli, Ariadna Ribes Metidieri",
-          "arxivCategory": "gr-qc",
-          "publishedAt": "2026-12-22T17:35:16.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Black hole seeds from self-interacting dark matter I: Gravothermal evolution, the role of baryons and velocity-dependent cross sections",
-          "url": "https://arxiv.org/abs/2612.37528",
-          "score": 200,
-          "authors": "Roberto Caiozzo, Dominic Agius, Daniele Gaggero et al.",
+          "authors": "Ke Wang",
           "arxivCategory": "astro-ph.CO",
-          "publishedAt": "2026-12-22T17:23:45.000Z"
+          "publishedAt": "2026-12-23T18:26:52.000Z"
         },
         {
           "platform": "arxiv",
-          "title": "Energy Extraction and Hotspot Imaging Driven by Magnetic Reconnection in Rotating Hairy Horndeski Black Holes",
-          "url": "https://arxiv.org/abs/2612.37430",
+          "title": "A simple form of the Kerr-Newman and Reissner-Nordström black holes accelerating in a Bertotti-Robinson field",
+          "url": "https://arxiv.org/abs/2612.39650",
           "score": 200,
-          "authors": "Shi-Hao Wang, Ke-Jian He, Guo-Ping Li et al.",
+          "authors": "Marco Astorino, Andrea Di Pinto, Hryhorii Ovcharenko et al.",
           "arxivCategory": "gr-qc",
-          "publishedAt": "2026-12-22T16:33:38.000Z"
+          "publishedAt": "2026-12-23T18:11:35.000Z"
         },
         {
           "platform": "arxiv",
-          "title": "Distributed sequential simulation-based inference for massive black hole binaries",
-          "url": "https://arxiv.org/abs/2612.37416",
+          "title": "Back-reaction and the endpoint of black hole evaporation in four dimensions",
+          "url": "https://arxiv.org/abs/2612.39598",
           "score": 200,
-          "authors": "Huifang Lyu, James Alvey, Philippa S. Cole et al.",
-          "arxivCategory": "gr-qc",
-          "publishedAt": "2026-12-22T16:26:32.000Z"
+          "authors": "David A. Lowe, Larus Thorlacius",
+          "arxivCategory": "hep-th",
+          "publishedAt": "2026-12-23T17:43:30.000Z"
         },
         {
           "platform": "arxiv",
-          "title": "Self-gravity in superradiant clouds of ultralight vectors: From ground-state protection to catalytic depletion",
-          "url": "https://arxiv.org/abs/2612.37309",
+          "title": "Holographic c-theorem for the 3d vector-tensor Einstein-Gauss-Bonnet theory",
+          "url": "https://arxiv.org/abs/2612.39440",
           "score": 200,
-          "authors": "Zhen-Hong Lyu, Rong-Gen Cai, Shao-Jiang Wang",
+          "authors": "Hikmet Özşahin",
+          "arxivCategory": "hep-th",
+          "publishedAt": "2026-12-23T16:17:09.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Triggering Nonlinear Critical Relaxation in Scalarized Black Holes",
+          "url": "https://arxiv.org/abs/2612.39389",
+          "score": 200,
+          "authors": "Lang Zhao, Yuan-Yuan Wu, Peng-Cheng Li et al.",
           "arxivCategory": "gr-qc",
-          "publishedAt": "2026-12-22T15:35:12.000Z"
+          "publishedAt": "2026-12-23T15:52:42.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Stability of shells around $(2+1)$-dimensional black holes and point particles",
+          "url": "https://arxiv.org/abs/2612.39358",
+          "score": 200,
+          "authors": "Cameron R D Bunney, Robert B Mann",
+          "arxivCategory": "gr-qc",
+          "publishedAt": "2026-12-23T15:35:52.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "IceCube candidate neutrino emitter PKS 1413+135 is gravitationally lensed on pc-scales",
+          "url": "https://arxiv.org/abs/2612.39185",
+          "score": 200,
+          "authors": "S. Britzen, M. Zajaček, C. Fendt et al.",
+          "arxivCategory": "astro-ph.GA",
+          "publishedAt": "2026-12-23T14:22:49.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Second law of horizon thermodynamics",
+          "url": "https://arxiv.org/abs/2612.39171",
+          "score": 200,
+          "authors": "G. E. Volovik",
+          "arxivCategory": "gr-qc",
+          "publishedAt": "2026-12-23T14:15:28.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Gaussian-process constraints on the metric of Sgr A* from its shadow to its stars",
+          "url": "https://arxiv.org/abs/2612.39122",
+          "score": 200,
+          "authors": "Herzallah Alharazin, Julia Yu. Panteleeva",
+          "arxivCategory": "gr-qc",
+          "publishedAt": "2026-12-23T13:51:26.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "General cubic curvature corrections to compact stars in gravitational EFTs",
+          "url": "https://arxiv.org/abs/2612.39120",
+          "score": 200,
+          "authors": "Kota Numajiri, Pengju Hu, Yi Pang et al.",
+          "arxivCategory": "gr-qc",
+          "publishedAt": "2026-12-23T13:50:42.000Z"
         }
       ],
       "relatedConceptSlugs": [
@@ -402,11 +402,29 @@
     {
       "slug": "quantum-computing",
       "label": "Quantum Computing",
-      "score": 7425,
-      "delta": 3,
+      "score": 7825,
+      "delta": 5,
       "direction": "steady",
-      "mentions": 46,
+      "mentions": 47,
       "sources": [
+        {
+          "platform": "arxiv",
+          "title": "Statistical Mechanics of Quantum Weight Enumerator Polynomials: Spin Mapping I",
+          "url": "https://arxiv.org/abs/2612.38422",
+          "score": 200,
+          "authors": "Pierce Wickenden, Julianna Kelley, Brad Lackey et al.",
+          "arxivCategory": "quant-ph",
+          "publishedAt": "2026-12-23T06:25:56.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Quantum Error Correction in Quiver Gauge Theories",
+          "url": "https://arxiv.org/abs/2612.38381",
+          "score": 200,
+          "authors": "Mark Raugas",
+          "arxivCategory": "hep-th",
+          "publishedAt": "2026-12-23T05:39:55.000Z"
+        },
         {
           "platform": "arxiv",
           "title": "Single-shot universal computation with high-rate codes in the gigaquop regime",
@@ -496,24 +514,6 @@
           "authors": "Tianyi Bao, Mabiao Long, Zichao He et al.",
           "arxivCategory": "quant-ph",
           "publishedAt": "2026-12-21T09:58:36.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "No-go theorems for optimal quantum error correction with unknown noise",
-          "url": "https://arxiv.org/abs/2612.34378",
-          "score": 200,
-          "authors": "Caisheng Cheng, Chenxu Li",
-          "arxivCategory": "quant-ph",
-          "publishedAt": "2026-12-21T09:31:04.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "A code-agnostic streaming AI decoder for real-time quantum error correction",
-          "url": "https://arxiv.org/abs/2612.33981",
-          "score": 200,
-          "authors": "Samira Sayedsalehi, Fabian Finger, Krysta Svore et al.",
-          "arxivCategory": "quant-ph",
-          "publishedAt": "2026-12-21T04:17:44.000Z"
         }
       ],
       "relatedConceptSlugs": [
@@ -535,10 +535,55 @@
       "slug": "space-telescopes",
       "label": "Space Telescopes",
       "score": 7000,
-      "delta": 3,
+      "delta": -3,
       "direction": "steady",
       "mentions": 35,
       "sources": [
+        {
+          "platform": "arxiv",
+          "title": "JWST weak-lensing analysis pipeline (JEWELS) and its application to seven galaxy clusters imaged for the PEARLS and UNCOVER surveys",
+          "url": "https://arxiv.org/abs/2612.39760",
+          "score": 200,
+          "authors": "Miriam Golubchik, Ron Peled, Adi Zitrin et al.",
+          "arxivCategory": "astro-ph.CO",
+          "publishedAt": "2026-12-23T18:59:16.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Ultra-high-z JWST galaxy candidates: Redshift prior and likelihood choices in photometric selection",
+          "url": "https://arxiv.org/abs/2612.39326",
+          "score": 200,
+          "authors": "Sandeep Haridasu, Giovanni Gandolfi, Andrea Lapi",
+          "arxivCategory": "astro-ph.GA",
+          "publishedAt": "2026-12-23T15:18:27.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Infall-outflow interactions govern evolution of little red dots",
+          "url": "https://arxiv.org/abs/2612.39098",
+          "score": 200,
+          "authors": "Jian-Min Wang, Jia-Qi Feng, Yan-Rong Li et al.",
+          "arxivCategory": "astro-ph.GA",
+          "publishedAt": "2026-12-23T13:35:21.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Evolution in the UV-optical spectra of the Little Red Dots",
+          "url": "https://arxiv.org/abs/2612.38766",
+          "score": 200,
+          "authors": "Thaisa Storchi-Bergmann, Suresh Parekh, Rogerio Riffel et al.",
+          "arxivCategory": "astro-ph.GA",
+          "publishedAt": "2026-12-23T10:10:16.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Pulsational Stability of Red Supergiants: Metallicity Dependence, New Stability Thresholds, and Implications for Supernova Progenitors",
+          "url": "https://arxiv.org/abs/2612.38155",
+          "score": 200,
+          "authors": "Shota Wajima, Keiichi Maeda",
+          "arxivCategory": "astro-ph.HE",
+          "publishedAt": "2026-12-23T01:52:52.000Z"
+        },
         {
           "platform": "arxiv",
           "title": "An Even Brighter Cosmic Dawn Revealed by Roman and Euclid: An $M_{\\rm UV}=-22.5$ Galaxy Candidate at $z\\approx 10$",
@@ -601,51 +646,6 @@
           "authors": "David A. Neufeld, Arshia M. Jacob",
           "arxivCategory": "astro-ph.GA",
           "publishedAt": "2026-12-21T19:00:01.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "JWST COMPASS: NIRSpec/G395H Observations of super-Earth HD 15337 b",
-          "url": "https://arxiv.org/abs/2612.35361",
-          "score": 200,
-          "authors": "Anna Gagnebin, Natasha E. Batalha, Tyler A. Gordon et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-21T17:59:47.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Has Roman Broken the Universe? First Photometric Candidates and Extreme Value Statistics at $z&gt;6$",
-          "url": "https://arxiv.org/abs/2612.35053",
-          "score": 200,
-          "authors": "Jack C. Turner, Duncan Austin, Christopher J. Conselice et al.",
-          "arxivCategory": "astro-ph.GA",
-          "publishedAt": "2026-12-21T15:44:52.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Protoplanetary Disks and Outflows in the First Public Roman Images of Orion and NGC 3324",
-          "url": "https://arxiv.org/abs/2612.34154",
-          "score": 200,
-          "authors": "Ramarao Tata, Ngoc Phan-Bao, Hervé Bouy et al.",
-          "arxivCategory": "astro-ph.SR",
-          "publishedAt": "2026-12-21T06:51:15.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "From Inheritance to Reprocessing: Chemical Evolution of Protostellar Ices from Class 0 to Class I Revealed by JWST/MIRI",
-          "url": "https://arxiv.org/abs/2612.33951",
-          "score": 200,
-          "authors": "Prathap Rayalacheruvu, Liton Majumdar, Ewine F. van Dishoeck et al.",
-          "arxivCategory": "astro-ph.GA",
-          "publishedAt": "2026-12-21T03:55:33.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "An Independent, Open, and Offline-reproducible Archival Reanalysis of Two JWST MIRI/LRS Transits of the Disintegrating Planet BD+05 4868 Ab: A Repeatable Mid-infrared Dust Spectrum and a Later Red Centroid",
-          "url": "https://arxiv.org/abs/2612.33327",
-          "score": 200,
-          "authors": "David Jiménez Alba",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-20T14:39:47.000Z"
         }
       ],
       "relatedConceptSlugs": [
@@ -661,138 +661,6 @@
         "convergence": 0.15,
         "deepTopic": 1,
         "pantheon": 0.16,
-        "graveyard": 0
-      }
-    },
-    {
-      "slug": "condensed-matter",
-      "label": "Condensed Matter",
-      "score": 6423,
-      "delta": -9,
-      "direction": "steady",
-      "mentions": 36,
-      "sources": [
-        {
-          "platform": "arxiv",
-          "title": "From surface spectroscopy to macroscopic properties in quantum materials: the strontium ruthenates as model systems",
-          "url": "https://arxiv.org/abs/2612.34576",
-          "score": 200,
-          "authors": "Carolina A. Marques, Luke C. Rhodes, Phil D. C. King et al.",
-          "arxivCategory": "cond-mat.str-el",
-          "publishedAt": "2026-12-21T11:38:59.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Signatures of superconductivity above 116 K in a pyramid nickelate under high pressure",
-          "url": "https://arxiv.org/abs/2612.33008",
-          "score": 200,
-          "authors": "Lingzhen Wang, Di Peng, Yunong Wang et al.",
-          "arxivCategory": "cond-mat.supr-con",
-          "publishedAt": "2026-12-20T08:22:17.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Charged Glass Mechanism of Strange Metallicity in High-Temperature Superconductors",
-          "url": "https://arxiv.org/abs/2612.15694",
-          "score": 200,
-          "authors": "Victor Galitski",
-          "arxivCategory": "cond-mat.supr-con",
-          "publishedAt": "2026-12-09T19:13:40.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "HiMat: Hierarchical Informativeness for Materials Discovery under Distribution Shift",
-          "url": "https://arxiv.org/abs/2612.10520",
-          "score": 200,
-          "authors": "Xiean Wang, Pin Chen",
-          "arxivCategory": "cs.LG",
-          "publishedAt": "2026-12-07T07:36:50.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Non-monotonic Superconducting Transition in YBCO Thin Films under Laser Irradiation",
-          "url": "https://arxiv.org/abs/2612.06949",
-          "score": 200,
-          "authors": "Jingya Guo, Yongqing Cai, Yunlong Liu et al.",
-          "arxivCategory": "cond-mat.supr-con",
-          "publishedAt": "2026-12-04T06:33:34.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Spectroscopic Signatures of Polaronic Density Wave Fluctuations in Superconducting Bismuthates",
-          "url": "https://arxiv.org/abs/2611.33422",
-          "score": 200,
-          "authors": "Wojciech R. Pudełko, Muntaser Naamneh, Philip M. Dee et al.",
-          "arxivCategory": "cond-mat.supr-con",
-          "publishedAt": "2026-11-24T20:45:51.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Dimensioning of HTS Toroidal Field Coils Winding Pack for High-Field Tokamaks: Methodology and Application to the SF-Plant",
-          "url": "https://arxiv.org/abs/2612.02481",
-          "score": 200,
-          "authors": "L Pittaluga, A Torre, T Auclair et al.",
-          "arxivCategory": "physics.plasm-ph",
-          "publishedAt": "2026-11-24T08:37:11.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Harmonic signatures of altermagnetic bond order in the planar Hall effect at a topological insulator--altermagnet interface",
-          "url": "https://arxiv.org/abs/2612.36703",
-          "score": 200,
-          "authors": "Juhi Singh, Narayan Mohanta",
-          "arxivCategory": "cond-mat.mes-hall",
-          "publishedAt": "2026-12-22T10:19:15.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "A simple experimental method for probing the topology of semimetals",
-          "url": "https://arxiv.org/abs/2612.34263",
-          "score": 200,
-          "authors": "Alexander Khaetskii",
-          "arxivCategory": "cond-mat.mes-hall",
-          "publishedAt": "2026-12-21T08:16:40.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Structured light writes real-space Chern textures in topological insulator films",
-          "url": "https://arxiv.org/abs/2612.30524",
-          "score": 200,
-          "authors": "Mohammad Shafiei, Milorad V. Milošević",
-          "arxivCategory": "cond-mat.mes-hall",
-          "publishedAt": "2026-12-18T11:13:09.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Disordered Dirac-Weyl Fermions",
-          "url": "https://arxiv.org/abs/2612.27341",
-          "score": 200,
-          "authors": "Piet W. Brouwer, Matthew S. Foster, J. H. Pixley et al.",
-          "arxivCategory": "cond-mat.mes-hall",
-          "publishedAt": "2026-12-16T19:00:01.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Interplay of proximity-induced superconductivity and heating in multi-terminal topological insulator-superconductor hybrids",
-          "url": "https://arxiv.org/abs/2612.27094",
-          "score": 200,
-          "authors": "Benedikt Frohn, Rubén Seoane Souto, Mingchi Xu et al.",
-          "arxivCategory": "cond-mat.mes-hall",
-          "publishedAt": "2026-12-16T18:08:25.000Z"
-        }
-      ],
-      "relatedConceptSlugs": [
-        "extreme-metamaterial-solar-sails"
-      ],
-      "resonance": 50,
-      "quadrant": "real-deal",
-      "resonanceSignals": {
-        "conceptDepth": 0.6131471927654584,
-        "editorial": 1,
-        "connections": 0.3333333333333333,
-        "convergence": 0.15,
-        "deepTopic": 0,
-        "pantheon": 0.92,
         "graveyard": 0
       }
     },
@@ -839,6 +707,15 @@
           "authors": "Pablo Martínez Miravé, Irene Tamborra",
           "arxivCategory": "astro-ph.SR",
           "publishedAt": "2026-11-27T19:00:08.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Resummation of double logarithms from soft-fermion exchange",
+          "url": "https://arxiv.org/abs/2612.37780",
+          "score": 200,
+          "authors": "Guido Bell, Philipp Böer, Thorsten Feldmann et al.",
+          "arxivCategory": "hep-ph",
+          "publishedAt": "2026-12-22T19:00:01.000Z"
         },
         {
           "platform": "arxiv",
@@ -902,15 +779,6 @@
           "authors": "Wen-Long Sang, Jian Wang, Yefan Wang",
           "arxivCategory": "hep-ph",
           "publishedAt": "2026-12-17T15:49:22.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Pseudoscalar Higgs boson rapidity distributions in gluon-gluon fusion: next-to-soft virtual resummation with modern PDFs",
-          "url": "https://arxiv.org/abs/2612.27489",
-          "score": 200,
-          "authors": "Maria Vittoria Garzelli, Sven-Olaf Moch, Surabhi Tiwari",
-          "arxivCategory": "hep-ph",
-          "publishedAt": "2026-12-16T20:10:11.000Z"
         }
       ],
       "relatedConceptSlugs": [],
@@ -927,134 +795,133 @@
       }
     },
     {
-      "slug": "dark-matter",
-      "label": "Dark Matter & Dark Energy",
-      "score": 6004,
-      "delta": 3,
+      "slug": "condensed-matter",
+      "label": "Condensed Matter",
+      "score": 6217,
+      "delta": -6,
       "direction": "steady",
-      "mentions": 32,
+      "mentions": 34,
       "sources": [
         {
           "platform": "arxiv",
-          "title": "Two-Loop Power Spectrum, One-Loop Bispectrum, and One-Loop Trispectrum of Galaxies in Redshift Space",
-          "url": "https://arxiv.org/abs/2612.37701",
+          "title": "From surface spectroscopy to macroscopic properties in quantum materials: the strontium ruthenates as model systems",
+          "url": "https://arxiv.org/abs/2612.34576",
           "score": 200,
-          "authors": "Mikhail M. Ivanov, Oliver H. E. Philcox",
-          "arxivCategory": "astro-ph.CO",
-          "publishedAt": "2026-12-22T18:45:35.000Z"
+          "authors": "Carolina A. Marques, Luke C. Rhodes, Phil D. C. King et al.",
+          "arxivCategory": "cond-mat.str-el",
+          "publishedAt": "2026-12-21T11:38:59.000Z"
         },
         {
           "platform": "arxiv",
-          "title": "How fast does an orbiting companion erode a dark matter spike? Depletion timescales and dynamical friction from $N$-body simulations",
-          "url": "https://arxiv.org/abs/2612.37658",
+          "title": "Signatures of superconductivity above 116 K in a pyramid nickelate under high pressure",
+          "url": "https://arxiv.org/abs/2612.33008",
           "score": 200,
-          "authors": "Francesca Scarcella, Bradley J. Kavanagh",
-          "arxivCategory": "gr-qc",
-          "publishedAt": "2026-12-22T18:25:23.000Z"
+          "authors": "Lingzhen Wang, Di Peng, Yunong Wang et al.",
+          "arxivCategory": "cond-mat.supr-con",
+          "publishedAt": "2026-12-20T08:22:17.000Z"
         },
         {
           "platform": "arxiv",
-          "title": "Black hole seeds from self-interacting dark matter I: Gravothermal evolution, the role of baryons and velocity-dependent cross sections",
-          "url": "https://arxiv.org/abs/2612.37528",
+          "title": "Charged Glass Mechanism of Strange Metallicity in High-Temperature Superconductors",
+          "url": "https://arxiv.org/abs/2612.15694",
           "score": 200,
-          "authors": "Roberto Caiozzo, Dominic Agius, Daniele Gaggero et al.",
-          "arxivCategory": "astro-ph.CO",
-          "publishedAt": "2026-12-22T17:23:45.000Z"
+          "authors": "Victor Galitski",
+          "arxivCategory": "cond-mat.supr-con",
+          "publishedAt": "2026-12-09T19:13:40.000Z"
         },
         {
           "platform": "arxiv",
-          "title": "Fast Machine Learning for Science: A Roadmap",
-          "url": "https://arxiv.org/abs/2612.37467",
+          "title": "HiMat: Hierarchical Informativeness for Materials Discovery under Distribution Shift",
+          "url": "https://arxiv.org/abs/2612.10520",
           "score": 200,
-          "authors": "Javier Duarte, Ryan Kastner, Thea Aarrestad et al.",
-          "arxivCategory": "physics.ins-det",
-          "publishedAt": "2026-12-22T16:52:31.000Z"
+          "authors": "Xiean Wang, Pin Chen",
+          "arxivCategory": "cs.LG",
+          "publishedAt": "2026-12-07T07:36:50.000Z"
         },
         {
           "platform": "arxiv",
-          "title": "Primordial Black Holes from Hyperinflation to Slow-Roll Inflation and Back",
-          "url": "https://arxiv.org/abs/2612.37263",
+          "title": "Non-monotonic Superconducting Transition in YBCO Thin Films under Laser Irradiation",
+          "url": "https://arxiv.org/abs/2612.06949",
           "score": 200,
-          "authors": "Amjad Ashoorioon, Navid Talebizadeh",
-          "arxivCategory": "astro-ph.CO",
-          "publishedAt": "2026-12-22T15:16:55.000Z"
+          "authors": "Jingya Guo, Yongqing Cai, Yunlong Liu et al.",
+          "arxivCategory": "cond-mat.supr-con",
+          "publishedAt": "2026-12-04T06:33:34.000Z"
         },
         {
           "platform": "arxiv",
-          "title": "One-loop scotogenic models with a $\\mathbb{Z}_N$ symmetry",
-          "url": "https://arxiv.org/abs/2612.37160",
+          "title": "Spectroscopic Signatures of Polaronic Density Wave Fluctuations in Superconducting Bismuthates",
+          "url": "https://arxiv.org/abs/2611.33422",
           "score": 200,
-          "authors": "Carlos E. Yaguna, Óscar Zapata",
-          "arxivCategory": "hep-ph",
-          "publishedAt": "2026-12-22T14:26:10.000Z"
+          "authors": "Wojciech R. Pudełko, Muntaser Naamneh, Philip M. Dee et al.",
+          "arxivCategory": "cond-mat.supr-con",
+          "publishedAt": "2026-11-24T20:45:51.000Z"
         },
         {
           "platform": "arxiv",
-          "title": "Impact of Dark-Matter Subhalos on Relaxation and Extreme-Mass-Ratio Inspiral Formation",
-          "url": "https://arxiv.org/abs/2612.37135",
+          "title": "Harmonic signatures of altermagnetic bond order in the planar Hall effect at a topological insulator--altermagnet interface",
+          "url": "https://arxiv.org/abs/2612.36703",
           "score": 200,
-          "authors": "Chen Feng, Mu-Chun Chen",
-          "arxivCategory": "astro-ph.GA",
-          "publishedAt": "2026-12-22T14:15:08.000Z"
+          "authors": "Juhi Singh, Narayan Mohanta",
+          "arxivCategory": "cond-mat.mes-hall",
+          "publishedAt": "2026-12-22T10:19:15.000Z"
         },
         {
           "platform": "arxiv",
-          "title": "Calibration and Characterization of PANOSETI Telescopes for Ultra-High-Energy Gamma-Ray Detection",
-          "url": "https://arxiv.org/abs/2612.37050",
+          "title": "A simple experimental method for probing the topology of semimetals",
+          "url": "https://arxiv.org/abs/2612.34263",
           "score": 200,
-          "authors": "Yuriy Popovych, Aaron Brown, Stephen Fegan et al.",
-          "arxivCategory": "astro-ph.IM",
-          "publishedAt": "2026-12-22T13:37:51.000Z"
+          "authors": "Alexander Khaetskii",
+          "arxivCategory": "cond-mat.mes-hall",
+          "publishedAt": "2026-12-21T08:16:40.000Z"
         },
         {
           "platform": "arxiv",
-          "title": "Bremsstrahlung Flashes from Captured Protons as a Probe of Compact Dark Stars",
-          "url": "https://arxiv.org/abs/2612.36776",
+          "title": "Dynamical Imprints of Topology and Fermi Points on Bulk Entanglement Spectra",
+          "url": "https://arxiv.org/abs/2612.37974",
           "score": 200,
-          "authors": "Sourav Gope, Tirtha Sankar Ray",
-          "arxivCategory": "hep-ph",
-          "publishedAt": "2026-12-22T10:57:42.000Z"
+          "authors": "Yuta Nakatsu, Shion Yamashika, Ryogo Hara et al.",
+          "arxivCategory": "cond-mat.stat-mech",
+          "publishedAt": "2026-12-21T07:01:32.000Z"
         },
         {
           "platform": "arxiv",
-          "title": "Extreme Cusp Lensing Anomalies as Probes of Dense Dark Matter Subhalos",
-          "url": "https://arxiv.org/abs/2612.36317",
+          "title": "Structured light writes real-space Chern textures in topological insulator films",
+          "url": "https://arxiv.org/abs/2612.30524",
           "score": 200,
-          "authors": "Shucheng Xiang, Daneng Yang, Siyuan Hou et al.",
-          "arxivCategory": "astro-ph.CO",
-          "publishedAt": "2026-12-22T05:28:35.000Z"
+          "authors": "Mohammad Shafiei, Milorad V. Milošević",
+          "arxivCategory": "cond-mat.mes-hall",
+          "publishedAt": "2026-12-18T11:13:09.000Z"
         },
         {
           "platform": "arxiv",
-          "title": "Paleo-detector sensitivities to electromagnetic form factors of dark matter",
-          "url": "https://arxiv.org/abs/2612.36083",
+          "title": "Disordered Dirac-Weyl Fermions",
+          "url": "https://arxiv.org/abs/2612.27341",
           "score": 200,
-          "authors": "Kento Asai, Shohei Okawa, Riasat Sheikh",
-          "arxivCategory": "hep-ph",
-          "publishedAt": "2026-12-22T01:14:11.000Z"
+          "authors": "Piet W. Brouwer, Matthew S. Foster, J. H. Pixley et al.",
+          "arxivCategory": "cond-mat.mes-hall",
+          "publishedAt": "2026-12-16T19:00:01.000Z"
         },
         {
           "platform": "arxiv",
-          "title": "Galactic constraints on dark matter forces",
-          "url": "https://arxiv.org/abs/2612.35891",
+          "title": "Interplay of proximity-induced superconductivity and heating in multi-terminal topological insulator-superconductor hybrids",
+          "url": "https://arxiv.org/abs/2612.27094",
           "score": 200,
-          "authors": "P. B. Barbosa, E. Boero, S. Landau et al.",
-          "arxivCategory": "hep-ph",
-          "publishedAt": "2026-12-21T21:42:19.000Z"
+          "authors": "Benedikt Frohn, Rubén Seoane Souto, Mingchi Xu et al.",
+          "arxivCategory": "cond-mat.mes-hall",
+          "publishedAt": "2026-12-16T18:08:25.000Z"
         }
       ],
       "relatedConceptSlugs": [
-        "gravity-observation-and-dark-energy-detection-explorer",
-        "direct-probe-of-dark-energy-interactions"
+        "extreme-metamaterial-solar-sails"
       ],
-      "resonance": 65,
+      "resonance": 50,
       "quadrant": "real-deal",
       "resonanceSignals": {
-        "conceptDepth": 0.7737056144690831,
+        "conceptDepth": 0.6131471927654584,
         "editorial": 1,
         "connections": 0.3333333333333333,
         "convergence": 0.15,
-        "deepTopic": 1,
+        "deepTopic": 0,
         "pantheon": 0.92,
         "graveyard": 0
       }
@@ -1062,10 +929,10 @@
     {
       "slug": "cosmology",
       "label": "Cosmology",
-      "score": 5800,
-      "delta": 0,
+      "score": 6200,
+      "delta": 7,
       "direction": "steady",
-      "mentions": 29,
+      "mentions": 31,
       "sources": [
         {
           "platform": "arxiv",
@@ -1192,6 +1059,139 @@
       }
     },
     {
+      "slug": "dark-matter",
+      "label": "Dark Matter & Dark Energy",
+      "score": 6004,
+      "delta": 0,
+      "direction": "steady",
+      "mentions": 32,
+      "sources": [
+        {
+          "platform": "arxiv",
+          "title": "Supermassive Black Hole--Fuzzy Dark Matter Soliton Binary System",
+          "url": "https://arxiv.org/abs/2612.39677",
+          "score": 200,
+          "authors": "Ke Wang",
+          "arxivCategory": "astro-ph.CO",
+          "publishedAt": "2026-12-23T18:26:52.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Dwarf Galaxy Reticulum II's MeerKAT L-Band Observation II: Constraining Axion-Like Particle Dark Matter",
+          "url": "https://arxiv.org/abs/2612.39170",
+          "score": 200,
+          "authors": "Phillip Badenhorst, Wen-Qing Guo, Yin-Zhe Ma et al.",
+          "arxivCategory": "astro-ph.CO",
+          "publishedAt": "2026-12-23T14:15:16.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Light-cone effects on the non-Gaussian HI 21-cm signal during Cosmic Dawn",
+          "url": "https://arxiv.org/abs/2612.39093",
+          "score": 200,
+          "authors": "Iffat Nasreen, Kanan K. Datta, Raghunath Ghara et al.",
+          "arxivCategory": "astro-ph.CO",
+          "publishedAt": "2026-12-23T13:33:12.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Pseudo-Goldstone Dark Matter from an O(N) multiplet",
+          "url": "https://arxiv.org/abs/2612.39021",
+          "score": 200,
+          "authors": "Sarah Farzand, Matti Heikinheimo, Kimmo Tuominen",
+          "arxivCategory": "hep-ph",
+          "publishedAt": "2026-12-23T12:45:47.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Dark Matter Thermodynamics Decides Whether Accretion Collapses Stable Neutron Stars",
+          "url": "https://arxiv.org/abs/2612.38945",
+          "score": 200,
+          "authors": "Asim kumar Saha, Ritam Mallick",
+          "arxivCategory": "astro-ph.HE",
+          "publishedAt": "2026-12-23T12:03:57.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Radial stability and nonlinear dynamics of two-fluid neutron stars across multiple turning points",
+          "url": "https://arxiv.org/abs/2612.38932",
+          "score": 200,
+          "authors": "Asim Kumar Saha, Ritabrata Das, Ritam Mallick",
+          "arxivCategory": "astro-ph.HE",
+          "publishedAt": "2026-12-23T11:57:41.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Probing up-flavoured portal dark QCD at the energy and intensity frontiers",
+          "url": "https://arxiv.org/abs/2612.38573",
+          "score": 200,
+          "authors": "Chih-Ting Lu, Hanxin Shen",
+          "arxivCategory": "hep-ph",
+          "publishedAt": "2026-12-23T08:31:10.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Pulsating stars as detectors of meV dark photon dark matter",
+          "url": "https://arxiv.org/abs/2612.37808",
+          "score": 200,
+          "authors": "Jae Hyeok Chang, Kylar Greene, Taegyu Kang et al.",
+          "arxivCategory": "hep-ph",
+          "publishedAt": "2026-12-22T19:02:07.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Gamma rays from dark matter annihilation in the triaxial halo of the Milky Way",
+          "url": "https://arxiv.org/abs/2612.37796",
+          "score": 200,
+          "authors": "Margherita Scuderi, Silvia Manconi, Marco Cirelli",
+          "arxivCategory": "astro-ph.HE",
+          "publishedAt": "2026-12-22T19:00:07.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Local Line Dance: Tracing the Local Group motion with the Hubble Flow",
+          "url": "https://arxiv.org/abs/2612.37785",
+          "score": 200,
+          "authors": "Jenny Wagner, Igor D. Karachentsev, Alisa A. Popova et al.",
+          "arxivCategory": "astro-ph.GA",
+          "publishedAt": "2026-12-22T19:00:02.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "A universal Boltzmann solver for the early Universe",
+          "url": "https://arxiv.org/abs/2612.37781",
+          "score": 200,
+          "authors": "Jack D. Shergold, Jonas Spinner",
+          "arxivCategory": "hep-ph",
+          "publishedAt": "2026-12-22T19:00:01.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Rise of the Lepto-axion: Dark Matter and Baryogenesis with Lepton Flavor Instantons, Monopoles and Sphalerons",
+          "url": "https://arxiv.org/abs/2612.37779",
+          "score": 200,
+          "authors": "Maximilian Berbig, Seth Koren",
+          "arxivCategory": "hep-ph",
+          "publishedAt": "2026-12-22T19:00:01.000Z"
+        }
+      ],
+      "relatedConceptSlugs": [
+        "gravity-observation-and-dark-energy-detection-explorer",
+        "direct-probe-of-dark-energy-interactions"
+      ],
+      "resonance": 65,
+      "quadrant": "real-deal",
+      "resonanceSignals": {
+        "conceptDepth": 0.7737056144690831,
+        "editorial": 1,
+        "connections": 0.3333333333333333,
+        "convergence": 0.15,
+        "deepTopic": 1,
+        "pantheon": 0.92,
+        "graveyard": 0
+      }
+    },
+    {
       "slug": "quantum-comms",
       "label": "Quantum Communication",
       "score": 3000,
@@ -1207,6 +1207,15 @@
           "authors": "Jacob Johannsson, Reem Mandil, Taleen Abraham et al.",
           "arxivCategory": "quant-ph",
           "publishedAt": "2026-12-22T15:47:19.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Statistical intrusion detection in quantum key distribution through calibrated tests of channel integrity",
+          "url": "https://arxiv.org/abs/2612.37764",
+          "score": 200,
+          "authors": "Jose Luis Rosales",
+          "arxivCategory": "quant-ph",
+          "publishedAt": "2026-12-22T15:34:40.000Z"
         },
         {
           "platform": "arxiv",
@@ -1297,15 +1306,6 @@
           "authors": "Yu-Chao Hsu, Kai-Ming Wu, Jiun-Cheng Jiang et al.",
           "arxivCategory": "quant-ph",
           "publishedAt": "2026-12-18T07:11:44.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Robust Quantum Communication with Energy-Time Entanglement",
-          "url": "https://arxiv.org/abs/2612.29768",
-          "score": 200,
-          "authors": "Markus Leipe, Manasa Vannadil Surendran, Nicolas Tangarife Villamizar et al.",
-          "arxivCategory": "quant-ph",
-          "publishedAt": "2026-12-17T23:05:36.000Z"
         }
       ],
       "relatedConceptSlugs": [
@@ -1320,139 +1320,6 @@
         "convergence": 0.025,
         "deepTopic": 1,
         "pantheon": 0.92,
-        "graveyard": 0
-      }
-    },
-    {
-      "slug": "exoplanets",
-      "label": "Exoplanets",
-      "score": 2800,
-      "delta": -18,
-      "direction": "down",
-      "mentions": 14,
-      "sources": [
-        {
-          "platform": "arxiv",
-          "title": "An End-to-End Framework for Architecture Trades for the LIFE Space Mission",
-          "url": "https://arxiv.org/abs/2612.25120",
-          "score": 200,
-          "authors": "Philipp A. Huber, Felix A. Dannert, Romain Laugier et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-15T18:53:04.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Gaia Data Release 4: New transiting planet candidates and Gaia's view of known exoplanets",
-          "url": "https://arxiv.org/abs/2612.03385",
-          "score": 200,
-          "authors": "Avraham Binnenfeld, Shay Zucker, Tsevi Mazeh et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-02T08:21:51.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Orbit Recovery and Demographics from a Simulated Exo-Earth Survey with the Habitable Worlds Observatory",
-          "url": "https://arxiv.org/abs/2612.29930",
-          "score": 200,
-          "authors": "Asif Abbas, Eric L Nielsen, Bruce Macintosh et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-18T02:56:27.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Infrared atmospheric heating hampers the habitability of M star planets",
-          "url": "https://arxiv.org/abs/2612.28683",
-          "score": 200,
-          "authors": "Ryan Boukrouche, Rodrigo Caballero, Neil T. Lewis",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-17T13:39:37.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Forecasting the total and habitable zone exoplanet yield for the PLATO mission",
-          "url": "https://arxiv.org/abs/2612.25319",
-          "score": 200,
-          "authors": "M. G. Albanese, R. M. Ienco, G. Covone et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-15T19:00:08.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "A Representative Transiting Exoplanet Census of the Milky Way Disk with the Vera C. Rubin Observatory: A Staged Post-LSST Survey for Rubin2036 and Astro2030",
-          "url": "https://arxiv.org/abs/2612.23327",
-          "score": 200,
-          "authors": "Suber Corley, Claudio Cáceres, Bolivia Cuevas-Otahola et al.",
-          "arxivCategory": "astro-ph.IM",
-          "publishedAt": "2026-12-14T21:08:46.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Dynamical Stability and Habitability in the GJ 3293 System",
-          "url": "https://arxiv.org/abs/2612.23232",
-          "score": 200,
-          "authors": "Skylar D'Angiolillo, Stephen R. Kane",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-14T19:36:12.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Reducing Anomalous Wavelength-Dependent Drifts in Broad Bandwidth Fabry-Pérot Astro-Etalons",
-          "url": "https://arxiv.org/abs/2612.20251",
-          "score": 200,
-          "authors": "Addison Getz, Molly Kate Kreider, Scott A. Diddams",
-          "arxivCategory": "astro-ph.IM",
-          "publishedAt": "2026-12-12T21:28:41.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Exploring the precision limits of activity tracer measurements in spectra from the Habitable Zone Planet Finder",
-          "url": "https://arxiv.org/abs/2612.17626",
-          "score": 200,
-          "authors": "Roan Arendtsz, Ryan C. Terrien, Claire J. Rogers et al.",
-          "arxivCategory": "astro-ph.IM",
-          "publishedAt": "2026-12-10T20:15:31.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "The impact of stellar metallicity on the habitable zone",
-          "url": "https://arxiv.org/abs/2612.02692",
-          "score": 200,
-          "authors": "Stefano Ciabattini, Lorenzo Pino, Stefania Salvadori et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-01T20:03:27.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Planetary Habitable Zones around Magnetized White Dwarfs",
-          "url": "https://arxiv.org/abs/2611.33711",
-          "score": 200,
-          "authors": "Xueyuan Wang, Cong Yu, Bo Ma et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-11-25T03:25:23.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Atmospheric Characterization of TRAPPIST-1 h and its Active Host Star with JWST/NIRSpec-PRISM",
-          "url": "https://arxiv.org/abs/2612.29605",
-          "score": 200,
-          "authors": "Sarah Peacock, Zafar Rustamkulov, Sarah E. Moran et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-17T20:01:49.000Z"
-        }
-      ],
-      "relatedConceptSlugs": [
-        "fluidic-telescope",
-        "orbiting-rainbows"
-      ],
-      "resonance": 51,
-      "quadrant": "real-deal",
-      "resonanceSignals": {
-        "conceptDepth": 0.5113915944693856,
-        "editorial": 1,
-        "connections": 0.3333333333333333,
-        "convergence": 0.15,
-        "deepTopic": 0.8,
-        "pantheon": 0.12,
         "graveyard": 0
       }
     },
@@ -1591,27 +1458,160 @@
       }
     },
     {
+      "slug": "exoplanets",
+      "label": "Exoplanets",
+      "score": 2600,
+      "delta": -24,
+      "direction": "down",
+      "mentions": 13,
+      "sources": [
+        {
+          "platform": "arxiv",
+          "title": "An End-to-End Framework for Architecture Trades for the LIFE Space Mission",
+          "url": "https://arxiv.org/abs/2612.25120",
+          "score": 200,
+          "authors": "Philipp A. Huber, Felix A. Dannert, Romain Laugier et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-12-15T18:53:04.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Gaia Data Release 4: New transiting planet candidates and Gaia's view of known exoplanets",
+          "url": "https://arxiv.org/abs/2612.03385",
+          "score": 200,
+          "authors": "Avraham Binnenfeld, Shay Zucker, Tsevi Mazeh et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-12-02T08:21:51.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Orbit Recovery and Demographics from a Simulated Exo-Earth Survey with the Habitable Worlds Observatory",
+          "url": "https://arxiv.org/abs/2612.29930",
+          "score": 200,
+          "authors": "Asif Abbas, Eric L Nielsen, Bruce Macintosh et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-12-18T02:56:27.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Infrared atmospheric heating hampers the habitability of M star planets",
+          "url": "https://arxiv.org/abs/2612.28683",
+          "score": 200,
+          "authors": "Ryan Boukrouche, Rodrigo Caballero, Neil T. Lewis",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-12-17T13:39:37.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Forecasting the total and habitable zone exoplanet yield for the PLATO mission",
+          "url": "https://arxiv.org/abs/2612.25319",
+          "score": 200,
+          "authors": "M. G. Albanese, R. M. Ienco, G. Covone et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-12-15T19:00:08.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "A Representative Transiting Exoplanet Census of the Milky Way Disk with the Vera C. Rubin Observatory: A Staged Post-LSST Survey for Rubin2036 and Astro2030",
+          "url": "https://arxiv.org/abs/2612.23327",
+          "score": 200,
+          "authors": "Suber Corley, Claudio Cáceres, Bolivia Cuevas-Otahola et al.",
+          "arxivCategory": "astro-ph.IM",
+          "publishedAt": "2026-12-14T21:08:46.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Dynamical Stability and Habitability in the GJ 3293 System",
+          "url": "https://arxiv.org/abs/2612.23232",
+          "score": 200,
+          "authors": "Skylar D'Angiolillo, Stephen R. Kane",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-12-14T19:36:12.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Reducing Anomalous Wavelength-Dependent Drifts in Broad Bandwidth Fabry-Pérot Astro-Etalons",
+          "url": "https://arxiv.org/abs/2612.20251",
+          "score": 200,
+          "authors": "Addison Getz, Molly Kate Kreider, Scott A. Diddams",
+          "arxivCategory": "astro-ph.IM",
+          "publishedAt": "2026-12-12T21:28:41.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Exploring the precision limits of activity tracer measurements in spectra from the Habitable Zone Planet Finder",
+          "url": "https://arxiv.org/abs/2612.17626",
+          "score": 200,
+          "authors": "Roan Arendtsz, Ryan C. Terrien, Claire J. Rogers et al.",
+          "arxivCategory": "astro-ph.IM",
+          "publishedAt": "2026-12-10T20:15:31.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "The impact of stellar metallicity on the habitable zone",
+          "url": "https://arxiv.org/abs/2612.02692",
+          "score": 200,
+          "authors": "Stefano Ciabattini, Lorenzo Pino, Stefania Salvadori et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-12-01T20:03:27.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Planetary Habitable Zones around Magnetized White Dwarfs",
+          "url": "https://arxiv.org/abs/2611.33711",
+          "score": 200,
+          "authors": "Xueyuan Wang, Cong Yu, Bo Ma et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-11-25T03:25:23.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Atmospheric Characterization of TRAPPIST-1 h and its Active Host Star with JWST/NIRSpec-PRISM",
+          "url": "https://arxiv.org/abs/2612.29605",
+          "score": 200,
+          "authors": "Sarah Peacock, Zafar Rustamkulov, Sarah E. Moran et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-12-17T20:01:49.000Z"
+        }
+      ],
+      "relatedConceptSlugs": [
+        "fluidic-telescope",
+        "orbiting-rainbows"
+      ],
+      "resonance": 51,
+      "quadrant": "real-deal",
+      "resonanceSignals": {
+        "conceptDepth": 0.5113915944693856,
+        "editorial": 1,
+        "connections": 0.3333333333333333,
+        "convergence": 0.15,
+        "deepTopic": 0.8,
+        "pantheon": 0.12,
+        "graveyard": 0
+      }
+    },
+    {
       "slug": "starship",
       "label": "Starship & SpaceX",
-      "score": 2494,
-      "delta": 71,
-      "direction": "up",
-      "mentions": 29,
+      "score": 2571,
+      "delta": 11,
+      "direction": "steady",
+      "mentions": 31,
       "sources": [
         {
           "platform": "hackernews",
           "title": "Starship Caught",
           "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-          "score": 1666,
+          "score": 1688,
           "author": "iamronaldo",
-          "commentCount": 986,
+          "commentCount": 1039,
           "publishedAt": "2026-12-22T19:46:26.000Z"
         },
         {
           "platform": "hackernews",
           "title": "Starship Flight 16",
           "url": "https://www.spacex.com/launches/starship-flight-16",
-          "score": 276,
+          "score": 277,
           "author": "runningmike",
           "commentCount": 156,
           "publishedAt": "2026-12-21T21:10:34.000Z"
@@ -1629,9 +1629,9 @@
           "platform": "hackernews",
           "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
           "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
-          "score": 187,
+          "score": 188,
           "author": "antimora",
-          "commentCount": 136,
+          "commentCount": 138,
           "publishedAt": "2026-12-21T19:10:16.000Z"
         },
         {
@@ -1647,10 +1647,37 @@
           "platform": "hackernews",
           "title": "SpaceX Acknowledges Throttling Ukraine Drone Forces",
           "url": "https://www.wsj.com/world/spacex-acknowledges-throttling-ukraine-drone-forces-1816b5be",
-          "score": 16,
+          "score": 23,
           "author": "clcaev",
-          "commentCount": 1,
+          "commentCount": 2,
           "publishedAt": "2026-12-23T19:28:36.000Z"
+        },
+        {
+          "platform": "hackernews",
+          "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+          "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
+          "score": 19,
+          "author": "uxhacker",
+          "commentCount": 2,
+          "publishedAt": "2026-12-23T19:44:54.000Z"
+        },
+        {
+          "platform": "hackernews",
+          "title": "Musks SpaceX: Ukraine Starlink use Restricted over attack drones against Russia",
+          "url": "https://www.cnn.com/2026/12/23/politics/spacex-says-restricted-ukraine-starlink-drones-russia",
+          "score": 18,
+          "author": "jacquesm",
+          "commentCount": 1,
+          "publishedAt": "2026-12-23T21:21:03.000Z"
+        },
+        {
+          "platform": "hackernews",
+          "title": "SpaceX employee dies by suicide after 80-hour work weeks: lawsuit",
+          "url": "https://nypost.com/2026/12/23/us-news/spacex-employee-dies-by-suicide-after-80-hour-work-weeks-forced-him-to-miss-doctors-appointments-lawsuit/",
+          "score": 15,
+          "author": "SilverElfin",
+          "commentCount": 3,
+          "publishedAt": "2026-12-24T04:07:44.000Z"
         },
         {
           "platform": "youtube",
@@ -1677,33 +1704,6 @@
           "author": "dataflow",
           "commentCount": 0,
           "publishedAt": "2026-12-23T05:40:16.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "SpaceX catches Starship spacecraft safely at launch tower",
-          "url": "https://www.cnn.com/2026/12/21/science/live-news/spacex-starship-flight-16-double-catch-attempt",
-          "score": 10,
-          "author": "AureliusMA",
-          "commentCount": 4,
-          "publishedAt": "2026-12-22T19:49:23.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "New Bill Will Hold SpaceX Accountable for Throttling Ukraine's Defenses",
-          "url": "https://liccardo.house.gov/media/press-releases/new-bill-will-hold-government-contractors-accountable-throttling-ukraines",
-          "score": 10,
-          "author": "pbreit",
-          "commentCount": 8,
-          "publishedAt": "2026-12-18T22:35:38.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "Musks SpaceX: Ukraine Starlink use Restricted over attack drones against Russia",
-          "url": "https://www.cnn.com/2026/12/23/politics/spacex-says-restricted-ukraine-starlink-drones-russia",
-          "score": 10,
-          "author": "jacquesm",
-          "commentCount": 0,
-          "publishedAt": "2026-12-23T21:21:03.000Z"
         }
       ],
       "relatedConceptSlugs": [
@@ -1826,7 +1826,7 @@
         "venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology"
       ],
       "resonance": 53,
-      "quadrant": "real-deal",
+      "quadrant": "sleeping-giant",
       "resonanceSignals": {
         "conceptDepth": 0.5113915944693856,
         "editorial": 1,
@@ -1840,10 +1840,10 @@
     {
       "slug": "artemis",
       "label": "Artemis & Lunar Return",
-      "score": 1800,
-      "delta": 0,
+      "score": 1600,
+      "delta": -11,
       "direction": "steady",
-      "mentions": 9,
+      "mentions": 8,
       "sources": [
         {
           "platform": "arxiv",
@@ -1862,15 +1862,6 @@
           "authors": "Paramita Dasgupta",
           "arxivCategory": "astro-ph.IM",
           "publishedAt": "2026-11-28T11:42:47.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "A dedicated survey of fast-rotating near-Earth asteroids with the Two-meter Twin Telescope. II. Tumblers",
-          "url": "https://arxiv.org/abs/2611.31871",
-          "score": 200,
-          "authors": "M. R. Alarcon, D. J. Scheeres, J. Licandro et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-11-24T03:22:16.000Z"
         },
         {
           "platform": "arxiv",
@@ -2013,82 +2004,12 @@
       }
     },
     {
-      "slug": "asteroid-mining",
-      "label": "Asteroid Mining",
-      "score": 1000,
-      "delta": -29,
-      "direction": "down",
-      "mentions": 5,
-      "sources": [
-        {
-          "platform": "arxiv",
-          "title": "Astrometric Analysis of Observations of Near-Earth Asteroid 2025~FA22 During its Earth Close Approach",
-          "url": "https://arxiv.org/abs/2612.23675",
-          "score": 200,
-          "authors": "Nadiia Maigurova, Anton Pomazan, I. Kulyk et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-15T03:57:29.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Euclid: Asteroid and comet detections from the Euclid Ecliptic Survey",
-          "url": "https://arxiv.org/abs/2612.13845",
-          "score": 200,
-          "authors": "M. Pöntinen, M. Granvik, A. A. Nucita et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-08T19:00:17.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "High-phase-angle observations of (3200) Phaethon confirm latitudinal variation in the degree of linear polarisation",
-          "url": "https://arxiv.org/abs/2612.07509",
-          "score": 200,
-          "authors": "Meri Kolehmainen, Zuri Gray, Mikael Granvik et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-04T13:57:37.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "A dedicated survey of fast-rotating near-Earth asteroids with the Two-meter Twin Telescope. II. Tumblers",
-          "url": "https://arxiv.org/abs/2611.31871",
-          "score": 200,
-          "authors": "M. R. Alarcon, D. J. Scheeres, J. Licandro et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-11-24T03:22:16.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "On the Trail of Near-Earth Objects in Rubin Early Data Preview 2 and Beyond",
-          "url": "https://arxiv.org/abs/2612.15651",
-          "score": 200,
-          "authors": "Ian Chow, Colin Orion Chandler, Ari Callahan et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-09T19:00:02.000Z"
-        }
-      ],
-      "relatedConceptSlugs": [
-        "project-rama",
-        "gravity-poppers"
-      ],
-      "resonance": 43,
-      "quadrant": "dead-zone",
-      "resonanceSignals": {
-        "conceptDepth": 0.6131471927654584,
-        "editorial": 1,
-        "connections": 0,
-        "convergence": 0.3,
-        "deepTopic": 0,
-        "pantheon": 0.08,
-        "graveyard": 0
-      }
-    },
-    {
       "slug": "starlink",
       "label": "Starlink & Satellite Internet",
-      "score": 852,
-      "delta": 3,
+      "score": 865,
+      "delta": 5,
       "direction": "steady",
-      "mentions": 10,
+      "mentions": 9,
       "sources": [
         {
           "platform": "arxiv",
@@ -2130,9 +2051,9 @@
           "platform": "hackernews",
           "title": "Starshield and Starlink in Ukraine",
           "url": "https://www.spacex.com/updates",
-          "score": 31,
+          "score": 48,
           "author": "defly",
-          "commentCount": 9,
+          "commentCount": 11,
           "publishedAt": "2026-12-23T20:11:41.000Z"
         },
         {
@@ -2143,15 +2064,6 @@
           "author": "toomuchtodo",
           "commentCount": 1,
           "publishedAt": "2026-12-20T21:45:50.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "EU's Starlink rival will offer alternative to Starshield, Eutelsat CEO says",
-          "url": "https://www.reuters.com/business/media-telecom/eus-starlink-rival-offer-alternative-starshield-eutelsat-ceo-says-2026-12-16/",
-          "score": 4,
-          "author": "doener",
-          "commentCount": 0,
-          "publishedAt": "2026-12-17T09:34:15.000Z"
         },
         {
           "platform": "hackernews",
@@ -2207,10 +2119,10 @@
     {
       "slug": "mars",
       "label": "Mars Exploration",
-      "score": 801,
+      "score": 805,
       "delta": 0,
       "direction": "steady",
-      "mentions": 5,
+      "mentions": 6,
       "sources": [
         {
           "platform": "arxiv",
@@ -2250,6 +2162,15 @@
         },
         {
           "platform": "hackernews",
+          "title": "NASA's Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+          "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+          "score": 4,
+          "author": "myth_drannon",
+          "commentCount": 0,
+          "publishedAt": "2026-12-24T01:12:41.000Z"
+        },
+        {
+          "platform": "hackernews",
           "title": "Axiom Space partners with Mars Rover OS Provider for the next-gen spacesuit",
           "url": "https://www.windriver.com/resource/building-the-software-foundation-for-the-next-lunar-spacesuit",
           "score": 1,
@@ -2272,6 +2193,67 @@
         "connections": 0,
         "convergence": 0.075,
         "deepTopic": 0.8,
+        "pantheon": 0.08,
+        "graveyard": 0
+      }
+    },
+    {
+      "slug": "asteroid-mining",
+      "label": "Asteroid Mining",
+      "score": 800,
+      "delta": -33,
+      "direction": "down",
+      "mentions": 4,
+      "sources": [
+        {
+          "platform": "arxiv",
+          "title": "Astrometric Analysis of Observations of Near-Earth Asteroid 2025~FA22 During its Earth Close Approach",
+          "url": "https://arxiv.org/abs/2612.23675",
+          "score": 200,
+          "authors": "Nadiia Maigurova, Anton Pomazan, I. Kulyk et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-12-15T03:57:29.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Euclid: Asteroid and comet detections from the Euclid Ecliptic Survey",
+          "url": "https://arxiv.org/abs/2612.13845",
+          "score": 200,
+          "authors": "M. Pöntinen, M. Granvik, A. A. Nucita et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-12-08T19:00:17.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "High-phase-angle observations of (3200) Phaethon confirm latitudinal variation in the degree of linear polarisation",
+          "url": "https://arxiv.org/abs/2612.07509",
+          "score": 200,
+          "authors": "Meri Kolehmainen, Zuri Gray, Mikael Granvik et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-12-04T13:57:37.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "On the Trail of Near-Earth Objects in Rubin Early Data Preview 2 and Beyond",
+          "url": "https://arxiv.org/abs/2612.15651",
+          "score": 200,
+          "authors": "Ian Chow, Colin Orion Chandler, Ari Callahan et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-12-09T19:00:02.000Z"
+        }
+      ],
+      "relatedConceptSlugs": [
+        "project-rama",
+        "gravity-poppers"
+      ],
+      "resonance": 43,
+      "quadrant": "dead-zone",
+      "resonanceSignals": {
+        "conceptDepth": 0.6131471927654584,
+        "editorial": 1,
+        "connections": 0,
+        "convergence": 0.3,
+        "deepTopic": 0,
         "pantheon": 0.08,
         "graveyard": 0
       }
@@ -2463,41 +2445,6 @@
       }
     },
     {
-      "slug": "electric-propulsion",
-      "label": "Electric Propulsion",
-      "score": 200,
-      "delta": 0,
-      "direction": "steady",
-      "mentions": 1,
-      "sources": [
-        {
-          "platform": "arxiv",
-          "title": "Annular-curvature effects on high-frequency azimuthal fluctuations in 3D PIC simulations of Hall-thruster plasmas",
-          "url": "https://arxiv.org/abs/2611.32385",
-          "score": 200,
-          "authors": "Yingjie Chen, Yinjian Zhao",
-          "arxivCategory": "physics.plasm-ph",
-          "publishedAt": "2026-11-24T10:49:56.000Z"
-        }
-      ],
-      "relatedConceptSlugs": [
-        "electric-sail-propulsion",
-        "e-glider",
-        "nasa-innovative-advanced-concepts-niac-heliopause-electrostatic-rapid-transit-sy"
-      ],
-      "resonance": 50,
-      "quadrant": "sleeping-giant",
-      "resonanceSignals": {
-        "conceptDepth": 0.6131471927654584,
-        "editorial": 0.4,
-        "connections": 0,
-        "convergence": 0.575,
-        "deepTopic": 1,
-        "pantheon": 0.92,
-        "graveyard": 0
-      }
-    },
-    {
       "slug": "space-solar-power",
       "label": "Space Solar Power",
       "score": 200,
@@ -2611,6 +2558,31 @@
         "connections": 0,
         "convergence": 0.125,
         "deepTopic": 0.8,
+        "pantheon": 0.92,
+        "graveyard": 0
+      }
+    },
+    {
+      "slug": "electric-propulsion",
+      "label": "Electric Propulsion",
+      "score": 0,
+      "delta": 0,
+      "direction": "steady",
+      "mentions": 0,
+      "sources": [],
+      "relatedConceptSlugs": [
+        "electric-sail-propulsion",
+        "e-glider",
+        "nasa-innovative-advanced-concepts-niac-heliopause-electrostatic-rapid-transit-sy"
+      ],
+      "resonance": 50,
+      "quadrant": "sleeping-giant",
+      "resonanceSignals": {
+        "conceptDepth": 0.6131471927654584,
+        "editorial": 0.4,
+        "connections": 0,
+        "convergence": 0.575,
+        "deepTopic": 1,
         "pantheon": 0.92,
         "graveyard": 0
       }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T12:57:55.539Z",
+  "generatedAt": "2026-12-23T22:42:12.021Z",
   "topics": [
     {
       "slug": "nanotechnology",
@@ -402,7 +402,7 @@
     {
       "slug": "quantum-computing",
       "label": "Quantum Computing",
-      "score": 7422,
+      "score": 7425,
       "delta": 3,
       "direction": "steady",
       "mentions": 46,
@@ -534,10 +534,10 @@
     {
       "slug": "space-telescopes",
       "label": "Space Telescopes",
-      "score": 7200,
-      "delta": 6,
+      "score": 7000,
+      "delta": 3,
       "direction": "steady",
-      "mentions": 36,
+      "mentions": 35,
       "sources": [
         {
           "platform": "arxiv",
@@ -667,10 +667,10 @@
     {
       "slug": "condensed-matter",
       "label": "Condensed Matter",
-      "score": 6623,
-      "delta": -6,
+      "score": 6423,
+      "delta": -9,
       "direction": "steady",
-      "mentions": 37,
+      "mentions": 36,
       "sources": [
         {
           "platform": "arxiv",
@@ -1192,139 +1192,6 @@
       }
     },
     {
-      "slug": "exoplanets",
-      "label": "Exoplanets",
-      "score": 3400,
-      "delta": -6,
-      "direction": "steady",
-      "mentions": 17,
-      "sources": [
-        {
-          "platform": "arxiv",
-          "title": "An End-to-End Framework for Architecture Trades for the LIFE Space Mission",
-          "url": "https://arxiv.org/abs/2612.25120",
-          "score": 200,
-          "authors": "Philipp A. Huber, Felix A. Dannert, Romain Laugier et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-15T18:53:04.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Gaia Data Release 4: New transiting planet candidates and Gaia's view of known exoplanets",
-          "url": "https://arxiv.org/abs/2612.03385",
-          "score": 200,
-          "authors": "Avraham Binnenfeld, Shay Zucker, Tsevi Mazeh et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-02T08:21:51.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Orbit Recovery and Demographics from a Simulated Exo-Earth Survey with the Habitable Worlds Observatory",
-          "url": "https://arxiv.org/abs/2612.29930",
-          "score": 200,
-          "authors": "Asif Abbas, Eric L Nielsen, Bruce Macintosh et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-18T02:56:27.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Infrared atmospheric heating hampers the habitability of M star planets",
-          "url": "https://arxiv.org/abs/2612.28683",
-          "score": 200,
-          "authors": "Ryan Boukrouche, Rodrigo Caballero, Neil T. Lewis",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-17T13:39:37.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Forecasting the total and habitable zone exoplanet yield for the PLATO mission",
-          "url": "https://arxiv.org/abs/2612.25319",
-          "score": 200,
-          "authors": "M. G. Albanese, R. M. Ienco, G. Covone et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-15T19:00:08.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "A Representative Transiting Exoplanet Census of the Milky Way Disk with the Vera C. Rubin Observatory: A Staged Post-LSST Survey for Rubin2036 and Astro2030",
-          "url": "https://arxiv.org/abs/2612.23327",
-          "score": 200,
-          "authors": "Suber Corley, Claudio Cáceres, Bolivia Cuevas-Otahola et al.",
-          "arxivCategory": "astro-ph.IM",
-          "publishedAt": "2026-12-14T21:08:46.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Dynamical Stability and Habitability in the GJ 3293 System",
-          "url": "https://arxiv.org/abs/2612.23232",
-          "score": 200,
-          "authors": "Skylar D'Angiolillo, Stephen R. Kane",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-14T19:36:12.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Reducing Anomalous Wavelength-Dependent Drifts in Broad Bandwidth Fabry-Pérot Astro-Etalons",
-          "url": "https://arxiv.org/abs/2612.20251",
-          "score": 200,
-          "authors": "Addison Getz, Molly Kate Kreider, Scott A. Diddams",
-          "arxivCategory": "astro-ph.IM",
-          "publishedAt": "2026-12-12T21:28:41.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Exploring the precision limits of activity tracer measurements in spectra from the Habitable Zone Planet Finder",
-          "url": "https://arxiv.org/abs/2612.17626",
-          "score": 200,
-          "authors": "Roan Arendtsz, Ryan C. Terrien, Claire J. Rogers et al.",
-          "arxivCategory": "astro-ph.IM",
-          "publishedAt": "2026-12-10T20:15:31.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "The impact of stellar metallicity on the habitable zone",
-          "url": "https://arxiv.org/abs/2612.02692",
-          "score": 200,
-          "authors": "Stefano Ciabattini, Lorenzo Pino, Stefania Salvadori et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-01T20:03:27.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Planetary Habitable Zones around Magnetized White Dwarfs",
-          "url": "https://arxiv.org/abs/2611.33711",
-          "score": 200,
-          "authors": "Xueyuan Wang, Cong Yu, Bo Ma et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-11-25T03:25:23.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "A New Population of Jovian Exoplanets Suitable For Direct Imaging with the Habitable Worlds Observatory, the Roman Coronagraph, and ELTs Identified from HARPS Radial-Velocity Data and Hipparcos-Gaia Astrometry",
-          "url": "https://arxiv.org/abs/2611.31419",
-          "score": 200,
-          "authors": "Jie Li, Thayne Currie, Yiting Li et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-11-23T19:09:39.000Z"
-        }
-      ],
-      "relatedConceptSlugs": [
-        "fluidic-telescope",
-        "orbiting-rainbows"
-      ],
-      "resonance": 51,
-      "quadrant": "real-deal",
-      "resonanceSignals": {
-        "conceptDepth": 0.5113915944693856,
-        "editorial": 1,
-        "connections": 0.3333333333333333,
-        "convergence": 0.15,
-        "deepTopic": 0.8,
-        "pantheon": 0.12,
-        "graveyard": 0
-      }
-    },
-    {
       "slug": "quantum-comms",
       "label": "Quantum Communication",
       "score": 3000,
@@ -1453,6 +1320,139 @@
         "convergence": 0.025,
         "deepTopic": 1,
         "pantheon": 0.92,
+        "graveyard": 0
+      }
+    },
+    {
+      "slug": "exoplanets",
+      "label": "Exoplanets",
+      "score": 2800,
+      "delta": -18,
+      "direction": "down",
+      "mentions": 14,
+      "sources": [
+        {
+          "platform": "arxiv",
+          "title": "An End-to-End Framework for Architecture Trades for the LIFE Space Mission",
+          "url": "https://arxiv.org/abs/2612.25120",
+          "score": 200,
+          "authors": "Philipp A. Huber, Felix A. Dannert, Romain Laugier et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-12-15T18:53:04.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Gaia Data Release 4: New transiting planet candidates and Gaia's view of known exoplanets",
+          "url": "https://arxiv.org/abs/2612.03385",
+          "score": 200,
+          "authors": "Avraham Binnenfeld, Shay Zucker, Tsevi Mazeh et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-12-02T08:21:51.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Orbit Recovery and Demographics from a Simulated Exo-Earth Survey with the Habitable Worlds Observatory",
+          "url": "https://arxiv.org/abs/2612.29930",
+          "score": 200,
+          "authors": "Asif Abbas, Eric L Nielsen, Bruce Macintosh et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-12-18T02:56:27.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Infrared atmospheric heating hampers the habitability of M star planets",
+          "url": "https://arxiv.org/abs/2612.28683",
+          "score": 200,
+          "authors": "Ryan Boukrouche, Rodrigo Caballero, Neil T. Lewis",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-12-17T13:39:37.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Forecasting the total and habitable zone exoplanet yield for the PLATO mission",
+          "url": "https://arxiv.org/abs/2612.25319",
+          "score": 200,
+          "authors": "M. G. Albanese, R. M. Ienco, G. Covone et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-12-15T19:00:08.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "A Representative Transiting Exoplanet Census of the Milky Way Disk with the Vera C. Rubin Observatory: A Staged Post-LSST Survey for Rubin2036 and Astro2030",
+          "url": "https://arxiv.org/abs/2612.23327",
+          "score": 200,
+          "authors": "Suber Corley, Claudio Cáceres, Bolivia Cuevas-Otahola et al.",
+          "arxivCategory": "astro-ph.IM",
+          "publishedAt": "2026-12-14T21:08:46.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Dynamical Stability and Habitability in the GJ 3293 System",
+          "url": "https://arxiv.org/abs/2612.23232",
+          "score": 200,
+          "authors": "Skylar D'Angiolillo, Stephen R. Kane",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-12-14T19:36:12.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Reducing Anomalous Wavelength-Dependent Drifts in Broad Bandwidth Fabry-Pérot Astro-Etalons",
+          "url": "https://arxiv.org/abs/2612.20251",
+          "score": 200,
+          "authors": "Addison Getz, Molly Kate Kreider, Scott A. Diddams",
+          "arxivCategory": "astro-ph.IM",
+          "publishedAt": "2026-12-12T21:28:41.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Exploring the precision limits of activity tracer measurements in spectra from the Habitable Zone Planet Finder",
+          "url": "https://arxiv.org/abs/2612.17626",
+          "score": 200,
+          "authors": "Roan Arendtsz, Ryan C. Terrien, Claire J. Rogers et al.",
+          "arxivCategory": "astro-ph.IM",
+          "publishedAt": "2026-12-10T20:15:31.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "The impact of stellar metallicity on the habitable zone",
+          "url": "https://arxiv.org/abs/2612.02692",
+          "score": 200,
+          "authors": "Stefano Ciabattini, Lorenzo Pino, Stefania Salvadori et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-12-01T20:03:27.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Planetary Habitable Zones around Magnetized White Dwarfs",
+          "url": "https://arxiv.org/abs/2611.33711",
+          "score": 200,
+          "authors": "Xueyuan Wang, Cong Yu, Bo Ma et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-11-25T03:25:23.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Atmospheric Characterization of TRAPPIST-1 h and its Active Host Star with JWST/NIRSpec-PRISM",
+          "url": "https://arxiv.org/abs/2612.29605",
+          "score": 200,
+          "authors": "Sarah Peacock, Zafar Rustamkulov, Sarah E. Moran et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-12-17T20:01:49.000Z"
+        }
+      ],
+      "relatedConceptSlugs": [
+        "fluidic-telescope",
+        "orbiting-rainbows"
+      ],
+      "resonance": 51,
+      "quadrant": "real-deal",
+      "resonanceSignals": {
+        "conceptDepth": 0.5113915944693856,
+        "editorial": 1,
+        "connections": 0.3333333333333333,
+        "convergence": 0.15,
+        "deepTopic": 0.8,
+        "pantheon": 0.12,
         "graveyard": 0
       }
     },
@@ -1593,27 +1593,27 @@
     {
       "slug": "starship",
       "label": "Starship & SpaceX",
-      "score": 2322,
-      "delta": 224,
+      "score": 2494,
+      "delta": 71,
       "direction": "up",
-      "mentions": 25,
+      "mentions": 29,
       "sources": [
         {
           "platform": "hackernews",
           "title": "Starship Caught",
           "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-          "score": 1557,
+          "score": 1666,
           "author": "iamronaldo",
-          "commentCount": 823,
+          "commentCount": 986,
           "publishedAt": "2026-12-22T19:46:26.000Z"
         },
         {
           "platform": "hackernews",
           "title": "Starship Flight 16",
           "url": "https://www.spacex.com/launches/starship-flight-16",
-          "score": 274,
+          "score": 276,
           "author": "runningmike",
-          "commentCount": 148,
+          "commentCount": 156,
           "publishedAt": "2026-12-21T21:10:34.000Z"
         },
         {
@@ -1629,10 +1629,28 @@
           "platform": "hackernews",
           "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
           "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
-          "score": 186,
+          "score": 187,
           "author": "antimora",
           "commentCount": 136,
           "publishedAt": "2026-12-21T19:10:16.000Z"
+        },
+        {
+          "platform": "hackernews",
+          "title": "Chopstick-RL: open RL environment for Starship booster recovery",
+          "url": "https://github.com/darshi1337/chopstick-rl",
+          "score": 28,
+          "author": "1337darshi",
+          "commentCount": 1,
+          "publishedAt": "2026-12-23T12:37:27.000Z"
+        },
+        {
+          "platform": "hackernews",
+          "title": "SpaceX Acknowledges Throttling Ukraine Drone Forces",
+          "url": "https://www.wsj.com/world/spacex-acknowledges-throttling-ukraine-drone-forces-1816b5be",
+          "score": 16,
+          "author": "clcaev",
+          "commentCount": 1,
+          "publishedAt": "2026-12-23T19:28:36.000Z"
         },
         {
           "platform": "youtube",
@@ -1653,21 +1671,21 @@
         },
         {
           "platform": "hackernews",
+          "title": "SpaceXSI Admits to 'Ongoing' Air Pollution Violations at Colossus 2 Data Center",
+          "url": "https://gizmodo.com/spacexsi-admits-to-ongoing-air-pollution-violations-at-its-colossus-2-data-center-2000853275",
+          "score": 11,
+          "author": "dataflow",
+          "commentCount": 0,
+          "publishedAt": "2026-12-23T05:40:16.000Z"
+        },
+        {
+          "platform": "hackernews",
           "title": "SpaceX catches Starship spacecraft safely at launch tower",
           "url": "https://www.cnn.com/2026/12/21/science/live-news/spacex-starship-flight-16-double-catch-attempt",
           "score": 10,
           "author": "AureliusMA",
           "commentCount": 4,
           "publishedAt": "2026-12-22T19:49:23.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "Chopstick-RL: open RL environment for Starship booster recovery",
-          "url": "https://github.com/darshi1337/chopstick-rl",
-          "score": 10,
-          "author": "1337darshi",
-          "commentCount": 1,
-          "publishedAt": "2026-12-23T12:37:27.000Z"
         },
         {
           "platform": "hackernews",
@@ -1680,30 +1698,12 @@
         },
         {
           "platform": "hackernews",
-          "title": "SpaceXSI Admits to 'Ongoing' Air Pollution Violations at Colossus 2 Data Center",
-          "url": "https://gizmodo.com/spacexsi-admits-to-ongoing-air-pollution-violations-at-its-colossus-2-data-center-2000853275",
+          "title": "Musks SpaceX: Ukraine Starlink use Restricted over attack drones against Russia",
+          "url": "https://www.cnn.com/2026/12/23/politics/spacex-says-restricted-ukraine-starlink-drones-russia",
           "score": 10,
-          "author": "dataflow",
+          "author": "jacquesm",
           "commentCount": 0,
-          "publishedAt": "2026-12-23T05:40:16.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "Watch Starship Flight 16",
-          "url": "https://twitter.com/SpaceX/status/2135109818964717922",
-          "score": 9,
-          "author": "pantalaimon",
-          "commentCount": 0,
-          "publishedAt": "2026-12-21T20:46:29.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "SpaceX completes first 'double catch' of booster rocket and starship",
-          "url": "https://www.bbc.co.uk/news/live/c6y9948vyq7xt",
-          "score": 6,
-          "author": "iamphilrae",
-          "commentCount": 0,
-          "publishedAt": "2026-12-22T19:56:39.000Z"
+          "publishedAt": "2026-12-23T21:21:03.000Z"
         }
       ],
       "relatedConceptSlugs": [
@@ -1944,85 +1944,6 @@
       }
     },
     {
-      "slug": "asteroid-mining",
-      "label": "Asteroid Mining",
-      "score": 1200,
-      "delta": -14,
-      "direction": "steady",
-      "mentions": 6,
-      "sources": [
-        {
-          "platform": "arxiv",
-          "title": "Astrometric Analysis of Observations of Near-Earth Asteroid 2025~FA22 During its Earth Close Approach",
-          "url": "https://arxiv.org/abs/2612.23675",
-          "score": 200,
-          "authors": "Nadiia Maigurova, Anton Pomazan, I. Kulyk et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-15T03:57:29.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Euclid: Asteroid and comet detections from the Euclid Ecliptic Survey",
-          "url": "https://arxiv.org/abs/2612.13845",
-          "score": 200,
-          "authors": "M. Pöntinen, M. Granvik, A. A. Nucita et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-08T19:00:17.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "High-phase-angle observations of (3200) Phaethon confirm latitudinal variation in the degree of linear polarisation",
-          "url": "https://arxiv.org/abs/2612.07509",
-          "score": 200,
-          "authors": "Meri Kolehmainen, Zuri Gray, Mikael Granvik et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-04T13:57:37.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "A dedicated survey of fast-rotating near-Earth asteroids with the Two-meter Twin Telescope. II. Tumblers",
-          "url": "https://arxiv.org/abs/2611.31871",
-          "score": 200,
-          "authors": "M. R. Alarcon, D. J. Scheeres, J. Licandro et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-11-24T03:22:16.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "OSIRIS-REx Lessons Learned Report: Insights from the Journey to Bennu and Back",
-          "url": "https://arxiv.org/abs/2611.33214",
-          "score": 200,
-          "authors": "Dante S. Lauretta, Heather L. Enos, C. W. V. Wolner",
-          "arxivCategory": "astro-ph.IM",
-          "publishedAt": "2026-11-23T18:53:55.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "On the Trail of Near-Earth Objects in Rubin Early Data Preview 2 and Beyond",
-          "url": "https://arxiv.org/abs/2612.15651",
-          "score": 200,
-          "authors": "Ian Chow, Colin Orion Chandler, Ari Callahan et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-09T19:00:02.000Z"
-        }
-      ],
-      "relatedConceptSlugs": [
-        "project-rama",
-        "gravity-poppers"
-      ],
-      "resonance": 43,
-      "quadrant": "dead-zone",
-      "resonanceSignals": {
-        "conceptDepth": 0.6131471927654584,
-        "editorial": 1,
-        "connections": 0,
-        "convergence": 0.3,
-        "deepTopic": 0,
-        "pantheon": 0.08,
-        "graveyard": 0
-      }
-    },
-    {
       "slug": "space-debris",
       "label": "Space Debris",
       "score": 1000,
@@ -2092,10 +2013,80 @@
       }
     },
     {
+      "slug": "asteroid-mining",
+      "label": "Asteroid Mining",
+      "score": 1000,
+      "delta": -29,
+      "direction": "down",
+      "mentions": 5,
+      "sources": [
+        {
+          "platform": "arxiv",
+          "title": "Astrometric Analysis of Observations of Near-Earth Asteroid 2025~FA22 During its Earth Close Approach",
+          "url": "https://arxiv.org/abs/2612.23675",
+          "score": 200,
+          "authors": "Nadiia Maigurova, Anton Pomazan, I. Kulyk et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-12-15T03:57:29.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Euclid: Asteroid and comet detections from the Euclid Ecliptic Survey",
+          "url": "https://arxiv.org/abs/2612.13845",
+          "score": 200,
+          "authors": "M. Pöntinen, M. Granvik, A. A. Nucita et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-12-08T19:00:17.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "High-phase-angle observations of (3200) Phaethon confirm latitudinal variation in the degree of linear polarisation",
+          "url": "https://arxiv.org/abs/2612.07509",
+          "score": 200,
+          "authors": "Meri Kolehmainen, Zuri Gray, Mikael Granvik et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-12-04T13:57:37.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "A dedicated survey of fast-rotating near-Earth asteroids with the Two-meter Twin Telescope. II. Tumblers",
+          "url": "https://arxiv.org/abs/2611.31871",
+          "score": 200,
+          "authors": "M. R. Alarcon, D. J. Scheeres, J. Licandro et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-11-24T03:22:16.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "On the Trail of Near-Earth Objects in Rubin Early Data Preview 2 and Beyond",
+          "url": "https://arxiv.org/abs/2612.15651",
+          "score": 200,
+          "authors": "Ian Chow, Colin Orion Chandler, Ari Callahan et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-12-09T19:00:02.000Z"
+        }
+      ],
+      "relatedConceptSlugs": [
+        "project-rama",
+        "gravity-poppers"
+      ],
+      "resonance": 43,
+      "quadrant": "dead-zone",
+      "resonanceSignals": {
+        "conceptDepth": 0.6131471927654584,
+        "editorial": 1,
+        "connections": 0,
+        "convergence": 0.3,
+        "deepTopic": 0,
+        "pantheon": 0.08,
+        "graveyard": 0
+      }
+    },
+    {
       "slug": "starlink",
       "label": "Starlink & Satellite Internet",
-      "score": 826,
-      "delta": 0,
+      "score": 852,
+      "delta": 3,
       "direction": "steady",
       "mentions": 10,
       "sources": [
@@ -2137,21 +2128,21 @@
         },
         {
           "platform": "hackernews",
+          "title": "Starshield and Starlink in Ukraine",
+          "url": "https://www.spacex.com/updates",
+          "score": 31,
+          "author": "defly",
+          "commentCount": 9,
+          "publishedAt": "2026-12-23T20:11:41.000Z"
+        },
+        {
+          "platform": "hackernews",
           "title": "Ukraine plans to use Starlink alternative provided by Europe next year",
           "url": "https://gwaramedia.com/en/ukraine-plans-to-use-starlink-alternative-provided-by-europe-next-year/",
           "score": 11,
           "author": "toomuchtodo",
           "commentCount": 1,
           "publishedAt": "2026-12-20T21:45:50.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "Starlink wins in small countries – but struggles elsewhere",
-          "url": "https://www.zdnet.com/home-and-office/starlink-2026-cloudflare-report/",
-          "score": 5,
-          "author": "CrankyBear",
-          "commentCount": 0,
-          "publishedAt": "2026-12-16T20:48:17.000Z"
         },
         {
           "platform": "hackernews",
