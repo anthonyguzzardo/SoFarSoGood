@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T12:54:35.269Z",
+  "generatedAt": "2026-12-25T22:37:36.309Z",
   "topics": [
     {
       "slug": "nanotechnology",
@@ -269,10 +269,10 @@
     {
       "slug": "black-holes",
       "label": "Black Holes",
-      "score": 8602,
-      "delta": 2,
+      "score": 8606,
+      "delta": 5,
       "direction": "steady",
-      "mentions": 44,
+      "mentions": 45,
       "sources": [
         {
           "platform": "arxiv",
@@ -797,10 +797,10 @@
     {
       "slug": "condensed-matter",
       "label": "Condensed Matter",
-      "score": 6012,
-      "delta": -3,
+      "score": 6009,
+      "delta": 0,
       "direction": "steady",
-      "mentions": 32,
+      "mentions": 31,
       "sources": [
         {
           "platform": "arxiv",
@@ -930,7 +930,7 @@
       "slug": "cosmology",
       "label": "Cosmology",
       "score": 6000,
-      "delta": -3,
+      "delta": 0,
       "direction": "steady",
       "mentions": 30,
       "sources": [
@@ -1326,25 +1326,25 @@
     {
       "slug": "starship",
       "label": "Starship & SpaceX",
-      "score": 2687,
-      "delta": 5,
+      "score": 2731,
+      "delta": 2,
       "direction": "steady",
-      "mentions": 31,
+      "mentions": 33,
       "sources": [
         {
           "platform": "hackernews",
           "title": "Starship Caught",
           "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-          "score": 1700,
+          "score": 1704,
           "author": "iamronaldo",
-          "commentCount": 1066,
+          "commentCount": 1069,
           "publishedAt": "2026-12-22T19:46:26.000Z"
         },
         {
           "platform": "hackernews",
           "title": "Starship Flight 16",
           "url": "https://www.spacex.com/launches/starship-flight-16",
-          "score": 277,
+          "score": 278,
           "author": "runningmike",
           "commentCount": 156,
           "publishedAt": "2026-12-21T21:10:34.000Z"
@@ -1362,7 +1362,7 @@
           "platform": "hackernews",
           "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
           "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
-          "score": 188,
+          "score": 189,
           "author": "antimora",
           "commentCount": 139,
           "publishedAt": "2026-12-21T19:10:16.000Z"
@@ -1371,10 +1371,19 @@
           "platform": "hackernews",
           "title": "SpaceX employee died after pressured to work 80 hrs/wk, denied medical leave",
           "url": "https://www.nbcnews.com/news/us-news/spacex-employee-died-pressured-work-80-hours-week-denied-medical-leave-rcna616169",
-          "score": 77,
+          "score": 80,
           "author": "randycupertino",
-          "commentCount": 20,
+          "commentCount": 21,
           "publishedAt": "2026-12-24T16:31:38.000Z"
+        },
+        {
+          "platform": "hackernews",
+          "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
+          "url": "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/",
+          "score": 32,
+          "author": "xqcgrek2",
+          "commentCount": 0,
+          "publishedAt": "2026-12-25T14:17:42.000Z"
         },
         {
           "platform": "hackernews",
@@ -1425,19 +1434,10 @@
           "platform": "hackernews",
           "title": "SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
           "url": "https://www.bbc.com/news/articles/cxyvv777r1rdo",
-          "score": 15,
+          "score": 16,
           "author": "jethronethro",
           "commentCount": 4,
           "publishedAt": "2026-12-24T20:32:29.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "The night sky will change dramatically if SpaceX launches 1M AI data centers",
-          "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
-          "score": 14,
-          "author": "blinding-streak",
-          "commentCount": 3,
-          "publishedAt": "2026-12-24T14:50:21.000Z"
         }
       ],
       "relatedConceptSlugs": [
@@ -1824,8 +1824,8 @@
       "slug": "astrobiology",
       "label": "Astrobiology",
       "score": 1600,
-      "delta": -20,
-      "direction": "down",
+      "delta": 0,
+      "direction": "steady",
       "mentions": 8,
       "sources": [
         {
@@ -1921,8 +1921,8 @@
       "slug": "space-debris",
       "label": "Space Debris",
       "score": 1000,
-      "delta": 0,
-      "direction": "steady",
+      "delta": 25,
+      "direction": "up",
       "mentions": 5,
       "sources": [
         {
@@ -1989,10 +1989,10 @@
     {
       "slug": "starlink",
       "label": "Starlink & Satellite Internet",
-      "score": 868,
+      "score": 867,
       "delta": 0,
       "direction": "steady",
-      "mentions": 9,
+      "mentions": 8,
       "sources": [
         {
           "platform": "arxiv",
@@ -2034,7 +2034,7 @@
           "platform": "hackernews",
           "title": "Starshield and Starlink in Ukraine",
           "url": "https://www.spacex.com/updates",
-          "score": 51,
+          "score": 52,
           "author": "defly",
           "commentCount": 11,
           "publishedAt": "2026-12-23T20:11:41.000Z"
@@ -2056,15 +2056,6 @@
           "author": "fhk",
           "commentCount": 0,
           "publishedAt": "2026-12-23T05:31:04.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "Starlink's dynamic pricing raised costs for 35.6M locations, cut them for 3.6M",
-          "url": "https://arxiv.org/abs/2611.34050",
-          "score": 2,
-          "author": "sshah03",
-          "commentCount": 1,
-          "publishedAt": "2026-12-18T14:07:37.000Z"
         },
         {
           "platform": "youtube",
@@ -2096,96 +2087,6 @@
         "convergence": 0,
         "deepTopic": 0,
         "pantheon": 0,
-        "graveyard": 0
-      }
-    },
-    {
-      "slug": "mars",
-      "label": "Mars Exploration",
-      "score": 813,
-      "delta": 1,
-      "direction": "steady",
-      "mentions": 7,
-      "sources": [
-        {
-          "platform": "arxiv",
-          "title": "Intermittency in Solar Wind Turbulence Upstream of Mars: A Statistical Study based on MAVEN Observations",
-          "url": "https://arxiv.org/abs/2612.03616",
-          "score": 200,
-          "authors": "Inés Llorca, Norberto Romanelli, Nahuel Andrés",
-          "arxivCategory": "physics.plasm-ph",
-          "publishedAt": "2026-12-02T11:02:47.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Sloshing Aware Tube MPC with Partial Tightening for Spacecraft Proximity Operations",
-          "url": "https://arxiv.org/abs/2611.37303",
-          "score": 200,
-          "authors": "Omer Burak Iskender, Keck-Voon Ling, José Luis Redondo Gutiérrez",
-          "arxivCategory": "eess.SY",
-          "publishedAt": "2026-11-27T11:34:12.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Mars Sample Recovery Helicopter Aerial Mode Commander Design Using Executable Models",
-          "url": "https://arxiv.org/abs/2611.35189",
-          "score": 200,
-          "authors": "Laura Jones-Wilson, Fatma Karagoz, Maximilian Vierlboeck et al.",
-          "arxivCategory": "cs.SE",
-          "publishedAt": "2026-11-25T20:23:12.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Atmospheric hydrogen and carbon monoxide sinks as potential biosignatures on Mars",
-          "url": "https://arxiv.org/abs/2612.13446",
-          "score": 200,
-          "authors": "Jan Spacek",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-08T16:13:15.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-          "url": "https://www.jpl.nasa.gov/news/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-          "score": 8,
-          "author": "geox",
-          "commentCount": 0,
-          "publishedAt": "2026-12-25T04:54:02.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "NASA's Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-          "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-          "score": 4,
-          "author": "myth_drannon",
-          "commentCount": 0,
-          "publishedAt": "2026-12-24T01:12:41.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "Axiom Space partners with Mars Rover OS Provider for the next-gen spacesuit",
-          "url": "https://www.windriver.com/resource/building-the-software-foundation-for-the-next-lunar-spacesuit",
-          "score": 1,
-          "author": "HyruleHero",
-          "commentCount": 0,
-          "publishedAt": "2026-12-18T18:59:22.000Z"
-        }
-      ],
-      "relatedConceptSlugs": [
-        "mycotecture",
-        "breathing-mars-air",
-        "evacuated-airship-for-mars-missions",
-        "marsbee"
-      ],
-      "resonance": 60,
-      "quadrant": "sleeping-giant",
-      "resonanceSignals": {
-        "conceptDepth": 1,
-        "editorial": 1,
-        "connections": 0,
-        "convergence": 0.075,
-        "deepTopic": 0.8,
-        "pantheon": 0.08,
         "graveyard": 0
       }
     },
@@ -2251,45 +2152,74 @@
       }
     },
     {
-      "slug": "solar-sails",
-      "label": "Solar Sails",
-      "score": 400,
-      "delta": 0,
-      "direction": "steady",
-      "mentions": 2,
+      "slug": "mars",
+      "label": "Mars Exploration",
+      "score": 613,
+      "delta": -24,
+      "direction": "down",
+      "mentions": 5,
       "sources": [
         {
           "platform": "arxiv",
-          "title": "Reachability Informed Solar Sailing in the Earth-Moon System",
-          "url": "https://arxiv.org/abs/2612.20359",
+          "title": "Intermittency in Solar Wind Turbulence Upstream of Mars: A Statistical Study based on MAVEN Observations",
+          "url": "https://arxiv.org/abs/2612.03616",
           "score": 200,
-          "authors": "Zachary K. Funke, Marcus J. Holzinger",
-          "arxivCategory": "math.OC",
-          "publishedAt": "2026-12-13T02:00:52.000Z"
+          "authors": "Inés Llorca, Norberto Romanelli, Nahuel Andrés",
+          "arxivCategory": "physics.plasm-ph",
+          "publishedAt": "2026-12-02T11:02:47.000Z"
         },
         {
           "platform": "arxiv",
-          "title": "Graph Parameterization for Invariant Manifolds Attached to Quasi-Periodic Tori",
-          "url": "https://arxiv.org/abs/2611.34437",
+          "title": "Sloshing Aware Tube MPC with Partial Tightening for Spacecraft Proximity Operations",
+          "url": "https://arxiv.org/abs/2611.37303",
           "score": 200,
-          "authors": "Miquel Barcelona, Joan Gimeno, Marc Jorba-Cuscó",
-          "arxivCategory": "math.DS",
-          "publishedAt": "2026-11-25T14:21:09.000Z"
+          "authors": "Omer Burak Iskender, Keck-Voon Ling, José Luis Redondo Gutiérrez",
+          "arxivCategory": "eess.SY",
+          "publishedAt": "2026-11-27T11:34:12.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Atmospheric hydrogen and carbon monoxide sinks as potential biosignatures on Mars",
+          "url": "https://arxiv.org/abs/2612.13446",
+          "score": 200,
+          "authors": "Jan Spacek",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-12-08T16:13:15.000Z"
+        },
+        {
+          "platform": "hackernews",
+          "title": "Curiosity Mars rover becomes longest-operating surface mission",
+          "url": "https://www.jpl.nasa.gov/news/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+          "score": 9,
+          "author": "geox",
+          "commentCount": 0,
+          "publishedAt": "2026-12-25T04:54:02.000Z"
+        },
+        {
+          "platform": "hackernews",
+          "title": "NASA's Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+          "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+          "score": 4,
+          "author": "myth_drannon",
+          "commentCount": 0,
+          "publishedAt": "2026-12-24T01:12:41.000Z"
         }
       ],
       "relatedConceptSlugs": [
-        "extreme-metamaterial-solar-sails",
-        "solar-surfing"
+        "mycotecture",
+        "breathing-mars-air",
+        "evacuated-airship-for-mars-missions",
+        "marsbee"
       ],
-      "resonance": 68,
+      "resonance": 60,
       "quadrant": "sleeping-giant",
       "resonanceSignals": {
-        "conceptDepth": 0.8982444017039272,
+        "conceptDepth": 1,
         "editorial": 1,
-        "connections": 0.3333333333333333,
-        "convergence": 0.25,
+        "connections": 0,
+        "convergence": 0.075,
         "deepTopic": 0.8,
-        "pantheon": 0.92,
+        "pantheon": 0.08,
         "graveyard": 0
       }
     },
@@ -2331,6 +2261,83 @@
         "connections": 0,
         "convergence": 0,
         "deepTopic": 0,
+        "pantheon": 0.92,
+        "graveyard": 0
+      }
+    },
+    {
+      "slug": "warp-drives",
+      "label": "Warp Drives & Exotic Physics",
+      "score": 205,
+      "delta": 3,
+      "direction": "steady",
+      "mentions": 2,
+      "sources": [
+        {
+          "platform": "arxiv",
+          "title": "New Perspective on Warp Drive Spacetimes: Energy Redistribution in $f(R)$ Gravity",
+          "url": "https://arxiv.org/abs/2612.23057",
+          "score": 200,
+          "authors": "B. V. S. Manish, Mohammad Umar, V. K. Sharma",
+          "arxivCategory": "gr-qc",
+          "publishedAt": "2026-12-05T06:33:14.000Z"
+        },
+        {
+          "platform": "hackernews",
+          "title": "FTLC: Fast C23 and C++23 Compiler",
+          "url": "https://rysana.com/ftlc",
+          "score": 5,
+          "author": "Tiberium",
+          "commentCount": 2,
+          "publishedAt": "2026-12-25T21:08:51.000Z"
+        }
+      ],
+      "relatedConceptSlugs": [
+        "procsima",
+        "extreme-metamaterial-solar-sails-for-breakthrough-space-exploration"
+      ],
+      "resonance": 53,
+      "quadrant": "sleeping-giant",
+      "resonanceSignals": {
+        "conceptDepth": 0.6991803252671503,
+        "editorial": 1,
+        "connections": 0.3333333333333333,
+        "convergence": 0.15,
+        "deepTopic": 0,
+        "pantheon": 0.92,
+        "graveyard": 0
+      }
+    },
+    {
+      "slug": "solar-sails",
+      "label": "Solar Sails",
+      "score": 200,
+      "delta": -50,
+      "direction": "down",
+      "mentions": 1,
+      "sources": [
+        {
+          "platform": "arxiv",
+          "title": "Reachability Informed Solar Sailing in the Earth-Moon System",
+          "url": "https://arxiv.org/abs/2612.20359",
+          "score": 200,
+          "authors": "Zachary K. Funke, Marcus J. Holzinger",
+          "arxivCategory": "math.OC",
+          "publishedAt": "2026-12-13T02:00:52.000Z"
+        }
+      ],
+      "relatedConceptSlugs": [
+        "extreme-metamaterial-solar-sails",
+        "solar-surfing"
+      ],
+      "resonance": 68,
+      "quadrant": "sleeping-giant",
+      "resonanceSignals": {
+        "conceptDepth": 0.8982444017039272,
+        "editorial": 1,
+        "connections": 0.3333333333333333,
+        "convergence": 0.25,
+        "deepTopic": 0.8,
         "pantheon": 0.92,
         "graveyard": 0
       }
@@ -2399,40 +2406,6 @@
         "convergence": 0.15,
         "deepTopic": 0.8,
         "pantheon": 0.16,
-        "graveyard": 0
-      }
-    },
-    {
-      "slug": "warp-drives",
-      "label": "Warp Drives & Exotic Physics",
-      "score": 200,
-      "delta": 0,
-      "direction": "steady",
-      "mentions": 1,
-      "sources": [
-        {
-          "platform": "arxiv",
-          "title": "New Perspective on Warp Drive Spacetimes: Energy Redistribution in $f(R)$ Gravity",
-          "url": "https://arxiv.org/abs/2612.23057",
-          "score": 200,
-          "authors": "B. V. S. Manish, Mohammad Umar, V. K. Sharma",
-          "arxivCategory": "gr-qc",
-          "publishedAt": "2026-12-05T06:33:14.000Z"
-        }
-      ],
-      "relatedConceptSlugs": [
-        "procsima",
-        "extreme-metamaterial-solar-sails-for-breakthrough-space-exploration"
-      ],
-      "resonance": 53,
-      "quadrant": "sleeping-giant",
-      "resonanceSignals": {
-        "conceptDepth": 0.6991803252671503,
-        "editorial": 1,
-        "connections": 0.3333333333333333,
-        "convergence": 0.15,
-        "deepTopic": 0,
-        "pantheon": 0.92,
         "graveyard": 0
       }
     },
