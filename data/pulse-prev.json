@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T21:30:59.998Z",
+  "generatedAt": "2026-12-27T12:25:31.298Z",
   "topics": [
     {
       "slug": "nanotechnology",
@@ -137,10 +137,10 @@
     {
       "slug": "black-holes",
       "label": "Black Holes",
-      "score": 8606,
+      "score": 8612,
       "delta": 0,
       "direction": "steady",
-      "mentions": 44,
+      "mentions": 45,
       "sources": [
         {
           "platform": "arxiv",
@@ -402,10 +402,10 @@
     {
       "slug": "quantum-computing",
       "label": "Quantum Computing",
-      "score": 7218,
+      "score": 7215,
       "delta": 0,
       "direction": "steady",
-      "mentions": 42,
+      "mentions": 41,
       "sources": [
         {
           "platform": "arxiv",
@@ -797,8 +797,8 @@
     {
       "slug": "condensed-matter",
       "label": "Condensed Matter",
-      "score": 6086,
-      "delta": 1,
+      "score": 6091,
+      "delta": 2,
       "direction": "steady",
       "mentions": 31,
       "sources": [
@@ -1326,18 +1326,18 @@
     {
       "slug": "starship",
       "label": "Starship & SpaceX",
-      "score": 2779,
-      "delta": 2,
+      "score": 2791,
+      "delta": 0,
       "direction": "steady",
-      "mentions": 31,
+      "mentions": 32,
       "sources": [
         {
           "platform": "hackernews",
           "title": "Starship Caught",
           "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-          "score": 1707,
+          "score": 1709,
           "author": "iamronaldo",
-          "commentCount": 1072,
+          "commentCount": 1074,
           "publishedAt": "2026-12-22T19:46:26.000Z"
         },
         {
@@ -1364,7 +1364,7 @@
           "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
           "score": 190,
           "author": "antimora",
-          "commentCount": 139,
+          "commentCount": 141,
           "publishedAt": "2026-12-21T19:10:16.000Z"
         },
         {
@@ -1380,16 +1380,16 @@
           "platform": "hackernews",
           "title": "SpaceX is training a 3.6T looped model on 220k GB300s",
           "url": "https://twitter.com/elonmusk/status/2136508265571721228",
-          "score": 38,
+          "score": 39,
           "author": "ksemianov",
-          "commentCount": 16,
+          "commentCount": 17,
           "publishedAt": "2026-12-26T01:23:46.000Z"
         },
         {
           "platform": "hackernews",
           "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
           "url": "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/",
-          "score": 34,
+          "score": 35,
           "author": "xqcgrek2",
           "commentCount": 0,
           "publishedAt": "2026-12-25T14:17:42.000Z"
@@ -1416,7 +1416,7 @@
           "platform": "hackernews",
           "title": "The night sky will change dramatically if SpaceX launches 1M AI data centers",
           "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
-          "score": 20,
+          "score": 22,
           "author": "jaredwiener",
           "commentCount": 13,
           "publishedAt": "2026-12-26T04:47:39.000Z"
@@ -1592,10 +1592,10 @@
     {
       "slug": "fusion-propulsion",
       "label": "Fusion Propulsion",
-      "score": 2600,
-      "delta": 0,
+      "score": 2400,
+      "delta": -8,
       "direction": "steady",
-      "mentions": 13,
+      "mentions": 12,
       "sources": [
         {
           "platform": "arxiv",
@@ -1712,7 +1712,7 @@
         "pulsed-fission-fusion"
       ],
       "resonance": 64,
-      "quadrant": "real-deal",
+      "quadrant": "sleeping-giant",
       "resonanceSignals": {
         "conceptDepth": 0.6991803252671503,
         "editorial": 0.7,
@@ -1824,7 +1824,7 @@
       "slug": "artemis",
       "label": "Artemis & Lunar Return",
       "score": 1400,
-      "delta": -12,
+      "delta": 0,
       "direction": "steady",
       "mentions": 7,
       "sources": [
@@ -1911,8 +1911,8 @@
     {
       "slug": "starlink",
       "label": "Starlink & Satellite Internet",
-      "score": 887,
-      "delta": 2,
+      "score": 888,
+      "delta": 1,
       "direction": "steady",
       "mentions": 10,
       "sources": [
@@ -1965,7 +1965,7 @@
           "platform": "hackernews",
           "title": "Musk Blasts House Democrat as Traitor to the United States over Starlink Probe",
           "url": "https://thehill.com/policy/defense/6301959-elon-musk-jimmy-panetta-traitor-starlink/",
-          "score": 17,
+          "score": 18,
           "author": "vrganj",
           "commentCount": 6,
           "publishedAt": "2026-12-25T23:52:41.000Z"
@@ -2034,8 +2034,8 @@
       "slug": "space-debris",
       "label": "Space Debris",
       "score": 800,
-      "delta": -20,
-      "direction": "down",
+      "delta": 0,
+      "direction": "steady",
       "mentions": 4,
       "sources": [
         {
@@ -2152,12 +2152,91 @@
       }
     },
     {
+      "slug": "warp-drives",
+      "label": "Warp Drives & Exotic Physics",
+      "score": 469,
+      "delta": 77,
+      "direction": "up",
+      "mentions": 6,
+      "sources": [
+        {
+          "platform": "arxiv",
+          "title": "New Perspective on Warp Drive Spacetimes: Energy Redistribution in $f(R)$ Gravity",
+          "url": "https://arxiv.org/abs/2612.23057",
+          "score": 200,
+          "authors": "B. V. S. Manish, Mohammad Umar, V. K. Sharma",
+          "arxivCategory": "gr-qc",
+          "publishedAt": "2026-12-05T06:33:14.000Z"
+        },
+        {
+          "platform": "hackernews",
+          "title": "C/C++: Faster Than Light Compiler",
+          "url": "https://rysana.com/ftlc",
+          "score": 181,
+          "author": "magoghm",
+          "commentCount": 157,
+          "publishedAt": "2026-12-26T20:23:20.000Z"
+        },
+        {
+          "platform": "hackernews",
+          "title": "FTLC is a _fast_ C and C++ compiler",
+          "url": "https://github.com/rysana-os/ftlc",
+          "score": 75,
+          "author": "sean_pedersen",
+          "commentCount": 81,
+          "publishedAt": "2026-12-26T02:35:56.000Z"
+        },
+        {
+          "platform": "hackernews",
+          "title": "FTLC: Fast C23 and C++23 Compiler",
+          "url": "https://rysana.com/ftlc",
+          "score": 6,
+          "author": "Tiberium",
+          "commentCount": 5,
+          "publishedAt": "2026-12-25T21:08:51.000Z"
+        },
+        {
+          "platform": "hackernews",
+          "title": "Faster than light C/C++ Compiler",
+          "url": "https://rysana.com/ftlc",
+          "score": 4,
+          "author": "judiisis",
+          "commentCount": 10,
+          "publishedAt": "2026-12-26T10:07:33.000Z"
+        },
+        {
+          "platform": "hackernews",
+          "title": "FTLC: A C++ compiler that is 40 times faster than GCC",
+          "url": "https://twitter.com/lemire/status/2136901692126118051",
+          "score": 3,
+          "author": "loeg",
+          "commentCount": 0,
+          "publishedAt": "2026-12-26T21:58:40.000Z"
+        }
+      ],
+      "relatedConceptSlugs": [
+        "procsima",
+        "extreme-metamaterial-solar-sails-for-breakthrough-space-exploration"
+      ],
+      "resonance": 53,
+      "quadrant": "sleeping-giant",
+      "resonanceSignals": {
+        "conceptDepth": 0.6991803252671503,
+        "editorial": 1,
+        "connections": 0.3333333333333333,
+        "convergence": 0.15,
+        "deepTopic": 0,
+        "pantheon": 0.92,
+        "graveyard": 0
+      }
+    },
+    {
       "slug": "mars",
       "label": "Mars Exploration",
-      "score": 613,
-      "delta": 0,
-      "direction": "steady",
-      "mentions": 5,
+      "score": 413,
+      "delta": -33,
+      "direction": "down",
+      "mentions": 4,
       "sources": [
         {
           "platform": "arxiv",
@@ -2167,15 +2246,6 @@
           "authors": "Inés Llorca, Norberto Romanelli, Nahuel Andrés",
           "arxivCategory": "physics.plasm-ph",
           "publishedAt": "2026-12-02T11:02:47.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Sloshing Aware Tube MPC with Partial Tightening for Spacecraft Proximity Operations",
-          "url": "https://arxiv.org/abs/2611.37303",
-          "score": 200,
-          "authors": "Omer Burak Iskender, Keck-Voon Ling, José Luis Redondo Gutiérrez",
-          "arxivCategory": "eess.SY",
-          "publishedAt": "2026-11-27T11:34:12.000Z"
         },
         {
           "platform": "arxiv",
@@ -2266,76 +2336,6 @@
       }
     },
     {
-      "slug": "warp-drives",
-      "label": "Warp Drives & Exotic Physics",
-      "score": 285,
-      "delta": 39,
-      "direction": "up",
-      "mentions": 5,
-      "sources": [
-        {
-          "platform": "arxiv",
-          "title": "New Perspective on Warp Drive Spacetimes: Energy Redistribution in $f(R)$ Gravity",
-          "url": "https://arxiv.org/abs/2612.23057",
-          "score": 200,
-          "authors": "B. V. S. Manish, Mohammad Umar, V. K. Sharma",
-          "arxivCategory": "gr-qc",
-          "publishedAt": "2026-12-05T06:33:14.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "FTLC is a _fast_ C and C++ compiler",
-          "url": "https://github.com/rysana-os/ftlc",
-          "score": 62,
-          "author": "sean_pedersen",
-          "commentCount": 60,
-          "publishedAt": "2026-12-26T02:35:56.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "C/C++: Faster Than Light Compiler",
-          "url": "https://rysana.com/ftlc",
-          "score": 13,
-          "author": "magoghm",
-          "commentCount": 9,
-          "publishedAt": "2026-12-26T20:23:20.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "FTLC: Fast C23 and C++23 Compiler",
-          "url": "https://rysana.com/ftlc",
-          "score": 6,
-          "author": "Tiberium",
-          "commentCount": 5,
-          "publishedAt": "2026-12-25T21:08:51.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "Faster than light C/C++ Compiler",
-          "url": "https://rysana.com/ftlc",
-          "score": 4,
-          "author": "judiisis",
-          "commentCount": 2,
-          "publishedAt": "2026-12-26T10:07:33.000Z"
-        }
-      ],
-      "relatedConceptSlugs": [
-        "procsima",
-        "extreme-metamaterial-solar-sails-for-breakthrough-space-exploration"
-      ],
-      "resonance": 53,
-      "quadrant": "sleeping-giant",
-      "resonanceSignals": {
-        "conceptDepth": 0.6991803252671503,
-        "editorial": 1,
-        "connections": 0.3333333333333333,
-        "convergence": 0.15,
-        "deepTopic": 0,
-        "pantheon": 0.92,
-        "graveyard": 0
-      }
-    },
-    {
       "slug": "solar-sails",
       "label": "Solar Sails",
       "score": 200,
@@ -2364,40 +2364,6 @@
         "editorial": 1,
         "connections": 0.3333333333333333,
         "convergence": 0.25,
-        "deepTopic": 0.8,
-        "pantheon": 0.92,
-        "graveyard": 0
-      }
-    },
-    {
-      "slug": "space-elevators",
-      "label": "Space Elevators",
-      "score": 200,
-      "delta": 0,
-      "direction": "steady",
-      "mentions": 1,
-      "sources": [
-        {
-          "platform": "arxiv",
-          "title": "LEvITAS: An Operator-Theoretic Variational model for Generative Modeling and Structured Synthesis",
-          "url": "https://arxiv.org/abs/2611.36762",
-          "score": 200,
-          "authors": "Lokendra S. Thakur, James Dale Berry",
-          "arxivCategory": "math.AT",
-          "publishedAt": "2026-11-27T01:03:58.000Z"
-        }
-      ],
-      "relatedConceptSlugs": [
-        "technology-development-and-demonstration-concepts-for-the-space-elevator",
-        "phase-1-study-for-the-phobos-l1-operational-tether-experiment-phlote"
-      ],
-      "resonance": 48,
-      "quadrant": "dead-zone",
-      "resonanceSignals": {
-        "conceptDepth": 0.5113915944693856,
-        "editorial": 1,
-        "connections": 0,
-        "convergence": 0,
         "deepTopic": 0.8,
         "pantheon": 0.92,
         "graveyard": 0
@@ -2515,6 +2481,30 @@
         "editorial": 1,
         "connections": 0,
         "convergence": 0.125,
+        "deepTopic": 0.8,
+        "pantheon": 0.92,
+        "graveyard": 0
+      }
+    },
+    {
+      "slug": "space-elevators",
+      "label": "Space Elevators",
+      "score": 0,
+      "delta": 0,
+      "direction": "steady",
+      "mentions": 0,
+      "sources": [],
+      "relatedConceptSlugs": [
+        "technology-development-and-demonstration-concepts-for-the-space-elevator",
+        "phase-1-study-for-the-phobos-l1-operational-tether-experiment-phlote"
+      ],
+      "resonance": 48,
+      "quadrant": "dead-zone",
+      "resonanceSignals": {
+        "conceptDepth": 0.5113915944693856,
+        "editorial": 1,
+        "connections": 0,
+        "convergence": 0,
         "deepTopic": 0.8,
         "pantheon": 0.92,
         "graveyard": 0

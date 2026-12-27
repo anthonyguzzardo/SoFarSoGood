@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T12:25:31.298Z",
+  "generatedAt": "2026-12-27T22:00:49.865Z",
   "topics": [
     {
       "slug": "nanotechnology",
@@ -137,7 +137,7 @@
     {
       "slug": "black-holes",
       "label": "Black Holes",
-      "score": 8612,
+      "score": 8613,
       "delta": 0,
       "direction": "steady",
       "mentions": 45,
@@ -667,10 +667,10 @@
     {
       "slug": "particle-physics",
       "label": "Particle Physics",
-      "score": 6400,
-      "delta": 0,
+      "score": 6200,
+      "delta": -3,
       "direction": "steady",
-      "mentions": 32,
+      "mentions": 31,
       "sources": [
         {
           "platform": "arxiv",
@@ -698,15 +698,6 @@
           "authors": "MoEDAL collaboration, J. Alexandre, P. Beneš et al.",
           "arxivCategory": "physics.ins-det",
           "publishedAt": "2026-12-08T15:29:17.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Neutrinos Probe Exotic Energy Losses from the Sun",
-          "url": "https://arxiv.org/abs/2611.38165",
-          "score": 200,
-          "authors": "Pablo Martínez Miravé, Irene Tamborra",
-          "arxivCategory": "astro-ph.SR",
-          "publishedAt": "2026-11-27T19:00:08.000Z"
         },
         {
           "platform": "arxiv",
@@ -779,6 +770,15 @@
           "authors": "Christian Biello, Rhorry Gauld, Aparna Sankar et al.",
           "arxivCategory": "hep-ph",
           "publishedAt": "2026-12-18T14:44:00.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Searching for a Higgs-mixed Scalar at $μ$TRISTAN",
+          "url": "https://arxiv.org/abs/2612.30371",
+          "score": 200,
+          "authors": "Patrick J. Fox, Ryuichiro Kitano, Isaac R. Wang",
+          "arxivCategory": "hep-ph",
+          "publishedAt": "2026-12-18T09:23:52.000Z"
         }
       ],
       "relatedConceptSlugs": [],
@@ -797,8 +797,8 @@
     {
       "slug": "condensed-matter",
       "label": "Condensed Matter",
-      "score": 6091,
-      "delta": 2,
+      "score": 6093,
+      "delta": 0,
       "direction": "steady",
       "mentions": 31,
       "sources": [
@@ -1326,10 +1326,10 @@
     {
       "slug": "starship",
       "label": "Starship & SpaceX",
-      "score": 2791,
+      "score": 2788,
       "delta": 0,
       "direction": "steady",
-      "mentions": 32,
+      "mentions": 30,
       "sources": [
         {
           "platform": "hackernews",
@@ -1724,103 +1724,6 @@
       }
     },
     {
-      "slug": "astrobiology",
-      "label": "Astrobiology",
-      "score": 1600,
-      "delta": 0,
-      "direction": "steady",
-      "mentions": 8,
-      "sources": [
-        {
-          "platform": "arxiv",
-          "title": "A unified theory of vitality and intelligence across contexts and scales",
-          "url": "https://arxiv.org/abs/2612.27666",
-          "score": 200,
-          "authors": "Nevio Dubbini",
-          "arxivCategory": "q-bio.PE",
-          "publishedAt": "2026-12-17T00:01:58.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Comparing the Standards of Evidence for Recent Life Detection Claims",
-          "url": "https://arxiv.org/abs/2612.31440",
-          "score": 200,
-          "authors": "Jacob Haqq-Misra",
-          "arxivCategory": "astro-ph.IM",
-          "publishedAt": "2026-12-18T14:00:02.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Orbit Recovery and Demographics from a Simulated Exo-Earth Survey with the Habitable Worlds Observatory",
-          "url": "https://arxiv.org/abs/2612.29930",
-          "score": 200,
-          "authors": "Asif Abbas, Eric L Nielsen, Bruce Macintosh et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-18T02:56:27.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Atmospheric hydrogen and carbon monoxide sinks as potential biosignatures on Mars",
-          "url": "https://arxiv.org/abs/2612.13446",
-          "score": 200,
-          "authors": "Jan Spacek",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-08T16:13:15.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Extraterrestrial Silence within 100 Light Years Despite Earth's Detectable Biosphere",
-          "url": "https://arxiv.org/abs/2612.12114",
-          "score": 200,
-          "authors": "Geoffrey W. Marcy",
-          "arxivCategory": "physics.pop-ph",
-          "publishedAt": "2026-12-07T21:31:17.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Beyond Nested Sampling: Amortized Bayesian Model Comparison for Exoplanet Atmospheres",
-          "url": "https://arxiv.org/abs/2611.38159",
-          "score": 200,
-          "authors": "Nicolas Waehner, Carolina Cuesta-Lazaro, Daniel Muthukrishna et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-11-27T19:00:05.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "The Circumbinary Disk of HD 34700A: III. Methanol and formaldehyde line detections",
-          "url": "https://arxiv.org/abs/2612.17295",
-          "score": 200,
-          "authors": "J. Stadler, C. Hernández-Vera, M. Benisty et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-10T18:51:00.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "From Little Red Dots to Living Worlds: Following the First Prebiotic Molecules Through Cosmic Time",
-          "url": "https://arxiv.org/abs/2611.41482",
-          "score": 200,
-          "authors": "Yu Wang, Remo Ruffini, Giorgio Sonnino",
-          "arxivCategory": "astro-ph.GA",
-          "publishedAt": "2026-11-30T15:59:50.000Z"
-        }
-      ],
-      "relatedConceptSlugs": [
-        "astropharmacy",
-        "venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology"
-      ],
-      "resonance": 53,
-      "quadrant": "sleeping-giant",
-      "resonanceSignals": {
-        "conceptDepth": 0.5113915944693856,
-        "editorial": 1,
-        "connections": 0.3333333333333333,
-        "convergence": 0.275,
-        "deepTopic": 0.8,
-        "pantheon": 0.08,
-        "graveyard": 0
-      }
-    },
-    {
       "slug": "artemis",
       "label": "Artemis & Lunar Return",
       "score": 1400,
@@ -1909,12 +1812,100 @@
       }
     },
     {
+      "slug": "astrobiology",
+      "label": "Astrobiology",
+      "score": 1400,
+      "delta": -12,
+      "direction": "steady",
+      "mentions": 7,
+      "sources": [
+        {
+          "platform": "arxiv",
+          "title": "A unified theory of vitality and intelligence across contexts and scales",
+          "url": "https://arxiv.org/abs/2612.27666",
+          "score": 200,
+          "authors": "Nevio Dubbini",
+          "arxivCategory": "q-bio.PE",
+          "publishedAt": "2026-12-17T00:01:58.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Comparing the Standards of Evidence for Recent Life Detection Claims",
+          "url": "https://arxiv.org/abs/2612.31440",
+          "score": 200,
+          "authors": "Jacob Haqq-Misra",
+          "arxivCategory": "astro-ph.IM",
+          "publishedAt": "2026-12-18T14:00:02.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Orbit Recovery and Demographics from a Simulated Exo-Earth Survey with the Habitable Worlds Observatory",
+          "url": "https://arxiv.org/abs/2612.29930",
+          "score": 200,
+          "authors": "Asif Abbas, Eric L Nielsen, Bruce Macintosh et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-12-18T02:56:27.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Atmospheric hydrogen and carbon monoxide sinks as potential biosignatures on Mars",
+          "url": "https://arxiv.org/abs/2612.13446",
+          "score": 200,
+          "authors": "Jan Spacek",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-12-08T16:13:15.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Extraterrestrial Silence within 100 Light Years Despite Earth's Detectable Biosphere",
+          "url": "https://arxiv.org/abs/2612.12114",
+          "score": 200,
+          "authors": "Geoffrey W. Marcy",
+          "arxivCategory": "physics.pop-ph",
+          "publishedAt": "2026-12-07T21:31:17.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "The Circumbinary Disk of HD 34700A: III. Methanol and formaldehyde line detections",
+          "url": "https://arxiv.org/abs/2612.17295",
+          "score": 200,
+          "authors": "J. Stadler, C. Hernández-Vera, M. Benisty et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-12-10T18:51:00.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "From Little Red Dots to Living Worlds: Following the First Prebiotic Molecules Through Cosmic Time",
+          "url": "https://arxiv.org/abs/2611.41482",
+          "score": 200,
+          "authors": "Yu Wang, Remo Ruffini, Giorgio Sonnino",
+          "arxivCategory": "astro-ph.GA",
+          "publishedAt": "2026-11-30T15:59:50.000Z"
+        }
+      ],
+      "relatedConceptSlugs": [
+        "astropharmacy",
+        "venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology"
+      ],
+      "resonance": 53,
+      "quadrant": "sleeping-giant",
+      "resonanceSignals": {
+        "conceptDepth": 0.5113915944693856,
+        "editorial": 1,
+        "connections": 0.3333333333333333,
+        "convergence": 0.275,
+        "deepTopic": 0.8,
+        "pantheon": 0.08,
+        "graveyard": 0
+      }
+    },
+    {
       "slug": "starlink",
       "label": "Starlink & Satellite Internet",
-      "score": 888,
-      "delta": 1,
+      "score": 877,
+      "delta": -1,
       "direction": "steady",
-      "mentions": 10,
+      "mentions": 9,
       "sources": [
         {
           "platform": "arxiv",
@@ -1969,15 +1960,6 @@
           "author": "vrganj",
           "commentCount": 6,
           "publishedAt": "2026-12-25T23:52:41.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "Ukraine plans to use Starlink alternative provided by Europe next year",
-          "url": "https://gwaramedia.com/en/ukraine-plans-to-use-starlink-alternative-provided-by-europe-next-year/",
-          "score": 11,
-          "author": "toomuchtodo",
-          "commentCount": 1,
-          "publishedAt": "2026-12-20T21:45:50.000Z"
         },
         {
           "platform": "hackernews",
@@ -2154,11 +2136,20 @@
     {
       "slug": "warp-drives",
       "label": "Warp Drives & Exotic Physics",
-      "score": 469,
-      "delta": 77,
+      "score": 506,
+      "delta": 78,
       "direction": "up",
       "mentions": 6,
       "sources": [
+        {
+          "platform": "hackernews",
+          "title": "C/C++: Faster Than Light Compiler",
+          "url": "https://rysana.com/ftlc",
+          "score": 209,
+          "author": "magoghm",
+          "commentCount": 173,
+          "publishedAt": "2026-12-26T20:23:20.000Z"
+        },
         {
           "platform": "arxiv",
           "title": "New Perspective on Warp Drive Spacetimes: Energy Redistribution in $f(R)$ Gravity",
@@ -2170,20 +2161,11 @@
         },
         {
           "platform": "hackernews",
-          "title": "C/C++: Faster Than Light Compiler",
-          "url": "https://rysana.com/ftlc",
-          "score": 181,
-          "author": "magoghm",
-          "commentCount": 157,
-          "publishedAt": "2026-12-26T20:23:20.000Z"
-        },
-        {
-          "platform": "hackernews",
           "title": "FTLC is a _fast_ C and C++ compiler",
           "url": "https://github.com/rysana-os/ftlc",
-          "score": 75,
+          "score": 83,
           "author": "sean_pedersen",
-          "commentCount": 81,
+          "commentCount": 82,
           "publishedAt": "2026-12-26T02:35:56.000Z"
         },
         {
@@ -2197,21 +2179,21 @@
         },
         {
           "platform": "hackernews",
+          "title": "FTLC: A C++ compiler that is 40 times faster than GCC",
+          "url": "https://twitter.com/lemire/status/2136901692126118051",
+          "score": 4,
+          "author": "loeg",
+          "commentCount": 0,
+          "publishedAt": "2026-12-26T21:58:40.000Z"
+        },
+        {
+          "platform": "hackernews",
           "title": "Faster than light C/C++ Compiler",
           "url": "https://rysana.com/ftlc",
           "score": 4,
           "author": "judiisis",
-          "commentCount": 10,
+          "commentCount": 13,
           "publishedAt": "2026-12-26T10:07:33.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "FTLC: A C++ compiler that is 40 times faster than GCC",
-          "url": "https://twitter.com/lemire/status/2136901692126118051",
-          "score": 3,
-          "author": "loeg",
-          "commentCount": 0,
-          "publishedAt": "2026-12-26T21:58:40.000Z"
         }
       ],
       "relatedConceptSlugs": [
