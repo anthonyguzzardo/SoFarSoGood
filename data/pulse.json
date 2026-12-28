@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T22:00:49.865Z",
+  "generatedAt": "2026-12-28T15:12:33.422Z",
   "topics": [
     {
       "slug": "nanotechnology",
@@ -135,12 +135,144 @@
       }
     },
     {
-      "slug": "black-holes",
-      "label": "Black Holes",
-      "score": 8613,
+      "slug": "gravitational-waves",
+      "label": "Gravitational Waves",
+      "score": 8600,
       "delta": 0,
       "direction": "steady",
-      "mentions": 45,
+      "mentions": 43,
+      "sources": [
+        {
+          "platform": "arxiv",
+          "title": "A Gauge Theory Correspondence for the Perturbed Universe",
+          "url": "https://arxiv.org/abs/2612.41190",
+          "score": 200,
+          "authors": "Yu-Cheng Wang, Jing-Rui Zhang, Tucker Manton et al.",
+          "arxivCategory": "gr-qc",
+          "publishedAt": "2026-12-24T16:07:59.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Gravitational waveforms from resonant bound orbits around a hairy Kerr black hole",
+          "url": "https://arxiv.org/abs/2612.41087",
+          "score": 200,
+          "authors": "Sen Yang, Yu-Peng Zhang, Yu-Qiang Liu et al.",
+          "arxivCategory": "gr-qc",
+          "publishedAt": "2026-12-24T14:57:25.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Identifying Subpopulations and Outliers in the GWTC-5.0 Binary Black Hole Merger Population With UMAP",
+          "url": "https://arxiv.org/abs/2612.39814",
+          "score": 200,
+          "authors": "Julius Gassert, A. J. Amsellem, I. Magaña Hernandez et al.",
+          "arxivCategory": "astro-ph.HE",
+          "publishedAt": "2026-12-24T13:20:12.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "MLP Classification of cWB Triggers for Core-Collapse Supernovae Searches with a Single LIGO Detector",
+          "url": "https://arxiv.org/abs/2612.40862",
+          "score": 200,
+          "authors": "G. M. R. Barbosa, Y. Zheng, M. Cavaglià et al.",
+          "arxivCategory": "gr-qc",
+          "publishedAt": "2026-12-24T12:04:24.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Scalar-Induced Gravitational Waves from the Reheating of Multimodal, Spinning Primordial Black Holes",
+          "url": "https://arxiv.org/abs/2612.40664",
+          "score": 200,
+          "authors": "Y. Ouchhaine, T. Toghrai, A. Daassou et al.",
+          "arxivCategory": "astro-ph.CO",
+          "publishedAt": "2026-12-24T09:31:11.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Transmission zeros and matter modes in gravitational-wave scattering by a black hole surrounded by a thin fluid shell",
+          "url": "https://arxiv.org/abs/2612.40304",
+          "score": 200,
+          "authors": "Jining Tang, Hongsheng Zhang",
+          "arxivCategory": "gr-qc",
+          "publishedAt": "2026-12-24T04:42:25.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "A New Detection Statistic for EMRI searches",
+          "url": "https://arxiv.org/abs/2612.40252",
+          "score": 200,
+          "authors": "Curt Cutler, María José Bustamante-Rosell",
+          "arxivCategory": "gr-qc",
+          "publishedAt": "2026-12-24T03:44:37.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Supermassive Black Hole--Fuzzy Dark Matter Soliton Binary System",
+          "url": "https://arxiv.org/abs/2612.39677",
+          "score": 200,
+          "authors": "Ke Wang",
+          "arxivCategory": "astro-ph.CO",
+          "publishedAt": "2026-12-23T18:26:52.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Cored or dissolved: the fate of unstable strings in $SU(2)$ gauge theories",
+          "url": "https://arxiv.org/abs/2612.39439",
+          "score": 200,
+          "authors": "Simone Blasi, Maxime Grandjean, Yu Hamada et al.",
+          "arxivCategory": "hep-ph",
+          "publishedAt": "2026-12-23T16:17:06.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Gravitational-Wave Echoes of a Hubble Drop during Inflation",
+          "url": "https://arxiv.org/abs/2612.39412",
+          "score": 200,
+          "authors": "Huilong Tian, Anna Tokareva",
+          "arxivCategory": "hep-th",
+          "publishedAt": "2026-12-23T16:05:55.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Fractional Bayes Factor in Gravitational-Wave Model Comparisons",
+          "url": "https://arxiv.org/abs/2612.40905",
+          "score": 200,
+          "authors": "Ziming Wang, Junjie Zhao, Lijing Shao",
+          "arxivCategory": "gr-qc",
+          "publishedAt": "2026-12-23T14:16:16.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Weighing Models with Gravitational Waves under Prior Uncertainty",
+          "url": "https://arxiv.org/abs/2612.40906",
+          "score": 200,
+          "authors": "Ziming Wang, Junjie Zhao, Lijing Shao",
+          "arxivCategory": "gr-qc",
+          "publishedAt": "2026-12-23T14:11:10.000Z"
+        }
+      ],
+      "relatedConceptSlugs": [
+        "atom-interferometry-for-detection-of-gravitational-waves"
+      ],
+      "resonance": 41,
+      "quadrant": "hype-cycle",
+      "resonanceSignals": {
+        "conceptDepth": 0.3868528072345416,
+        "editorial": 0.7,
+        "connections": 0,
+        "convergence": 0.05,
+        "deepTopic": 1,
+        "pantheon": 0.92,
+        "graveyard": 0
+      }
+    },
+    {
+      "slug": "black-holes",
+      "label": "Black Holes",
+      "score": 8413,
+      "delta": -2,
+      "direction": "steady",
+      "mentions": 44,
       "sources": [
         {
           "platform": "arxiv",
@@ -268,144 +400,12 @@
       }
     },
     {
-      "slug": "gravitational-waves",
-      "label": "Gravitational Waves",
-      "score": 8603,
-      "delta": 0,
-      "direction": "steady",
-      "mentions": 44,
-      "sources": [
-        {
-          "platform": "arxiv",
-          "title": "A Gauge Theory Correspondence for the Perturbed Universe",
-          "url": "https://arxiv.org/abs/2612.41190",
-          "score": 200,
-          "authors": "Yu-Cheng Wang, Jing-Rui Zhang, Tucker Manton et al.",
-          "arxivCategory": "gr-qc",
-          "publishedAt": "2026-12-24T16:07:59.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Gravitational waveforms from resonant bound orbits around a hairy Kerr black hole",
-          "url": "https://arxiv.org/abs/2612.41087",
-          "score": 200,
-          "authors": "Sen Yang, Yu-Peng Zhang, Yu-Qiang Liu et al.",
-          "arxivCategory": "gr-qc",
-          "publishedAt": "2026-12-24T14:57:25.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Identifying Subpopulations and Outliers in the GWTC-5.0 Binary Black Hole Merger Population With UMAP",
-          "url": "https://arxiv.org/abs/2612.39814",
-          "score": 200,
-          "authors": "Julius Gassert, A. J. Amsellem, I. Magaña Hernandez et al.",
-          "arxivCategory": "astro-ph.HE",
-          "publishedAt": "2026-12-24T13:20:12.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "MLP Classification of cWB Triggers for Core-Collapse Supernovae Searches with a Single LIGO Detector",
-          "url": "https://arxiv.org/abs/2612.40862",
-          "score": 200,
-          "authors": "G. M. R. Barbosa, Y. Zheng, M. Cavaglià et al.",
-          "arxivCategory": "gr-qc",
-          "publishedAt": "2026-12-24T12:04:24.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Scalar-Induced Gravitational Waves from the Reheating of Multimodal, Spinning Primordial Black Holes",
-          "url": "https://arxiv.org/abs/2612.40664",
-          "score": 200,
-          "authors": "Y. Ouchhaine, T. Toghrai, A. Daassou et al.",
-          "arxivCategory": "astro-ph.CO",
-          "publishedAt": "2026-12-24T09:31:11.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Transmission zeros and matter modes in gravitational-wave scattering by a black hole surrounded by a thin fluid shell",
-          "url": "https://arxiv.org/abs/2612.40304",
-          "score": 200,
-          "authors": "Jining Tang, Hongsheng Zhang",
-          "arxivCategory": "gr-qc",
-          "publishedAt": "2026-12-24T04:42:25.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "A New Detection Statistic for EMRI searches",
-          "url": "https://arxiv.org/abs/2612.40252",
-          "score": 200,
-          "authors": "Curt Cutler, María José Bustamante-Rosell",
-          "arxivCategory": "gr-qc",
-          "publishedAt": "2026-12-24T03:44:37.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Supermassive Black Hole--Fuzzy Dark Matter Soliton Binary System",
-          "url": "https://arxiv.org/abs/2612.39677",
-          "score": 200,
-          "authors": "Ke Wang",
-          "arxivCategory": "astro-ph.CO",
-          "publishedAt": "2026-12-23T18:26:52.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Cored or dissolved: the fate of unstable strings in $SU(2)$ gauge theories",
-          "url": "https://arxiv.org/abs/2612.39439",
-          "score": 200,
-          "authors": "Simone Blasi, Maxime Grandjean, Yu Hamada et al.",
-          "arxivCategory": "hep-ph",
-          "publishedAt": "2026-12-23T16:17:06.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Gravitational-Wave Echoes of a Hubble Drop during Inflation",
-          "url": "https://arxiv.org/abs/2612.39412",
-          "score": 200,
-          "authors": "Huilong Tian, Anna Tokareva",
-          "arxivCategory": "hep-th",
-          "publishedAt": "2026-12-23T16:05:55.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Fractional Bayes Factor in Gravitational-Wave Model Comparisons",
-          "url": "https://arxiv.org/abs/2612.40905",
-          "score": 200,
-          "authors": "Ziming Wang, Junjie Zhao, Lijing Shao",
-          "arxivCategory": "gr-qc",
-          "publishedAt": "2026-12-23T14:16:16.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Weighing Models with Gravitational Waves under Prior Uncertainty",
-          "url": "https://arxiv.org/abs/2612.40906",
-          "score": 200,
-          "authors": "Ziming Wang, Junjie Zhao, Lijing Shao",
-          "arxivCategory": "gr-qc",
-          "publishedAt": "2026-12-23T14:11:10.000Z"
-        }
-      ],
-      "relatedConceptSlugs": [
-        "atom-interferometry-for-detection-of-gravitational-waves"
-      ],
-      "resonance": 41,
-      "quadrant": "hype-cycle",
-      "resonanceSignals": {
-        "conceptDepth": 0.3868528072345416,
-        "editorial": 0.7,
-        "connections": 0,
-        "convergence": 0.05,
-        "deepTopic": 1,
-        "pantheon": 0.92,
-        "graveyard": 0
-      }
-    },
-    {
       "slug": "quantum-computing",
       "label": "Quantum Computing",
-      "score": 7215,
+      "score": 7210,
       "delta": 0,
       "direction": "steady",
-      "mentions": 41,
+      "mentions": 40,
       "sources": [
         {
           "platform": "arxiv",
@@ -929,10 +929,10 @@
     {
       "slug": "cosmology",
       "label": "Cosmology",
-      "score": 6000,
-      "delta": 0,
+      "score": 5800,
+      "delta": -3,
       "direction": "steady",
-      "mentions": 30,
+      "mentions": 29,
       "sources": [
         {
           "platform": "arxiv",
@@ -1326,16 +1326,16 @@
     {
       "slug": "starship",
       "label": "Starship & SpaceX",
-      "score": 2788,
-      "delta": 0,
+      "score": 2846,
+      "delta": 2,
       "direction": "steady",
-      "mentions": 30,
+      "mentions": 31,
       "sources": [
         {
           "platform": "hackernews",
           "title": "Starship Caught",
           "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-          "score": 1709,
+          "score": 1710,
           "author": "iamronaldo",
           "commentCount": 1074,
           "publishedAt": "2026-12-22T19:46:26.000Z"
@@ -1378,6 +1378,15 @@
         },
         {
           "platform": "hackernews",
+          "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+          "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+          "score": 56,
+          "author": "ersinesen",
+          "commentCount": 7,
+          "publishedAt": "2026-12-28T13:07:00.000Z"
+        },
+        {
+          "platform": "hackernews",
           "title": "SpaceX is training a 3.6T looped model on 220k GB300s",
           "url": "https://twitter.com/elonmusk/status/2136508265571721228",
           "score": 39,
@@ -1405,6 +1414,15 @@
         },
         {
           "platform": "hackernews",
+          "title": "The night sky will change dramatically if SpaceX launches 1M AI data centers",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
+          "score": 23,
+          "author": "jaredwiener",
+          "commentCount": 13,
+          "publishedAt": "2026-12-26T04:47:39.000Z"
+        },
+        {
+          "platform": "hackernews",
           "title": "SpaceX Acknowledges Throttling Ukraine Drone Forces",
           "url": "https://www.wsj.com/world/spacex-acknowledges-throttling-ukraine-drone-forces-1816b5be",
           "score": 23,
@@ -1414,30 +1432,12 @@
         },
         {
           "platform": "hackernews",
-          "title": "The night sky will change dramatically if SpaceX launches 1M AI data centers",
-          "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
-          "score": 22,
-          "author": "jaredwiener",
-          "commentCount": 13,
-          "publishedAt": "2026-12-26T04:47:39.000Z"
-        },
-        {
-          "platform": "hackernews",
           "title": "SpaceX employee dies by suicide after 80-hour work weeks: lawsuit",
           "url": "https://nypost.com/2026/12/23/us-news/spacex-employee-dies-by-suicide-after-80-hour-work-weeks-forced-him-to-miss-doctors-appointments-lawsuit/",
-          "score": 19,
+          "score": 20,
           "author": "SilverElfin",
           "commentCount": 3,
           "publishedAt": "2026-12-24T04:07:44.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-          "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
-          "score": 19,
-          "author": "uxhacker",
-          "commentCount": 2,
-          "publishedAt": "2026-12-23T19:44:54.000Z"
         }
       ],
       "relatedConceptSlugs": [
@@ -1593,7 +1593,7 @@
       "slug": "fusion-propulsion",
       "label": "Fusion Propulsion",
       "score": 2400,
-      "delta": -8,
+      "delta": 0,
       "direction": "steady",
       "mentions": 12,
       "sources": [
@@ -1724,94 +1724,6 @@
       }
     },
     {
-      "slug": "artemis",
-      "label": "Artemis & Lunar Return",
-      "score": 1400,
-      "delta": 0,
-      "direction": "steady",
-      "mentions": 7,
-      "sources": [
-        {
-          "platform": "arxiv",
-          "title": "Apollo 17 radio measurements test lunar subsurface models for Dark Ages 21-cm experiments",
-          "url": "https://arxiv.org/abs/2611.40687",
-          "score": 200,
-          "authors": "Paramita Dasgupta",
-          "arxivCategory": "astro-ph.IM",
-          "publishedAt": "2026-11-30T08:37:47.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Lunar regolith effects on low-frequency antennas for Dark Ages 21-cm measurements: a self-consistent layered-medium model tested against Apollo 17 data",
-          "url": "https://arxiv.org/abs/2611.38758",
-          "score": 200,
-          "authors": "Paramita Dasgupta",
-          "arxivCategory": "astro-ph.IM",
-          "publishedAt": "2026-11-28T11:42:47.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Information-Driven Design of Cislunar Orbital Architectures for Lunar Surface Observation",
-          "url": "https://arxiv.org/abs/2612.34934",
-          "score": 200,
-          "authors": "Vivek Muralidharan, Smriti Nandan Paul",
-          "arxivCategory": "physics.space-ph",
-          "publishedAt": "2026-12-21T14:47:29.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "A Generative Framework for Angles-only Cislunar Orbit Determination",
-          "url": "https://arxiv.org/abs/2612.27035",
-          "score": 200,
-          "authors": "Walther Litteri, Massimiliano Vasile",
-          "arxivCategory": "cs.LG",
-          "publishedAt": "2026-12-16T17:40:35.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Reachability Informed Solar Sailing in the Earth-Moon System",
-          "url": "https://arxiv.org/abs/2612.20359",
-          "score": 200,
-          "authors": "Zachary K. Funke, Marcus J. Holzinger",
-          "arxivCategory": "math.OC",
-          "publishedAt": "2026-12-13T02:00:52.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Frame dependence of transient eigenvalue excursions of periodic orbits and the Conley-Zehnder index",
-          "url": "https://arxiv.org/abs/2612.03274",
-          "score": 200,
-          "authors": "Fu-Yuen Hsiao",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-02T06:50:45.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "End-of-life Disposal Dynamics Assessment for Lunar Distant Retrograde Orbits",
-          "url": "https://arxiv.org/abs/2611.38797",
-          "score": 200,
-          "authors": "Yongjie Chen, Yue Wang, Haichao Gui",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-11-28T12:54:25.000Z"
-        }
-      ],
-      "relatedConceptSlugs": [
-        "mycotecture",
-        "regolith-adaptive-modification-systems"
-      ],
-      "resonance": 52,
-      "quadrant": "sleeping-giant",
-      "resonanceSignals": {
-        "conceptDepth": 0.7737056144690831,
-        "editorial": 1,
-        "connections": 0,
-        "convergence": 0.025,
-        "deepTopic": 0.8,
-        "pantheon": 0.08,
-        "graveyard": 0
-      }
-    },
-    {
       "slug": "astrobiology",
       "label": "Astrobiology",
       "score": 1400,
@@ -1900,9 +1812,79 @@
       }
     },
     {
+      "slug": "artemis",
+      "label": "Artemis & Lunar Return",
+      "score": 1000,
+      "delta": -29,
+      "direction": "down",
+      "mentions": 5,
+      "sources": [
+        {
+          "platform": "arxiv",
+          "title": "Apollo 17 radio measurements test lunar subsurface models for Dark Ages 21-cm experiments",
+          "url": "https://arxiv.org/abs/2611.40687",
+          "score": 200,
+          "authors": "Paramita Dasgupta",
+          "arxivCategory": "astro-ph.IM",
+          "publishedAt": "2026-11-30T08:37:47.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Information-Driven Design of Cislunar Orbital Architectures for Lunar Surface Observation",
+          "url": "https://arxiv.org/abs/2612.34934",
+          "score": 200,
+          "authors": "Vivek Muralidharan, Smriti Nandan Paul",
+          "arxivCategory": "physics.space-ph",
+          "publishedAt": "2026-12-21T14:47:29.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "A Generative Framework for Angles-only Cislunar Orbit Determination",
+          "url": "https://arxiv.org/abs/2612.27035",
+          "score": 200,
+          "authors": "Walther Litteri, Massimiliano Vasile",
+          "arxivCategory": "cs.LG",
+          "publishedAt": "2026-12-16T17:40:35.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Reachability Informed Solar Sailing in the Earth-Moon System",
+          "url": "https://arxiv.org/abs/2612.20359",
+          "score": 200,
+          "authors": "Zachary K. Funke, Marcus J. Holzinger",
+          "arxivCategory": "math.OC",
+          "publishedAt": "2026-12-13T02:00:52.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Frame dependence of transient eigenvalue excursions of periodic orbits and the Conley-Zehnder index",
+          "url": "https://arxiv.org/abs/2612.03274",
+          "score": 200,
+          "authors": "Fu-Yuen Hsiao",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-12-02T06:50:45.000Z"
+        }
+      ],
+      "relatedConceptSlugs": [
+        "mycotecture",
+        "regolith-adaptive-modification-systems"
+      ],
+      "resonance": 52,
+      "quadrant": "sleeping-giant",
+      "resonanceSignals": {
+        "conceptDepth": 0.7737056144690831,
+        "editorial": 1,
+        "connections": 0,
+        "convergence": 0.025,
+        "deepTopic": 0.8,
+        "pantheon": 0.08,
+        "graveyard": 0
+      }
+    },
+    {
       "slug": "starlink",
       "label": "Starlink & Satellite Internet",
-      "score": 877,
+      "score": 880,
       "delta": -1,
       "direction": "steady",
       "mentions": 9,
@@ -1956,10 +1938,19 @@
           "platform": "hackernews",
           "title": "Musk Blasts House Democrat as Traitor to the United States over Starlink Probe",
           "url": "https://thehill.com/policy/defense/6301959-elon-musk-jimmy-panetta-traitor-starlink/",
-          "score": 18,
+          "score": 19,
           "author": "vrganj",
           "commentCount": 6,
           "publishedAt": "2026-12-25T23:52:41.000Z"
+        },
+        {
+          "platform": "hackernews",
+          "title": "Starlink hacked: TU Wien students take full control of the satellite dish",
+          "url": "https://www.tuwien.at/en/tu-wien/news/news-articles/news/starlink-gehackt-studierende-der-tu-wien-uebernehmen-die-volle-kontrolle-ueber-die-satellitenantenne",
+          "score": 3,
+          "author": "Extreme_Tough",
+          "commentCount": 0,
+          "publishedAt": "2026-12-28T13:09:57.000Z"
         },
         {
           "platform": "hackernews",
@@ -1978,23 +1969,6 @@
           "author": "fhk",
           "commentCount": 0,
           "publishedAt": "2026-12-23T05:31:04.000Z"
-        },
-        {
-          "platform": "youtube",
-          "title": "Is Starlink a Secret Radar Constellation [video]",
-          "url": "https://www.youtube.com/watch?v=jbp3kdJZ1_A",
-          "score": 1,
-          "thumbnail": "https://img.youtube.com/vi/jbp3kdJZ1_A/mqdefault.jpg",
-          "publishedAt": "2026-12-20T22:40:49.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "Is Starlink a Secret Radar Constellation [video]",
-          "url": "https://www.youtube.com/watch?v=jbp3kdJZ1_A",
-          "score": 1,
-          "author": "alacritas0",
-          "commentCount": 0,
-          "publishedAt": "2026-12-20T22:40:49.000Z"
         }
       ],
       "relatedConceptSlugs": [
@@ -2136,18 +2110,18 @@
     {
       "slug": "warp-drives",
       "label": "Warp Drives & Exotic Physics",
-      "score": 506,
-      "delta": 78,
-      "direction": "up",
-      "mentions": 6,
+      "score": 517,
+      "delta": 10,
+      "direction": "steady",
+      "mentions": 7,
       "sources": [
         {
           "platform": "hackernews",
           "title": "C/C++: Faster Than Light Compiler",
           "url": "https://rysana.com/ftlc",
-          "score": 209,
+          "score": 219,
           "author": "magoghm",
-          "commentCount": 173,
+          "commentCount": 184,
           "publishedAt": "2026-12-26T20:23:20.000Z"
         },
         {
@@ -2165,7 +2139,7 @@
           "url": "https://github.com/rysana-os/ftlc",
           "score": 83,
           "author": "sean_pedersen",
-          "commentCount": 82,
+          "commentCount": 84,
           "publishedAt": "2026-12-26T02:35:56.000Z"
         },
         {
@@ -2192,8 +2166,17 @@
           "url": "https://rysana.com/ftlc",
           "score": 4,
           "author": "judiisis",
-          "commentCount": 13,
+          "commentCount": 15,
           "publishedAt": "2026-12-26T10:07:33.000Z"
+        },
+        {
+          "platform": "hackernews",
+          "title": "FTLC, the Faster Than Light Compiler",
+          "url": "https://twitter.com/Rysana/status/2136552385015349402",
+          "score": 1,
+          "author": "ljosifov",
+          "commentCount": 0,
+          "publishedAt": "2026-12-28T14:20:35.000Z"
         }
       ],
       "relatedConceptSlugs": [
@@ -2216,8 +2199,8 @@
       "slug": "mars",
       "label": "Mars Exploration",
       "score": 413,
-      "delta": -33,
-      "direction": "down",
+      "delta": 0,
+      "direction": "steady",
       "mentions": 4,
       "sources": [
         {
