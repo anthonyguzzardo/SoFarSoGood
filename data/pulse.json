@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T13:28:07.626Z",
+  "generatedAt": "2026-12-30T23:23:55.223Z",
   "topics": [
     {
       "slug": "nanotechnology",
@@ -270,7 +270,7 @@
       "slug": "black-holes",
       "label": "Black Holes",
       "score": 8417,
-      "delta": 0,
+      "delta": 2,
       "direction": "steady",
       "mentions": 45,
       "sources": [
@@ -402,10 +402,10 @@
     {
       "slug": "quantum-computing",
       "label": "Quantum Computing",
-      "score": 7607,
+      "score": 7602,
       "delta": -10,
       "direction": "steady",
-      "mentions": 41,
+      "mentions": 40,
       "sources": [
         {
           "platform": "arxiv",
@@ -534,10 +534,10 @@
     {
       "slug": "space-telescopes",
       "label": "Space Telescopes",
-      "score": 7600,
-      "delta": 0,
+      "score": 7400,
+      "delta": -3,
       "direction": "steady",
-      "mentions": 38,
+      "mentions": 37,
       "sources": [
         {
           "platform": "arxiv",
@@ -667,11 +667,20 @@
     {
       "slug": "condensed-matter",
       "label": "Condensed Matter",
-      "score": 6325,
-      "delta": 3,
+      "score": 6535,
+      "delta": 7,
       "direction": "steady",
-      "mentions": 34,
+      "mentions": 35,
       "sources": [
+        {
+          "platform": "hackernews",
+          "title": "Withings' reverses banning GrapheneOS after pressure",
+          "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
+          "score": 206,
+          "author": "privacyishuman",
+          "commentCount": 54,
+          "publishedAt": "2026-12-30T17:30:17.000Z"
+        },
         {
           "platform": "arxiv",
           "title": "Electrical control of amplitude and phase in graphene-superconductor terahertz nanoplasmonic waveguide modulators",
@@ -770,15 +779,6 @@
           "authors": "Mark Johnston, Emilie Huffman",
           "arxivCategory": "cond-mat.str-el",
           "publishedAt": "2026-12-23T19:00:01.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Harmonic signatures of altermagnetic bond order in the planar Hall effect at a topological insulator--altermagnet interface",
-          "url": "https://arxiv.org/abs/2612.36703",
-          "score": 200,
-          "authors": "Juhi Singh, Narayan Mohanta",
-          "arxivCategory": "cond-mat.mes-hall",
-          "publishedAt": "2026-12-22T10:19:15.000Z"
         }
       ],
       "relatedConceptSlugs": [
@@ -799,7 +799,7 @@
     {
       "slug": "particle-physics",
       "label": "Particle Physics",
-      "score": 6202,
+      "score": 6203,
       "delta": 0,
       "direction": "steady",
       "mentions": 32,
@@ -1326,8 +1326,8 @@
     {
       "slug": "exoplanets",
       "label": "Exoplanets",
-      "score": 2881,
-      "delta": 3,
+      "score": 2882,
+      "delta": 1,
       "direction": "steady",
       "mentions": 17,
       "sources": [
@@ -1459,10 +1459,10 @@
     {
       "slug": "fusion-propulsion",
       "label": "Fusion Propulsion",
-      "score": 2400,
-      "delta": 0,
-      "direction": "steady",
-      "mentions": 12,
+      "score": 2000,
+      "delta": -17,
+      "direction": "down",
+      "mentions": 10,
       "sources": [
         {
           "platform": "arxiv",
@@ -1511,15 +1511,6 @@
         },
         {
           "platform": "arxiv",
-          "title": "High-yield design options for a next-generation indirect-drive inertial confinement fusion facility",
-          "url": "https://arxiv.org/abs/2612.00400",
-          "score": 200,
-          "authors": "C. R. Weber, D. S. Clark, S. Davidovits et al.",
-          "arxivCategory": "physics.plasm-ph",
-          "publishedAt": "2026-11-30T21:32:37.000Z"
-        },
-        {
-          "platform": "arxiv",
           "title": "Bootstrap Neural PDE Solvers for Efficient Simulation of Magnetically Confined Plasmas",
           "url": "https://arxiv.org/abs/2612.35024",
           "score": 200,
@@ -1562,15 +1553,6 @@
           "authors": "Gerald Gutenbrunner, Andreas Radler, Gianluca Galletti et al.",
           "arxivCategory": "physics.plasm-ph",
           "publishedAt": "2026-12-01T10:02:37.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Quantum theory and limits of adiabatic guiding-center control",
-          "url": "https://arxiv.org/abs/2611.41911",
-          "score": 200,
-          "authors": "Wonyong Chung",
-          "arxivCategory": "quant-ph",
-          "publishedAt": "2026-11-30T18:59:53.000Z"
         }
       ],
       "relatedConceptSlugs": [
@@ -1591,90 +1573,135 @@
       }
     },
     {
-      "slug": "astrobiology",
-      "label": "Astrobiology",
-      "score": 1400,
-      "delta": 0,
-      "direction": "steady",
-      "mentions": 7,
+      "slug": "starship",
+      "label": "Starship & SpaceX",
+      "score": 1266,
+      "delta": 42,
+      "direction": "up",
+      "mentions": 22,
       "sources": [
         {
-          "platform": "arxiv",
-          "title": "A unified theory of vitality and intelligence across contexts and scales",
-          "url": "https://arxiv.org/abs/2612.27666",
-          "score": 200,
-          "authors": "Nevio Dubbini",
-          "arxivCategory": "q-bio.PE",
-          "publishedAt": "2026-12-17T00:01:58.000Z"
+          "platform": "hackernews",
+          "title": "SpaceX used Anthropic AI to train Grok",
+          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+          "score": 403,
+          "author": "mraniki",
+          "commentCount": 346,
+          "publishedAt": "2026-12-30T18:09:34.000Z"
+        },
+        {
+          "platform": "hackernews",
+          "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+          "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+          "score": 321,
+          "author": "ersinesen",
+          "commentCount": 136,
+          "publishedAt": "2026-12-28T13:07:00.000Z"
         },
         {
           "platform": "arxiv",
-          "title": "Comparing the Standards of Evidence for Recent Life Detection Claims",
-          "url": "https://arxiv.org/abs/2612.31440",
+          "title": "Semi-analytical powered-landing guidance with two-level thrust switching and attitude smoothness",
+          "url": "https://arxiv.org/abs/2612.10743",
           "score": 200,
-          "authors": "Jacob Haqq-Misra",
-          "arxivCategory": "astro-ph.IM",
-          "publishedAt": "2026-12-18T14:00:02.000Z"
+          "authors": "WenBo Li, Dai Shen, JiChao Tian et al.",
+          "arxivCategory": "math.OC",
+          "publishedAt": "2026-12-07T10:03:25.000Z"
         },
         {
-          "platform": "arxiv",
-          "title": "Orbit Recovery and Demographics from a Simulated Exo-Earth Survey with the Habitable Worlds Observatory",
-          "url": "https://arxiv.org/abs/2612.29930",
-          "score": 200,
-          "authors": "Asif Abbas, Eric L Nielsen, Bruce Macintosh et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-18T02:56:27.000Z"
+          "platform": "hackernews",
+          "title": "SpaceX employee died after pressured to work 80 hrs/wk, denied medical leave",
+          "url": "https://www.nbcnews.com/news/us-news/spacex-employee-died-pressured-work-80-hours-week-denied-medical-leave-rcna616169",
+          "score": 81,
+          "author": "randycupertino",
+          "commentCount": 22,
+          "publishedAt": "2026-12-24T16:31:38.000Z"
         },
         {
-          "platform": "arxiv",
-          "title": "Atmospheric hydrogen and carbon monoxide sinks as potential biosignatures on Mars",
-          "url": "https://arxiv.org/abs/2612.13446",
-          "score": 200,
-          "authors": "Jan Spacek",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-08T16:13:15.000Z"
+          "platform": "hackernews",
+          "title": "SpaceX is training a 3.6T looped model on 220k GB300s",
+          "url": "https://twitter.com/elonmusk/status/2136508265571721228",
+          "score": 39,
+          "author": "ksemianov",
+          "commentCount": 17,
+          "publishedAt": "2026-12-26T01:23:46.000Z"
         },
         {
-          "platform": "arxiv",
-          "title": "Extraterrestrial Silence within 100 Light Years Despite Earth's Detectable Biosphere",
-          "url": "https://arxiv.org/abs/2612.12114",
-          "score": 200,
-          "authors": "Geoffrey W. Marcy",
-          "arxivCategory": "physics.pop-ph",
-          "publishedAt": "2026-12-07T21:31:17.000Z"
+          "platform": "hackernews",
+          "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
+          "url": "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/",
+          "score": 35,
+          "author": "xqcgrek2",
+          "commentCount": 0,
+          "publishedAt": "2026-12-25T14:17:42.000Z"
         },
         {
-          "platform": "arxiv",
-          "title": "The Circumbinary Disk of HD 34700A: III. Methanol and formaldehyde line detections",
-          "url": "https://arxiv.org/abs/2612.17295",
-          "score": 200,
-          "authors": "J. Stadler, C. Hernández-Vera, M. Benisty et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-10T18:51:00.000Z"
+          "platform": "hackernews",
+          "title": "Elon Musk is 'highly confident' SpaceX will land humans on Mars by 2026 (2020)",
+          "url": "https://www.cnbc.com/2020/12/01/elon-musk-highly-confident-spacex-will-land-humans-on-mars-by-2026.html",
+          "score": 26,
+          "author": "u1hcw9nx",
+          "commentCount": 5,
+          "publishedAt": "2026-12-29T23:11:35.000Z"
         },
         {
-          "platform": "arxiv",
-          "title": "From Little Red Dots to Living Worlds: Following the First Prebiotic Molecules Through Cosmic Time",
-          "url": "https://arxiv.org/abs/2611.41482",
-          "score": 200,
-          "authors": "Yu Wang, Remo Ruffini, Giorgio Sonnino",
-          "arxivCategory": "astro-ph.GA",
-          "publishedAt": "2026-11-30T15:59:50.000Z"
+          "platform": "hackernews",
+          "title": "SpaceX reportedly used Anthropic's models to train Grok without permission",
+          "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/",
+          "score": 26,
+          "author": "s_u_d_o",
+          "commentCount": 4,
+          "publishedAt": "2026-12-30T19:30:25.000Z"
+        },
+        {
+          "platform": "hackernews",
+          "title": "The night sky will change dramatically if SpaceX launches 1M AI data centers",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
+          "score": 23,
+          "author": "jaredwiener",
+          "commentCount": 13,
+          "publishedAt": "2026-12-26T04:47:39.000Z"
+        },
+        {
+          "platform": "hackernews",
+          "title": "SpaceX employee dies by suicide after 80-hour work weeks: lawsuit",
+          "url": "https://nypost.com/2026/12/23/us-news/spacex-employee-dies-by-suicide-after-80-hour-work-weeks-forced-him-to-miss-doctors-appointments-lawsuit/",
+          "score": 20,
+          "author": "SilverElfin",
+          "commentCount": 3,
+          "publishedAt": "2026-12-24T04:07:44.000Z"
+        },
+        {
+          "platform": "hackernews",
+          "title": "SpaceX and Tesla Lose Anthropic Access After Covertly Lifting Models: NYT",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt",
+          "score": 18,
+          "author": "keltex",
+          "commentCount": 4,
+          "publishedAt": "2026-12-30T16:32:34.000Z"
+        },
+        {
+          "platform": "hackernews",
+          "title": "SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+          "url": "https://www.bbc.com/news/articles/cxyvv777r1rdo",
+          "score": 16,
+          "author": "jethronethro",
+          "commentCount": 4,
+          "publishedAt": "2026-12-24T20:32:29.000Z"
         }
       ],
       "relatedConceptSlugs": [
-        "astropharmacy",
-        "venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology"
+        "extraterrestrial-regolith-derived-atmospheric-entry-heat-shields",
+        "phase-i-final-report-nasa-institute-for-advanced-concepts-combined-heat-shield-a"
       ],
-      "resonance": 53,
-      "quadrant": "sleeping-giant",
+      "resonance": 43,
+      "quadrant": "dead-zone",
       "resonanceSignals": {
         "conceptDepth": 0.5113915944693856,
-        "editorial": 1,
-        "connections": 0.3333333333333333,
-        "convergence": 0.275,
-        "deepTopic": 0.8,
-        "pantheon": 0.08,
+        "editorial": 0.4,
+        "connections": 0,
+        "convergence": 0.35,
+        "deepTopic": 1,
+        "pantheon": 0.92,
         "graveyard": 0
       }
     },
@@ -1758,145 +1785,91 @@
       }
     },
     {
-      "slug": "starship",
-      "label": "Starship & SpaceX",
-      "score": 878,
-      "delta": -67,
-      "direction": "down",
-      "mentions": 22,
+      "slug": "astrobiology",
+      "label": "Astrobiology",
+      "score": 1200,
+      "delta": -14,
+      "direction": "steady",
+      "mentions": 6,
       "sources": [
         {
-          "platform": "hackernews",
-          "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
-          "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
-          "score": 320,
-          "author": "ersinesen",
-          "commentCount": 131,
-          "publishedAt": "2026-12-28T13:07:00.000Z"
+          "platform": "arxiv",
+          "title": "A unified theory of vitality and intelligence across contexts and scales",
+          "url": "https://arxiv.org/abs/2612.27666",
+          "score": 200,
+          "authors": "Nevio Dubbini",
+          "arxivCategory": "q-bio.PE",
+          "publishedAt": "2026-12-17T00:01:58.000Z"
         },
         {
           "platform": "arxiv",
-          "title": "Semi-analytical powered-landing guidance with two-level thrust switching and attitude smoothness",
-          "url": "https://arxiv.org/abs/2612.10743",
+          "title": "Comparing the Standards of Evidence for Recent Life Detection Claims",
+          "url": "https://arxiv.org/abs/2612.31440",
           "score": 200,
-          "authors": "WenBo Li, Dai Shen, JiChao Tian et al.",
-          "arxivCategory": "math.OC",
-          "publishedAt": "2026-12-07T10:03:25.000Z"
+          "authors": "Jacob Haqq-Misra",
+          "arxivCategory": "astro-ph.IM",
+          "publishedAt": "2026-12-18T14:00:02.000Z"
         },
         {
-          "platform": "hackernews",
-          "title": "SpaceX employee died after pressured to work 80 hrs/wk, denied medical leave",
-          "url": "https://www.nbcnews.com/news/us-news/spacex-employee-died-pressured-work-80-hours-week-denied-medical-leave-rcna616169",
-          "score": 81,
-          "author": "randycupertino",
-          "commentCount": 22,
-          "publishedAt": "2026-12-24T16:31:38.000Z"
+          "platform": "arxiv",
+          "title": "Orbit Recovery and Demographics from a Simulated Exo-Earth Survey with the Habitable Worlds Observatory",
+          "url": "https://arxiv.org/abs/2612.29930",
+          "score": 200,
+          "authors": "Asif Abbas, Eric L Nielsen, Bruce Macintosh et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-12-18T02:56:27.000Z"
         },
         {
-          "platform": "hackernews",
-          "title": "SpaceX is training a 3.6T looped model on 220k GB300s",
-          "url": "https://twitter.com/elonmusk/status/2136508265571721228",
-          "score": 39,
-          "author": "ksemianov",
-          "commentCount": 17,
-          "publishedAt": "2026-12-26T01:23:46.000Z"
+          "platform": "arxiv",
+          "title": "Atmospheric hydrogen and carbon monoxide sinks as potential biosignatures on Mars",
+          "url": "https://arxiv.org/abs/2612.13446",
+          "score": 200,
+          "authors": "Jan Spacek",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-12-08T16:13:15.000Z"
         },
         {
-          "platform": "hackernews",
-          "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
-          "url": "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/",
-          "score": 35,
-          "author": "xqcgrek2",
-          "commentCount": 0,
-          "publishedAt": "2026-12-25T14:17:42.000Z"
+          "platform": "arxiv",
+          "title": "Extraterrestrial Silence within 100 Light Years Despite Earth's Detectable Biosphere",
+          "url": "https://arxiv.org/abs/2612.12114",
+          "score": 200,
+          "authors": "Geoffrey W. Marcy",
+          "arxivCategory": "physics.pop-ph",
+          "publishedAt": "2026-12-07T21:31:17.000Z"
         },
         {
-          "platform": "hackernews",
-          "title": "The night sky will change dramatically if SpaceX launches 1M AI data centers",
-          "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
-          "score": 23,
-          "author": "jaredwiener",
-          "commentCount": 13,
-          "publishedAt": "2026-12-26T04:47:39.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "SpaceX Acknowledges Throttling Ukraine Drone Forces",
-          "url": "https://www.wsj.com/world/spacex-acknowledges-throttling-ukraine-drone-forces-1816b5be",
-          "score": 23,
-          "author": "clcaev",
-          "commentCount": 2,
-          "publishedAt": "2026-12-23T19:28:36.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "Elon Musk is 'highly confident' SpaceX will land humans on Mars by 2026 (2020)",
-          "url": "https://www.cnbc.com/2020/12/01/elon-musk-highly-confident-spacex-will-land-humans-on-mars-by-2026.html",
-          "score": 21,
-          "author": "u1hcw9nx",
-          "commentCount": 4,
-          "publishedAt": "2026-12-29T23:11:35.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "SpaceX employee dies by suicide after 80-hour work weeks: lawsuit",
-          "url": "https://nypost.com/2026/12/23/us-news/spacex-employee-dies-by-suicide-after-80-hour-work-weeks-forced-him-to-miss-doctors-appointments-lawsuit/",
-          "score": 20,
-          "author": "SilverElfin",
-          "commentCount": 3,
-          "publishedAt": "2026-12-24T04:07:44.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-          "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
-          "score": 19,
-          "author": "uxhacker",
-          "commentCount": 2,
-          "publishedAt": "2026-12-23T19:44:54.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "Musks SpaceX: Ukraine Starlink use Restricted over attack drones against Russia",
-          "url": "https://www.cnn.com/2026/12/23/politics/spacex-says-restricted-ukraine-starlink-drones-russia",
-          "score": 18,
-          "author": "jacquesm",
-          "commentCount": 1,
-          "publishedAt": "2026-12-23T21:21:03.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-          "url": "https://www.bbc.com/news/articles/cxyvv777r1rdo",
-          "score": 16,
-          "author": "jethronethro",
-          "commentCount": 4,
-          "publishedAt": "2026-12-24T20:32:29.000Z"
+          "platform": "arxiv",
+          "title": "The Circumbinary Disk of HD 34700A: III. Methanol and formaldehyde line detections",
+          "url": "https://arxiv.org/abs/2612.17295",
+          "score": 200,
+          "authors": "J. Stadler, C. Hernández-Vera, M. Benisty et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-12-10T18:51:00.000Z"
         }
       ],
       "relatedConceptSlugs": [
-        "extraterrestrial-regolith-derived-atmospheric-entry-heat-shields",
-        "phase-i-final-report-nasa-institute-for-advanced-concepts-combined-heat-shield-a"
+        "astropharmacy",
+        "venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology"
       ],
-      "resonance": 43,
-      "quadrant": "dead-zone",
+      "resonance": 53,
+      "quadrant": "sleeping-giant",
       "resonanceSignals": {
         "conceptDepth": 0.5113915944693856,
-        "editorial": 0.4,
-        "connections": 0,
-        "convergence": 0.35,
-        "deepTopic": 1,
-        "pantheon": 0.92,
+        "editorial": 1,
+        "connections": 0.3333333333333333,
+        "convergence": 0.275,
+        "deepTopic": 0.8,
+        "pantheon": 0.08,
         "graveyard": 0
       }
     },
     {
       "slug": "starlink",
       "label": "Starlink & Satellite Internet",
-      "score": 878,
-      "delta": 0,
+      "score": 835,
+      "delta": -5,
       "direction": "steady",
-      "mentions": 8,
+      "mentions": 9,
       "sources": [
         {
           "platform": "arxiv",
@@ -1936,21 +1909,21 @@
         },
         {
           "platform": "hackernews",
-          "title": "Starshield and Starlink in Ukraine",
-          "url": "https://www.spacex.com/updates",
-          "score": 52,
-          "author": "defly",
-          "commentCount": 11,
-          "publishedAt": "2026-12-23T20:11:41.000Z"
-        },
-        {
-          "platform": "hackernews",
           "title": "Musk Blasts House Democrat as Traitor to the United States over Starlink Probe",
           "url": "https://thehill.com/policy/defense/6301959-elon-musk-jimmy-panetta-traitor-starlink/",
           "score": 19,
           "author": "vrganj",
           "commentCount": 6,
           "publishedAt": "2026-12-25T23:52:41.000Z"
+        },
+        {
+          "platform": "hackernews",
+          "title": "Starlink Dish Hacked by Two Students Through an Ordinary Ethernet Cable",
+          "url": "https://www.gadgetreview.com/starlink-dish-hacked-by-two-students-through-an-ordinary-ethernet-cable",
+          "score": 7,
+          "author": "jonbaer",
+          "commentCount": 1,
+          "publishedAt": "2026-12-30T14:20:55.000Z"
         },
         {
           "platform": "hackernews",
@@ -1969,6 +1942,15 @@
           "author": "hannakrause",
           "commentCount": 0,
           "publishedAt": "2026-12-26T10:07:00.000Z"
+        },
+        {
+          "platform": "hackernews",
+          "title": "Kremlin Warned Musk That Starlink Satellites Could Become Targets",
+          "url": "https://circleid.com/posts/kremlin-warned-musk-that-starlink-satellites-could-become-targets-wsj-reports",
+          "score": 2,
+          "author": "speckx",
+          "commentCount": 0,
+          "publishedAt": "2026-12-30T16:18:09.000Z"
         }
       ],
       "relatedConceptSlugs": [
@@ -2111,7 +2093,7 @@
       "slug": "warp-drives",
       "label": "Warp Drives & Exotic Physics",
       "score": 533,
-      "delta": 1,
+      "delta": 0,
       "direction": "steady",
       "mentions": 7,
       "sources": [
@@ -2121,7 +2103,7 @@
           "url": "https://rysana.com/ftlc",
           "score": 229,
           "author": "magoghm",
-          "commentCount": 192,
+          "commentCount": 196,
           "publishedAt": "2026-12-26T20:23:20.000Z"
         },
         {
@@ -2139,7 +2121,7 @@
           "url": "https://github.com/rysana-os/ftlc",
           "score": 87,
           "author": "sean_pedersen",
-          "commentCount": 84,
+          "commentCount": 85,
           "publishedAt": "2026-12-26T02:35:56.000Z"
         },
         {
