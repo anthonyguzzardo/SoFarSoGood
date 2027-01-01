@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-31T13:44:57.638Z",
+  "generatedAt": "2026-12-31T23:17:14.546Z",
   "topics": [
     {
       "slug": "nanotechnology",
       "label": "Nanotechnology & Metamaterials",
-      "score": 9002,
+      "score": 9015,
       "delta": 0,
       "direction": "steady",
       "mentions": 46,
@@ -269,10 +269,10 @@
     {
       "slug": "black-holes",
       "label": "Black Holes",
-      "score": 8617,
-      "delta": 2,
+      "score": 8417,
+      "delta": 0,
       "direction": "steady",
-      "mentions": 46,
+      "mentions": 45,
       "sources": [
         {
           "platform": "arxiv",
@@ -402,10 +402,10 @@
     {
       "slug": "quantum-computing",
       "label": "Quantum Computing",
-      "score": 8001,
+      "score": 8000,
       "delta": 5,
       "direction": "steady",
-      "mentions": 41,
+      "mentions": 40,
       "sources": [
         {
           "platform": "arxiv",
@@ -532,10 +532,142 @@
       }
     },
     {
+      "slug": "condensed-matter",
+      "label": "Condensed Matter",
+      "score": 7012,
+      "delta": 7,
+      "direction": "steady",
+      "mentions": 37,
+      "sources": [
+        {
+          "platform": "hackernews",
+          "title": "Withings' reverses banning GrapheneOS after pressure",
+          "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
+          "score": 283,
+          "author": "privacyishuman",
+          "commentCount": 89,
+          "publishedAt": "2026-12-30T17:30:17.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Electrical control of amplitude and phase in graphene-superconductor terahertz nanoplasmonic waveguide modulators",
+          "url": "https://arxiv.org/abs/2612.46436",
+          "score": 200,
+          "authors": "Samane Kalhor, Mingqi Zhang, Kaveh Delfanazari",
+          "arxivCategory": "eess.SY",
+          "publishedAt": "2026-12-29T11:39:41.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "From surface spectroscopy to macroscopic properties in quantum materials: the strontium ruthenates as model systems",
+          "url": "https://arxiv.org/abs/2612.34576",
+          "score": 200,
+          "authors": "Carolina A. Marques, Luke C. Rhodes, Phil D. C. King et al.",
+          "arxivCategory": "cond-mat.str-el",
+          "publishedAt": "2026-12-21T11:38:59.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Signatures of superconductivity above 116 K in a pyramid nickelate under high pressure",
+          "url": "https://arxiv.org/abs/2612.33008",
+          "score": 200,
+          "authors": "Lingzhen Wang, Di Peng, Yunong Wang et al.",
+          "arxivCategory": "cond-mat.supr-con",
+          "publishedAt": "2026-12-20T08:22:17.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Charged Glass Mechanism of Strange Metallicity in High-Temperature Superconductors",
+          "url": "https://arxiv.org/abs/2612.15694",
+          "score": 200,
+          "authors": "Victor Galitski",
+          "arxivCategory": "cond-mat.supr-con",
+          "publishedAt": "2026-12-09T19:13:40.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "HiMat: Hierarchical Informativeness for Materials Discovery Under Distribution Shift",
+          "url": "https://arxiv.org/abs/2612.10520",
+          "score": 200,
+          "authors": "Xiean Wang, Pin Chen",
+          "arxivCategory": "cs.LG",
+          "publishedAt": "2026-12-07T07:36:50.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Non-monotonic Superconducting Transition in YBCO Thin Films under Laser Irradiation",
+          "url": "https://arxiv.org/abs/2612.06949",
+          "score": 200,
+          "authors": "Jingya Guo, Yongqing Cai, Yunlong Liu et al.",
+          "arxivCategory": "cond-mat.supr-con",
+          "publishedAt": "2026-12-04T06:33:34.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Thermal topology of square-root and $2^n$-root topological insulators",
+          "url": "https://arxiv.org/abs/2612.47393",
+          "score": 200,
+          "authors": "A. M. Marques",
+          "arxivCategory": "cond-mat.other",
+          "publishedAt": "2026-12-29T21:41:21.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Optical control of surface Dirac states and bulk topology in Bi2Se3",
+          "url": "https://arxiv.org/abs/2612.47106",
+          "score": 200,
+          "authors": "Victor Bernal, Oliver Lira, Camilo Granados et al.",
+          "arxivCategory": "cond-mat.mes-hall",
+          "publishedAt": "2026-12-29T18:19:41.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Multiscale First-Principles Framework for Superconductivity at Finite Temperature",
+          "url": "https://arxiv.org/abs/2612.45240",
+          "score": 200,
+          "authors": "Mitra Dowlatabadi, Nicolas Baù, Junfeng Qiao et al.",
+          "arxivCategory": "cond-mat.supr-con",
+          "publishedAt": "2026-12-28T17:47:58.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Quantum Geometric Bound in 3D Class-AII Topological Insulators",
+          "url": "https://arxiv.org/abs/2612.40804",
+          "score": 200,
+          "authors": "Wenyun Wu, Zhongbo Yan",
+          "arxivCategory": "cond-mat.mes-hall",
+          "publishedAt": "2026-12-24T11:22:30.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Site-Selective Spin Cancellation and Strain-Tunable Surface Spin Texture in ZrTe5",
+          "url": "https://arxiv.org/abs/2612.40276",
+          "score": 200,
+          "authors": "Wen-Shin Lu, Erin Fleck, Cheng Peng et al.",
+          "arxivCategory": "cond-mat.mtrl-sci",
+          "publishedAt": "2026-12-24T04:09:26.000Z"
+        }
+      ],
+      "relatedConceptSlugs": [
+        "extreme-metamaterial-solar-sails"
+      ],
+      "resonance": 50,
+      "quadrant": "real-deal",
+      "resonanceSignals": {
+        "conceptDepth": 0.6131471927654584,
+        "editorial": 1,
+        "connections": 0.3333333333333333,
+        "convergence": 0.15,
+        "deepTopic": 0,
+        "pantheon": 0.92,
+        "graveyard": 0
+      }
+    },
+    {
       "slug": "space-telescopes",
       "label": "Space Telescopes",
       "score": 7000,
-      "delta": -8,
+      "delta": -5,
       "direction": "steady",
       "mentions": 35,
       "sources": [
@@ -661,138 +793,6 @@
         "convergence": 0.15,
         "deepTopic": 1,
         "pantheon": 0.16,
-        "graveyard": 0
-      }
-    },
-    {
-      "slug": "condensed-matter",
-      "label": "Condensed Matter",
-      "score": 6995,
-      "delta": 11,
-      "direction": "steady",
-      "mentions": 37,
-      "sources": [
-        {
-          "platform": "hackernews",
-          "title": "Withings' reverses banning GrapheneOS after pressure",
-          "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
-          "score": 266,
-          "author": "privacyishuman",
-          "commentCount": 79,
-          "publishedAt": "2026-12-30T17:30:17.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Electrical control of amplitude and phase in graphene-superconductor terahertz nanoplasmonic waveguide modulators",
-          "url": "https://arxiv.org/abs/2612.46436",
-          "score": 200,
-          "authors": "Samane Kalhor, Mingqi Zhang, Kaveh Delfanazari",
-          "arxivCategory": "eess.SY",
-          "publishedAt": "2026-12-29T11:39:41.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "From surface spectroscopy to macroscopic properties in quantum materials: the strontium ruthenates as model systems",
-          "url": "https://arxiv.org/abs/2612.34576",
-          "score": 200,
-          "authors": "Carolina A. Marques, Luke C. Rhodes, Phil D. C. King et al.",
-          "arxivCategory": "cond-mat.str-el",
-          "publishedAt": "2026-12-21T11:38:59.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Signatures of superconductivity above 116 K in a pyramid nickelate under high pressure",
-          "url": "https://arxiv.org/abs/2612.33008",
-          "score": 200,
-          "authors": "Lingzhen Wang, Di Peng, Yunong Wang et al.",
-          "arxivCategory": "cond-mat.supr-con",
-          "publishedAt": "2026-12-20T08:22:17.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Charged Glass Mechanism of Strange Metallicity in High-Temperature Superconductors",
-          "url": "https://arxiv.org/abs/2612.15694",
-          "score": 200,
-          "authors": "Victor Galitski",
-          "arxivCategory": "cond-mat.supr-con",
-          "publishedAt": "2026-12-09T19:13:40.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "HiMat: Hierarchical Informativeness for Materials Discovery Under Distribution Shift",
-          "url": "https://arxiv.org/abs/2612.10520",
-          "score": 200,
-          "authors": "Xiean Wang, Pin Chen",
-          "arxivCategory": "cs.LG",
-          "publishedAt": "2026-12-07T07:36:50.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Non-monotonic Superconducting Transition in YBCO Thin Films under Laser Irradiation",
-          "url": "https://arxiv.org/abs/2612.06949",
-          "score": 200,
-          "authors": "Jingya Guo, Yongqing Cai, Yunlong Liu et al.",
-          "arxivCategory": "cond-mat.supr-con",
-          "publishedAt": "2026-12-04T06:33:34.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Thermal topology of square-root and $2^n$-root topological insulators",
-          "url": "https://arxiv.org/abs/2612.47393",
-          "score": 200,
-          "authors": "A. M. Marques",
-          "arxivCategory": "cond-mat.other",
-          "publishedAt": "2026-12-29T21:41:21.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Optical control of surface Dirac states and bulk topology in Bi2Se3",
-          "url": "https://arxiv.org/abs/2612.47106",
-          "score": 200,
-          "authors": "Victor Bernal, Oliver Lira, Camilo Granados et al.",
-          "arxivCategory": "cond-mat.mes-hall",
-          "publishedAt": "2026-12-29T18:19:41.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Multiscale First-Principles Framework for Superconductivity at Finite Temperature",
-          "url": "https://arxiv.org/abs/2612.45240",
-          "score": 200,
-          "authors": "Mitra Dowlatabadi, Nicolas Baù, Junfeng Qiao et al.",
-          "arxivCategory": "cond-mat.supr-con",
-          "publishedAt": "2026-12-28T17:47:58.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Quantum Geometric Bound in 3D Class-AII Topological Insulators",
-          "url": "https://arxiv.org/abs/2612.40804",
-          "score": 200,
-          "authors": "Wenyun Wu, Zhongbo Yan",
-          "arxivCategory": "cond-mat.mes-hall",
-          "publishedAt": "2026-12-24T11:22:30.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Site-Selective Spin Cancellation and Strain-Tunable Surface Spin Texture in ZrTe5",
-          "url": "https://arxiv.org/abs/2612.40276",
-          "score": 200,
-          "authors": "Wen-Shin Lu, Erin Fleck, Cheng Peng et al.",
-          "arxivCategory": "cond-mat.mtrl-sci",
-          "publishedAt": "2026-12-24T04:09:26.000Z"
-        }
-      ],
-      "relatedConceptSlugs": [
-        "extreme-metamaterial-solar-sails"
-      ],
-      "resonance": 50,
-      "quadrant": "real-deal",
-      "resonanceSignals": {
-        "conceptDepth": 0.6131471927654584,
-        "editorial": 1,
-        "connections": 0.3333333333333333,
-        "convergence": 0.15,
-        "deepTopic": 0,
-        "pantheon": 0.92,
         "graveyard": 0
       }
     },
@@ -1061,10 +1061,10 @@
     {
       "slug": "dark-matter",
       "label": "Dark Matter & Dark Energy",
-      "score": 5805,
+      "score": 5801,
       "delta": 0,
       "direction": "steady",
-      "mentions": 31,
+      "mentions": 30,
       "sources": [
         {
           "platform": "arxiv",
@@ -1188,139 +1188,6 @@
         "convergence": 0.15,
         "deepTopic": 1,
         "pantheon": 0.92,
-        "graveyard": 0
-      }
-    },
-    {
-      "slug": "exoplanets",
-      "label": "Exoplanets",
-      "score": 3082,
-      "delta": 7,
-      "direction": "steady",
-      "mentions": 18,
-      "sources": [
-        {
-          "platform": "arxiv",
-          "title": "An End-to-End Framework for Architecture Trades for the LIFE Space Mission",
-          "url": "https://arxiv.org/abs/2612.25120",
-          "score": 200,
-          "authors": "Philipp A. Huber, Felix A. Dannert, Romain Laugier et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-15T18:53:04.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Gaia Data Release 4: New transiting planet candidates and Gaia's view of known exoplanets",
-          "url": "https://arxiv.org/abs/2612.03385",
-          "score": 200,
-          "authors": "Avraham Binnenfeld, Shay Zucker, Tsevi Mazeh et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-02T08:21:51.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Habitable-zone Giant-planet Candidates with Astrometric Masses from Gaia DR4: Targets for Exomoon and Trojan Searches",
-          "url": "https://arxiv.org/abs/2612.47295",
-          "score": 200,
-          "authors": "Sehaj Hitesh Chawla, Dwaipayan Dubey",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-29T19:54:20.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Evolutionary habitable-zone histories of known exoplanets: pre-main-sequence hot starts and ocean condensation around low-mass stars",
-          "url": "https://arxiv.org/abs/2612.44621",
-          "score": 200,
-          "authors": "Javed Iqbal, Ahmed Waqas Zubairi",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-28T10:39:31.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Orbit Recovery and Demographics from a Simulated Exo-Earth Survey with the Habitable Worlds Observatory",
-          "url": "https://arxiv.org/abs/2612.29930",
-          "score": 200,
-          "authors": "Asif Abbas, Eric L Nielsen, Bruce Macintosh et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-18T02:56:27.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Infrared atmospheric heating hampers the habitability of M star planets",
-          "url": "https://arxiv.org/abs/2612.28683",
-          "score": 200,
-          "authors": "Ryan Boukrouche, Rodrigo Caballero, Neil T. Lewis",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-17T13:39:37.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Forecasting the total and habitable zone exoplanet yield for the PLATO mission",
-          "url": "https://arxiv.org/abs/2612.25319",
-          "score": 200,
-          "authors": "M. G. Albanese, R. M. Ienco, G. Covone et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-15T19:00:08.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "A Representative Transiting Exoplanet Census of the Milky Way Disk with the Vera C. Rubin Observatory: A Staged Post-LSST Survey for Rubin2036 and Astro2030",
-          "url": "https://arxiv.org/abs/2612.23327",
-          "score": 200,
-          "authors": "Suber Corley, Claudio Cáceres, Bolivia Cuevas-Otahola et al.",
-          "arxivCategory": "astro-ph.IM",
-          "publishedAt": "2026-12-14T21:08:46.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Dynamical Stability and Habitability in the GJ 3293 System",
-          "url": "https://arxiv.org/abs/2612.23232",
-          "score": 200,
-          "authors": "Skylar D'Angiolillo, Stephen R. Kane",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-14T19:36:12.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Reducing Anomalous Wavelength-Dependent Drifts in Broad Bandwidth Fabry-Pérot Astro-Etalons",
-          "url": "https://arxiv.org/abs/2612.20251",
-          "score": 200,
-          "authors": "Addison Getz, Molly Kate Kreider, Scott A. Diddams",
-          "arxivCategory": "astro-ph.IM",
-          "publishedAt": "2026-12-12T21:28:41.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "Exploring the precision limits of activity tracer measurements in spectra from the Habitable Zone Planet Finder",
-          "url": "https://arxiv.org/abs/2612.17626",
-          "score": 200,
-          "authors": "Roan Arendtsz, Ryan C. Terrien, Claire J. Rogers et al.",
-          "arxivCategory": "astro-ph.IM",
-          "publishedAt": "2026-12-10T20:15:31.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "The impact of stellar metallicity on the habitable zone",
-          "url": "https://arxiv.org/abs/2612.02692",
-          "score": 200,
-          "authors": "Stefano Ciabattini, Lorenzo Pino, Stefania Salvadori et al.",
-          "arxivCategory": "astro-ph.EP",
-          "publishedAt": "2026-12-01T20:03:27.000Z"
-        }
-      ],
-      "relatedConceptSlugs": [
-        "fluidic-telescope",
-        "orbiting-rainbows"
-      ],
-      "resonance": 51,
-      "quadrant": "real-deal",
-      "resonanceSignals": {
-        "conceptDepth": 0.5113915944693856,
-        "editorial": 1,
-        "connections": 0.3333333333333333,
-        "convergence": 0.15,
-        "deepTopic": 0.8,
-        "pantheon": 0.12,
         "graveyard": 0
       }
     },
@@ -1457,11 +1324,144 @@
       }
     },
     {
+      "slug": "exoplanets",
+      "label": "Exoplanets",
+      "score": 2879,
+      "delta": 0,
+      "direction": "steady",
+      "mentions": 16,
+      "sources": [
+        {
+          "platform": "arxiv",
+          "title": "An End-to-End Framework for Architecture Trades for the LIFE Space Mission",
+          "url": "https://arxiv.org/abs/2612.25120",
+          "score": 200,
+          "authors": "Philipp A. Huber, Felix A. Dannert, Romain Laugier et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-12-15T18:53:04.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Gaia Data Release 4: New transiting planet candidates and Gaia's view of known exoplanets",
+          "url": "https://arxiv.org/abs/2612.03385",
+          "score": 200,
+          "authors": "Avraham Binnenfeld, Shay Zucker, Tsevi Mazeh et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-12-02T08:21:51.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Habitable-zone Giant-planet Candidates with Astrometric Masses from Gaia DR4: Targets for Exomoon and Trojan Searches",
+          "url": "https://arxiv.org/abs/2612.47295",
+          "score": 200,
+          "authors": "Sehaj Hitesh Chawla, Dwaipayan Dubey",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-12-29T19:54:20.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Evolutionary habitable-zone histories of known exoplanets: pre-main-sequence hot starts and ocean condensation around low-mass stars",
+          "url": "https://arxiv.org/abs/2612.44621",
+          "score": 200,
+          "authors": "Javed Iqbal, Ahmed Waqas Zubairi",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-12-28T10:39:31.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Orbit Recovery and Demographics from a Simulated Exo-Earth Survey with the Habitable Worlds Observatory",
+          "url": "https://arxiv.org/abs/2612.29930",
+          "score": 200,
+          "authors": "Asif Abbas, Eric L Nielsen, Bruce Macintosh et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-12-18T02:56:27.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Infrared atmospheric heating hampers the habitability of M star planets",
+          "url": "https://arxiv.org/abs/2612.28683",
+          "score": 200,
+          "authors": "Ryan Boukrouche, Rodrigo Caballero, Neil T. Lewis",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-12-17T13:39:37.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Forecasting the total and habitable zone exoplanet yield for the PLATO mission",
+          "url": "https://arxiv.org/abs/2612.25319",
+          "score": 200,
+          "authors": "M. G. Albanese, R. M. Ienco, G. Covone et al.",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-12-15T19:00:08.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "A Representative Transiting Exoplanet Census of the Milky Way Disk with the Vera C. Rubin Observatory: A Staged Post-LSST Survey for Rubin2036 and Astro2030",
+          "url": "https://arxiv.org/abs/2612.23327",
+          "score": 200,
+          "authors": "Suber Corley, Claudio Cáceres, Bolivia Cuevas-Otahola et al.",
+          "arxivCategory": "astro-ph.IM",
+          "publishedAt": "2026-12-14T21:08:46.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Dynamical Stability and Habitability in the GJ 3293 System",
+          "url": "https://arxiv.org/abs/2612.23232",
+          "score": 200,
+          "authors": "Skylar D'Angiolillo, Stephen R. Kane",
+          "arxivCategory": "astro-ph.EP",
+          "publishedAt": "2026-12-14T19:36:12.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Reducing Anomalous Wavelength-Dependent Drifts in Broad Bandwidth Fabry-Pérot Astro-Etalons",
+          "url": "https://arxiv.org/abs/2612.20251",
+          "score": 200,
+          "authors": "Addison Getz, Molly Kate Kreider, Scott A. Diddams",
+          "arxivCategory": "astro-ph.IM",
+          "publishedAt": "2026-12-12T21:28:41.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Exploring the precision limits of activity tracer measurements in spectra from the Habitable Zone Planet Finder",
+          "url": "https://arxiv.org/abs/2612.17626",
+          "score": 200,
+          "authors": "Roan Arendtsz, Ryan C. Terrien, Claire J. Rogers et al.",
+          "arxivCategory": "astro-ph.IM",
+          "publishedAt": "2026-12-10T20:15:31.000Z"
+        },
+        {
+          "platform": "arxiv",
+          "title": "Positive Quantum Geometry in Bosonic Bogoliubov Systems",
+          "url": "https://arxiv.org/abs/2612.39829",
+          "score": 200,
+          "authors": "Erlend Syljuåsen",
+          "arxivCategory": "quant-ph",
+          "publishedAt": "2026-12-23T19:07:57.000Z"
+        }
+      ],
+      "relatedConceptSlugs": [
+        "fluidic-telescope",
+        "orbiting-rainbows"
+      ],
+      "resonance": 51,
+      "quadrant": "real-deal",
+      "resonanceSignals": {
+        "conceptDepth": 0.5113915944693856,
+        "editorial": 1,
+        "connections": 0.3333333333333333,
+        "convergence": 0.15,
+        "deepTopic": 0.8,
+        "pantheon": 0.12,
+        "graveyard": 0
+      }
+    },
+    {
       "slug": "fusion-propulsion",
       "label": "Fusion Propulsion",
       "score": 1800,
-      "delta": -25,
-      "direction": "down",
+      "delta": -10,
+      "direction": "steady",
       "mentions": 9,
       "sources": [
         {
@@ -1567,8 +1567,8 @@
       "slug": "astrobiology",
       "label": "Astrobiology",
       "score": 1400,
-      "delta": 0,
-      "direction": "steady",
+      "delta": 17,
+      "direction": "up",
       "mentions": 7,
       "sources": [
         {
@@ -1654,18 +1654,18 @@
     {
       "slug": "starship",
       "label": "Starship & SpaceX",
-      "score": 1346,
-      "delta": 53,
-      "direction": "up",
-      "mentions": 18,
+      "score": 1255,
+      "delta": -1,
+      "direction": "steady",
+      "mentions": 15,
       "sources": [
         {
           "platform": "hackernews",
           "title": "SpaceX used Anthropic AI to train Grok",
           "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-          "score": 539,
+          "score": 559,
           "author": "mraniki",
-          "commentCount": 428,
+          "commentCount": 442,
           "publishedAt": "2026-12-30T18:09:34.000Z"
         },
         {
@@ -1685,15 +1685,6 @@
           "authors": "WenBo Li, Dai Shen, JiChao Tian et al.",
           "arxivCategory": "math.OC",
           "publishedAt": "2026-12-07T10:03:25.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "SpaceX employee died after pressured to work 80 hrs/wk, denied medical leave",
-          "url": "https://www.nbcnews.com/news/us-news/spacex-employee-died-pressured-work-80-hours-week-denied-medical-leave-rcna616169",
-          "score": 81,
-          "author": "randycupertino",
-          "commentCount": 22,
-          "publishedAt": "2026-12-24T16:31:38.000Z"
         },
         {
           "platform": "hackernews",
@@ -1742,30 +1733,39 @@
         },
         {
           "platform": "hackernews",
-          "title": "SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-          "url": "https://www.bbc.com/news/articles/cxyvv777r1rdo",
-          "score": 16,
-          "author": "jethronethro",
-          "commentCount": 4,
-          "publishedAt": "2026-12-24T20:32:29.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "The night sky will change dramatically if SpaceX launches 1M AI data centers",
-          "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
-          "score": 14,
-          "author": "blinding-streak",
-          "commentCount": 3,
-          "publishedAt": "2026-12-24T14:50:21.000Z"
-        },
-        {
-          "platform": "hackernews",
           "title": "Musk says SpaceX will transfer two shares to claimed US child accounts",
           "url": "https://www.reuters.com/business/media-telecom/musk-says-spacex-will-transfer-two-shares-claimed-us-child-accounts-2026-12-27/",
           "score": 8,
           "author": "tartoran",
           "commentCount": 17,
           "publishedAt": "2026-12-27T02:58:41.000Z"
+        },
+        {
+          "platform": "hackernews",
+          "title": "The NYT on SpaceX Distilling Claude to Train Grok on Programming Tasks",
+          "url": "https://daringfireball.net/linked/2026/12/30/nyt-grok-distilling-claude",
+          "score": 7,
+          "author": "acossta",
+          "commentCount": 2,
+          "publishedAt": "2026-12-30T22:43:26.000Z"
+        },
+        {
+          "platform": "hackernews",
+          "title": "SpaceX Asks to Launch Satellite Network for Moon Communications",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/spacex-asks-to-launch-satellite-network-for-moon-communications",
+          "score": 7,
+          "author": "andreiungurean",
+          "commentCount": 0,
+          "publishedAt": "2026-12-29T21:11:56.000Z"
+        },
+        {
+          "platform": "hackernews",
+          "title": "SpaceX Wants to Build a Satellite Network Around the Moon",
+          "url": "https://gizmodo.com/spacex-wants-to-build-a-satellite-network-around-the-moon-2000858318",
+          "score": 3,
+          "author": "geox",
+          "commentCount": 2,
+          "publishedAt": "2026-12-30T14:44:38.000Z"
         }
       ],
       "relatedConceptSlugs": [
@@ -1937,7 +1937,7 @@
       "slug": "starlink",
       "label": "Starlink & Satellite Internet",
       "score": 838,
-      "delta": -5,
+      "delta": 0,
       "direction": "steady",
       "mentions": 10,
       "sources": [
@@ -2166,7 +2166,7 @@
           "url": "https://rysana.com/ftlc",
           "score": 4,
           "author": "judiisis",
-          "commentCount": 21,
+          "commentCount": 22,
           "publishedAt": "2026-12-26T10:07:33.000Z"
         },
         {
