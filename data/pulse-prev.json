@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2027-01-01T14:17:40.657Z",
+  "generatedAt": "2027-01-01T23:23:04.902Z",
   "topics": [
     {
       "slug": "nanotechnology",
       "label": "Nanotechnology & Metamaterials",
-      "score": 9016,
+      "score": 9017,
       "delta": 0,
       "direction": "steady",
       "mentions": 46,
@@ -269,10 +269,10 @@
     {
       "slug": "black-holes",
       "label": "Black Holes",
-      "score": 8620,
-      "delta": 0,
+      "score": 8615,
+      "delta": 2,
       "direction": "steady",
-      "mentions": 47,
+      "mentions": 46,
       "sources": [
         {
           "platform": "arxiv",
@@ -402,10 +402,10 @@
     {
       "slug": "quantum-computing",
       "label": "Quantum Computing",
-      "score": 8000,
+      "score": 8003,
       "delta": 0,
       "direction": "steady",
-      "mentions": 40,
+      "mentions": 41,
       "sources": [
         {
           "platform": "arxiv",
@@ -534,18 +534,18 @@
     {
       "slug": "condensed-matter",
       "label": "Condensed Matter",
-      "score": 7215,
+      "score": 7226,
       "delta": 3,
       "direction": "steady",
-      "mentions": 38,
+      "mentions": 39,
       "sources": [
         {
           "platform": "hackernews",
           "title": "Withings' reverses banning GrapheneOS after pressure",
           "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
-          "score": 286,
+          "score": 288,
           "author": "privacyishuman",
-          "commentCount": 93,
+          "commentCount": 94,
           "publishedAt": "2026-12-30T17:30:17.000Z"
         },
         {
@@ -799,10 +799,10 @@
     {
       "slug": "particle-physics",
       "label": "Particle Physics",
-      "score": 6405,
+      "score": 6402,
       "delta": 0,
       "direction": "steady",
-      "mentions": 34,
+      "mentions": 33,
       "sources": [
         {
           "platform": "arxiv",
@@ -1327,7 +1327,7 @@
       "slug": "exoplanets",
       "label": "Exoplanets",
       "score": 2679,
-      "delta": -13,
+      "delta": -7,
       "direction": "steady",
       "mentions": 15,
       "sources": [
@@ -1672,16 +1672,16 @@
     {
       "slug": "starship",
       "label": "Starship & SpaceX",
-      "score": 1260,
-      "delta": -6,
-      "direction": "steady",
-      "mentions": 14,
+      "score": 1487,
+      "delta": 18,
+      "direction": "up",
+      "mentions": 16,
       "sources": [
         {
           "platform": "hackernews",
           "title": "SpaceX used Anthropic AI to train Grok",
           "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-          "score": 567,
+          "score": 570,
           "author": "mraniki",
           "commentCount": 447,
           "publishedAt": "2026-12-30T18:09:34.000Z"
@@ -1694,6 +1694,15 @@
           "author": "ersinesen",
           "commentCount": 136,
           "publishedAt": "2026-12-28T13:07:00.000Z"
+        },
+        {
+          "platform": "hackernews",
+          "title": "SpaceX takes ownership of all inputs to Grok",
+          "url": "https://twitter.com/Senerman/status/2138786177440219534",
+          "score": 246,
+          "author": "xqcgrek2",
+          "commentCount": 74,
+          "publishedAt": "2027-01-01T17:37:41.000Z"
         },
         {
           "platform": "arxiv",
@@ -1712,15 +1721,6 @@
           "author": "ksemianov",
           "commentCount": 17,
           "publishedAt": "2026-12-26T01:23:46.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
-          "url": "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/",
-          "score": 35,
-          "author": "xqcgrek2",
-          "commentCount": 0,
-          "publishedAt": "2026-12-25T14:17:42.000Z"
         },
         {
           "platform": "hackernews",
@@ -1760,6 +1760,15 @@
         },
         {
           "platform": "hackernews",
+          "title": "Vercel might get aquired by SpaceX",
+          "url": "https://www.businessinsider.com/vercel-ceo-spacex-acquisition-speculation-takeoff-emoji-2027-1",
+          "score": 8,
+          "author": "askadityapandey",
+          "commentCount": 0,
+          "publishedAt": "2027-01-01T19:49:18.000Z"
+        },
+        {
+          "platform": "hackernews",
           "title": "The NYT on SpaceX Distilling Claude to Train Grok on Programming Tasks",
           "url": "https://daringfireball.net/linked/2026/12/30/nyt-grok-distilling-claude",
           "score": 7,
@@ -1775,15 +1784,6 @@
           "author": "andreiungurean",
           "commentCount": 0,
           "publishedAt": "2026-12-29T21:11:56.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "SpaceX Wants to Build a Satellite Network Around the Moon",
-          "url": "https://gizmodo.com/spacex-wants-to-build-a-satellite-network-around-the-moon-2000858318",
-          "score": 3,
-          "author": "geox",
-          "commentCount": 2,
-          "publishedAt": "2026-12-30T14:44:38.000Z"
         }
       ],
       "relatedConceptSlugs": [
@@ -2068,10 +2068,10 @@
     {
       "slug": "space-debris",
       "label": "Space Debris",
-      "score": 800,
-      "delta": 0,
-      "direction": "steady",
-      "mentions": 4,
+      "score": 600,
+      "delta": -25,
+      "direction": "down",
+      "mentions": 3,
       "sources": [
         {
           "platform": "arxiv",
@@ -2099,15 +2099,6 @@
           "authors": "Luís Filipe Pino Gonçalves, Lorenzo Olivieri, Tommaso Troise et al.",
           "arxivCategory": "astro-ph.IM",
           "publishedAt": "2026-12-09T21:21:25.000Z"
-        },
-        {
-          "platform": "arxiv",
-          "title": "A Two-Station Search for Extragalactic Sub-Minute Optical Bursts",
-          "url": "https://arxiv.org/abs/2612.04041",
-          "score": 200,
-          "authors": "G. Megias Homar, W. J. Marshall, H. Corbett et al.",
-          "arxivCategory": "astro-ph.HE",
-          "publishedAt": "2026-12-02T15:46:58.000Z"
         }
       ],
       "relatedConceptSlugs": [
@@ -2128,10 +2119,10 @@
     {
       "slug": "warp-drives",
       "label": "Warp Drives & Exotic Physics",
-      "score": 538,
-      "delta": 0,
+      "score": 530,
+      "delta": -1,
       "direction": "steady",
-      "mentions": 10,
+      "mentions": 9,
       "sources": [
         {
           "platform": "hackernews",
@@ -2159,15 +2150,6 @@
           "author": "sean_pedersen",
           "commentCount": 85,
           "publishedAt": "2026-12-26T02:35:56.000Z"
-        },
-        {
-          "platform": "hackernews",
-          "title": "FTLC: Fast C23 and C++23 Compiler",
-          "url": "https://rysana.com/ftlc",
-          "score": 8,
-          "author": "Tiberium",
-          "commentCount": 5,
-          "publishedAt": "2026-12-25T21:08:51.000Z"
         },
         {
           "platform": "hackernews",
